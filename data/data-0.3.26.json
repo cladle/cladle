@@ -47,7 +47,7 @@
    },
    "bucketWeight": "sqrt"
   },
-  "datasetVersion": "0.3.25"
+  "datasetVersion": "0.3.26"
  },
  "clades": [
   {
@@ -22686,6 +22686,72 @@
     "ja": "和名は Wikidata の日本語名だけで確認（iNaturalist・標準和名リストでは未確認）"
    },
    "tier": 4
+  },
+  {
+   "id": "hheterodonnasicus",
+   "parent": "f_colubridae",
+   "ja": "セイブシシバナヘビ",
+   "sci": "Heterodon nasicus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "北アメリカにすむヘビ。分布はカナダ南部（アルバータ州・サスカチュワン州・マニトバ州）にまで及ぶ。",
+   "verify": {
+    "ja": "和名は Wikidata・Catalogue of Life の日本語名で確認（標準和名リストなし）"
+   },
+   "tier": 3,
+   "gbif": 5223725
+  },
+  {
+   "id": "hlampropeltiscaliforniae",
+   "parent": "f_colubridae",
+   "ja": "カリフォルニアキングヘビ",
+   "sci": "Lampropeltis californiae",
+   "jaStatus": "standard",
+   "aliases": [
+    "カリフォルニアキングスネーク"
+   ],
+   "fact": "以前は Lampropeltis getula の亜種とされていた。獲物に巻きついて締めつける。",
+   "verify": {
+    "ja": "和名は Wikidata・iNaturalist の日本語名で確認（標準和名リストなし）。飼育での呼び名はカリフォルニアキングスネーク"
+   },
+   "tier": 3,
+   "gbif": 8170369
+  },
+  {
+   "id": "hpantherophisguttatus",
+   "parent": "f_colubridae",
+   "ja": "コーンスネーク",
+   "sci": "Pantherophis guttatus",
+   "jaStatus": "standard",
+   "aliases": [
+    "アカダイショウ"
+   ],
+   "fact": "アメリカ合衆国の南東部を中心に分布するヘビ。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名のみで確認（標準和名リストなし）。飼育で定着した呼び名"
+   },
+   "tier": 3,
+   "gbif": 2455615,
+   "sciSynonyms": [
+    "Elaphe guttata"
+   ]
+  },
+  {
+   "id": "hpythonregius",
+   "parent": "f_pythonidae",
+   "ja": "ボールニシキヘビ",
+   "sci": "Python regius",
+   "jaStatus": "standard",
+   "aliases": [
+    "ボールパイソン",
+    "ロイヤルパイソン"
+   ],
+   "fact": "西アフリカから中央アフリカにすむニシキヘビ。ペットとして人気があり、飼育下で多くの色変わりが作られている。",
+   "verify": {
+    "ja": "和名は Wikidata・Catalogue of Life の日本語名で確認（標準和名リストなし）。飼育での呼び名はボールパイソン"
+   },
+   "tier": 3,
+   "gbif": 2465380
   }
  ]
 }

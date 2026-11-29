@@ -47,10 +47,10 @@
    },
    "bucketWeight": "sqrt"
   },
-  "datasetVersion": "0.3.24",
+  "datasetVersion": "0.3.25",
   "next": {
-   "from": "2026-11-24",
-   "file": "data-0.3.25.json"
+   "from": "2026-12-01",
+   "file": "data-0.3.26.json"
   }
  },
  "clades": [
@@ -330,7 +330,7 @@
   },
   {
    "id": "teleostei",
-   "parent": "actinopterygii",
+   "parent": "neopterygii",
    "ja": "真骨類",
    "sci": "Teleostei",
    "rank": "クレード",
@@ -8102,7 +8102,7 @@
   },
   {
    "id": "o_poduromorpha",
-   "parent": "hexapoda",
+   "parent": "collembola",
    "ja": "Poduromorpha",
    "sci": "Poduromorpha",
    "rank": "目",
@@ -8698,7 +8698,7 @@
   },
   {
    "id": "f_rhabditidae",
-   "parent": "rhabditida",
+   "parent": "rhabditina",
    "ja": "Rhabditidae",
    "sci": "Rhabditidae",
    "rank": "科",
@@ -8850,7 +8850,7 @@
   },
   {
    "id": "f_dugesiidae",
-   "parent": "tricladida",
+   "parent": "t_geoplanoidea",
    "ja": "Dugesiidae",
    "sci": "Dugesiidae",
    "rank": "科",
@@ -8858,7 +8858,7 @@
   },
   {
    "id": "f_geoplanidae",
-   "parent": "tricladida",
+   "parent": "t_geoplanoidea",
    "ja": "Geoplanidae",
    "sci": "Geoplanidae",
    "rank": "科",
@@ -9206,6 +9206,264 @@
    "ja": "Siphonostomatoida",
    "sci": "Siphonostomatoida",
    "rank": "目",
+   "desc": ""
+  },
+  {
+   "id": "f_styelidae",
+   "parent": "t_stolidobranchia",
+   "ja": "Styelidae",
+   "sci": "Styelidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_polyclinidae",
+   "parent": "t_aplousobranchia",
+   "ja": "Polyclinidae",
+   "sci": "Polyclinidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "o_esociformes",
+   "parent": "euteleostei",
+   "ja": "カワカマス目",
+   "sci": "Esociformes",
+   "rank": "目",
+   "desc": "北半球の寒い地域の淡水にすむ。背びれとしりびれが体の後ろの方にあり、水草の間などで待ち伏せして獲物を襲う。カワカマス科とウンブラ科を含む。サケ目に近いとされるが、サケ目と違って脂びれをもたない。"
+  },
+  {
+   "id": "f_esocidae",
+   "parent": "o_esociformes",
+   "ja": "カワカマス科",
+   "sci": "Esocidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "o_characiformes",
+   "parent": "ostariophysi",
+   "ja": "カラシン目",
+   "sci": "Characiformes",
+   "rank": "目",
+   "desc": "南米とアフリカの淡水にすむ。多くは背びれの後ろに脂びれをもつ。コイ目・ナマズ目と同じく、うきぶくろと内耳を小さな骨（ウェーバー器官）でつなぐ骨鰾類の仲間。あごに歯のないコイ目と違い、多くはあごに歯が発達する。ネオンテトラやピラニアを含む。"
+  },
+  {
+   "id": "f_characidae",
+   "parent": "o_characiformes",
+   "ja": "カラシン科",
+   "sci": "Characidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_serrasalmidae",
+   "parent": "o_characiformes",
+   "ja": "Serrasalmidae",
+   "sci": "Serrasalmidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_bryconidae",
+   "parent": "o_characiformes",
+   "ja": "Bryconidae",
+   "sci": "Bryconidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_percidae",
+   "parent": "perciformes",
+   "ja": "Percidae",
+   "sci": "Percidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_arapaimidae",
+   "parent": "o_osteoglossiformes",
+   "ja": "Arapaimidae",
+   "sci": "Arapaimidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_uraniidae",
+   "parent": "lepidoptera",
+   "ja": "ツバメガ科",
+   "sci": "Uraniidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_hymenopodidae",
+   "parent": "t_mantodea",
+   "ja": "ハナカマキリ科",
+   "sci": "Hymenopodidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_phylliidae",
+   "parent": "t_phasmida",
+   "ja": "コノハムシ科",
+   "sci": "Phylliidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_curculionidae",
+   "parent": "coleoptera",
+   "ja": "ゾウムシ科",
+   "sci": "Curculionidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "neopterygii",
+   "parent": "actinopterygii",
+   "ja": "Neopterygii",
+   "sci": "Neopterygii",
+   "rank": "クレード",
+   "desc": "ガー類と真骨類をまとめたクレード。先に分かれたチョウザメ目と違い、背びれ・しりびれの鰭条（ひれのすじ）が、それを支える骨と同じ数になる。"
+  },
+  {
+   "id": "o_lepisosteiformes",
+   "parent": "neopterygii",
+   "ja": "ガー目",
+   "sci": "Lepisosteiformes",
+   "rank": "目",
+   "desc": "ガー類の目。北米などの淡水に住み、日本では外来種として見つかる。姉妹群の真骨類と違い、硬いエナメル質の鱗（硬鱗）で体が覆われる。"
+  },
+  {
+   "id": "f_lepisosteidae",
+   "parent": "o_lepisosteiformes",
+   "ja": "ガー科",
+   "sci": "Lepisosteidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_istiophoridae",
+   "parent": "carangiformes",
+   "ja": "マカジキ科",
+   "sci": "Istiophoridae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_echeneidae",
+   "parent": "carangiformes",
+   "ja": "コバンザメ科",
+   "sci": "Echeneidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_coryphaenidae",
+   "parent": "carangiformes",
+   "ja": "シイラ科",
+   "sci": "Coryphaenidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_cancridae",
+   "parent": "brachyura",
+   "ja": "Cancridae",
+   "sci": "Cancridae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_babyloniidae",
+   "parent": "t_neogastropoda",
+   "ja": "Babyloniidae",
+   "sci": "Babyloniidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_coenagrionidae",
+   "parent": "odonata",
+   "ja": "イトトンボ科",
+   "sci": "Coenagrionidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_ligiidae",
+   "parent": "isopoda",
+   "ja": "Ligiidae",
+   "sci": "Ligiidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "t_planarioidea",
+   "parent": "tricladida",
+   "ja": "Planarioidea",
+   "sci": "Planarioidea",
+   "rank": "上科",
+   "desc": "淡水にすむウズムシのうち、Planariidae（ミヤマウズムシ・カズメウズムシなど）と Dendrocoelidae（イズミオオウズムシなど）をまとめた上科。姉妹群の Geoplanoidea と違い、陸に上がった仲間を含まない。トランスクリプトームにもとづく系統解析でも一つのまとまりになった（Vila-Farré et al. 2023、doi:10.1038/s41559-023-02221-7）。",
+   "verify": {
+    "ja": "日本語の学術文献で定着した和名を確認できないため学名で表記"
+   }
+  },
+  {
+   "id": "t_geoplanoidea",
+   "parent": "tricladida",
+   "ja": "Geoplanoidea",
+   "sci": "Geoplanoidea",
+   "rank": "上科",
+   "desc": "ナミウズムシなどの淡水のウズムシ（Dugesiidae）と、コウガイビルなどの陸生のウズムシ（Geoplanidae）を含む上科。姉妹群の Planarioidea と違い、陸に進出した系統を含む。陸生のウズムシは、淡水のウズムシと同じこのまとまりの中に入る（Vila-Farré et al. 2023、doi:10.1038/s41559-023-02221-7）。",
+   "verify": {
+    "ja": "日本語の学術文献で定着した和名を確認できないため学名で表記"
+   }
+  },
+  {
+   "id": "f_planariidae",
+   "parent": "t_planarioidea",
+   "ja": "Planariidae",
+   "sci": "Planariidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_dendrocoelidae",
+   "parent": "t_planarioidea",
+   "ja": "Dendrocoelidae",
+   "sci": "Dendrocoelidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "rhabdocoela",
+   "parent": "platyhelminthes",
+   "ja": "Rhabdocoela",
+   "sci": "Rhabdocoela",
+   "rank": "目",
+   "desc": "体長数mm以下の小さな自由生活の扁形動物で、約1500種が知られ、多くは海の砂のすき間にすむ（Laumer et al. 2015、doi:10.7554/eLife.05503）。近縁の三岐腸目と違い、腸は枝分かれしない。淡水にすむ仲間の多くは、海から淡水へ一度進出した系統から多様化した（Van Steenkiste et al. 2013、doi:10.1371/journal.pone.0059917）。",
+   "verify": {
+    "ja": "日本語の学術文献で定着した和名を確認できないため学名で表記"
+   },
+   "polytomy": "Rhabditophora の中での位置（Proseriata などとの分かれる順）は解析によって変わり、議論中（Laumer et al. 2015）。従来の科（Typhloplanidae など）の多くは単系統でないとされるため、ここでは科を置かずに属を目の直下に置く（Van Steenkiste et al. 2013）。"
+  },
+  {
+   "id": "collembola",
+   "parent": "hexapoda",
+   "ja": "Collembola",
+   "sci": "Collembola",
+   "rank": "クレード",
+   "desc": ""
+  },
+  {
+   "id": "rhabditina",
+   "parent": "rhabditida",
+   "ja": "Rhabditina",
+   "sci": "Rhabditina",
+   "rank": "亜目",
    "desc": ""
   }
  ],
@@ -20577,6 +20835,1861 @@
    "aliases": [],
    "fact": "黄緑色の袋のような繭を枝に吊るし、繭は「ヤマカマス」とも呼ばれる。",
    "tier": 3
+  },
+  {
+   "id": "cmpnz",
+   "parent": "f_styelidae",
+   "ja": "イタボヤ",
+   "sci": "Botrylloides violaceus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "小さな個体が並んで板のように広がる群体をつくるホヤ。港の岸壁やロープにふつうに付く。北西太平洋原産で、北米やヨーロッパにも運ばれて広がった。",
+   "tier": 3
+  },
+  {
+   "id": "cfp2c",
+   "parent": "f_polyclinidae",
+   "ja": "マンジュウボヤ",
+   "sci": "Aplidium pliciferum",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "小さな個体がたくさん共通の被嚢に埋まって群体をつくるホヤ。この科（Polyclinidae）の個体は、体が胸部・腹部・後腹部の3つに分かれる。",
+   "tier": 4
+  },
+  {
+   "id": "c53r5l",
+   "parent": "f_styelidae",
+   "ja": "コバンイタボヤ",
+   "sci": "Symplegma reptans",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "小さな個体が薄い被嚢の中に散らばって並び、岩や貝殻の表面に薄く広がる群体をつくるホヤ。",
+   "tier": 4
+  },
+  {
+   "id": "c69zbm",
+   "parent": "demospongiae",
+   "ja": "ジンゾウナンコツカイメン",
+   "sci": "Chondrosia reniformis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "骨片をもたず、コラーゲンの繊維がぎっしり詰まった、軟骨のように硬い体をもつ海綿。学名の reniformis は「腎臓の形の」という意味。",
+   "tier": 4
+  },
+  {
+   "id": "s223",
+   "parent": "f_mobulidae",
+   "ja": "オニイトマキエイ",
+   "sci": "Mobula birostris",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "体の幅が7mにもなる、世界最大級のエイ。プランクトンを食べる。マンタとも呼ばれる。",
+   "tier": 2
+  },
+  {
+   "id": "s224",
+   "parent": "f_mobulidae",
+   "ja": "イトマキエイ",
+   "sci": "Mobula mobular",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "頭の前に一対の頭びれをもつ大型のエイ。オニイトマキエイより小さい。",
+   "tier": 3
+  },
+  {
+   "id": "s2676",
+   "parent": "f_mugilidae",
+   "ja": "メナダ",
+   "sci": "Planiliza haematocheilus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ボラの仲間で、唇が赤みを帯びる。河口や内湾にすむ。",
+   "tier": 3
+  },
+  {
+   "id": "s2760",
+   "parent": "f_pomacentridae",
+   "ja": "オヤビッチャ",
+   "sci": "Abudefduf vaigiensis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "黒い縦じまが5本あるスズメダイの仲間。夏から秋には、岩場の浅い海や潮だまりで幼魚がよく見られる。",
+   "tier": 2
+  },
+  {
+   "id": "s2784",
+   "parent": "f_pomacentridae",
+   "ja": "ルリスズメダイ",
+   "sci": "Chrysiptera cyanea",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "全身が鮮やかな瑠璃色の小さなスズメダイ。サンゴ礁にすみ、観賞魚としても人気がある。",
+   "tier": 2
+  },
+  {
+   "id": "s2799",
+   "parent": "f_pomacentridae",
+   "ja": "クロスズメダイ",
+   "sci": "Neoglyphidodon melas",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "成魚は全身が黒いスズメダイ。幼魚は青と黄色の鮮やかな色をしている。",
+   "tier": 3
+  },
+  {
+   "id": "s2811",
+   "parent": "f_pomacentridae",
+   "ja": "ソラスズメダイ",
+   "sci": "Pomacentrus coelestis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "鮮やかな青色で、腹から尾が黄色いスズメダイ。岩礁の浅い海でふつうに見られる。",
+   "tier": 2
+  },
+  {
+   "id": "s3290",
+   "parent": "f_scorpaenidae",
+   "ja": "ハナミノカサゴ",
+   "sci": "Pterois volitans",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "長いひれを広げてゆったり泳ぐミノカサゴの仲間。背びれのとげに毒がある。大西洋では外来種として増えている。",
+   "tier": 2
+  },
+  {
+   "id": "s3362",
+   "parent": "f_scorpaenidae",
+   "ja": "シロメバル",
+   "sci": "Sebastes cheni",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "メバルの仲間で、体が白っぽい。以前はアカメバル・クロメバルとともに「メバル」一つの種にまとめられていた。",
+   "tier": 2
+  },
+  {
+   "id": "s3364",
+   "parent": "f_scorpaenidae",
+   "ja": "ヨロイメバル",
+   "sci": "Sebastes hubbsi",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "岩礁にすむ小型のメバルの仲間。体にまだら模様がある。",
+   "tier": 3
+  },
+  {
+   "id": "s3376",
+   "parent": "f_scorpaenidae",
+   "ja": "オウゴンムラソイ",
+   "sci": "Sebastes nudus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "体が黄金色のメバルの仲間。ムラソイに近い。",
+   "tier": 3
+  },
+  {
+   "id": "s3379",
+   "parent": "f_scorpaenidae",
+   "ja": "ムラソイ",
+   "sci": "Sebastes pachycephalus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "岩礁の浅い海の岩陰にすむメバルの仲間。体にまだら模様がある。",
+   "tier": 3
+  },
+  {
+   "id": "s3380",
+   "parent": "f_scorpaenidae",
+   "ja": "クロソイ",
+   "sci": "Sebastes schlegelii",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "北の海に多いメバルの仲間。卵ではなく、生まれたての仔魚を産む。",
+   "tier": 2
+  },
+  {
+   "id": "s3680",
+   "parent": "f_pholidae",
+   "ja": "タケギンポ",
+   "sci": "Pholis crassispina",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "細長い体をもつニシキギンポの仲間。岩の多い浅い海にすむ。",
+   "tier": 4
+  },
+  {
+   "id": "s3705",
+   "parent": "perciformes",
+   "ja": "カズナギ",
+   "sci": "Zoarchias veneficus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ウナギのような細長い体の小魚。岩礁の潮間帯の石の下にすむ。",
+   "tier": 4
+  },
+  {
+   "id": "s4687",
+   "parent": "f_tetraodontidae",
+   "ja": "キタマクラ",
+   "sci": "Canthigaster rivulata",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "皮膚に毒をもつ小さなフグ。名は「食べると北枕になる（死ぬ）」ことから来たとされる。",
+   "tier": 2
+  },
+  {
+   "id": "c67r4l",
+   "parent": "f_argonautidae",
+   "ja": "アオイガイ",
+   "sci": "Argonauta argo",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "メスが腕から出す薄い殻をもち、その中に卵を産んで守るタコの仲間。殻は「カイダコ」の名でも知られる。",
+   "tier": 3
+  },
+  {
+   "id": "c6sm23",
+   "parent": "f_ommastrephidae",
+   "ja": "アカイカ",
+   "sci": "Ommastrephes bartramii",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "外洋にすむ大型のイカ。北太平洋で漁獲され、ムラサキイカとも呼ばれる。",
+   "tier": 3
+  },
+  {
+   "id": "c4rjgp",
+   "parent": "f_muricidae",
+   "ja": "アカニシ",
+   "sci": "Rapana venosa",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "殻の口の内側が赤い大型の巻貝。食用とされ、黒海などには外来種として入っている。",
+   "tier": 3
+  },
+  {
+   "id": "c45rbx",
+   "parent": "t_neogastropoda",
+   "ja": "アラムシロ",
+   "sci": "Nassarius festivus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "干潟にすむ小さな巻貝。死んだ魚などのにおいに集まって食べる。",
+   "tier": 4
+  },
+  {
+   "id": "c6dvck",
+   "parent": "f_littorinidae",
+   "ja": "アラレタマキビ",
+   "sci": "Echinolittorina radiata",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "殻にあられのような粒が並ぶ小さな巻貝。岩礁の潮間帯の上の方に群れる。",
+   "tier": 4
+  },
+  {
+   "id": "c539st",
+   "parent": "polycladida",
+   "ja": "イイジマヒラムシ",
+   "sci": "Stylochus ijimai",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "二枚貝を襲って食べるヒラムシ。カキなどの養殖で害を出すことがある。",
+   "tier": 4
+  },
+  {
+   "id": "c3clt3",
+   "parent": "holothuroidea",
+   "ja": "イシコ",
+   "sci": "Eupentacta quinquesemita",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "樹の枝のように分かれた触手を広げて餌をとる、小型のナマコ。岩のすき間にすむ。",
+   "tier": 4
+  },
+  {
+   "id": "c5z8xk",
+   "parent": "isopoda",
+   "ja": "イソヘラムシ",
+   "sci": "Cleantiella isopus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "平たく細長い体をもつ、海のワラジムシの仲間（等脚目）。海藻の間にすむ。",
+   "tier": 4
+  },
+  {
+   "id": "c38jdp",
+   "parent": "f_littorinidae",
+   "ja": "イボタマキビ",
+   "sci": "Echinolittorina cecillei",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "殻に小さないぼが並ぶタマキビの仲間。岩礁の高いところ（波しぶきがかかる所）にすむ。",
+   "tier": 4
+  },
+  {
+   "id": "c3ztfd",
+   "parent": "veneridae",
+   "ja": "ホンビノスガイ",
+   "sci": "Mercenaria mercenaria",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "北米の大西洋岸原産の二枚貝。東京湾などに定着し、食用に漁獲されている。",
+   "tier": 3
+  },
+  {
+   "id": "cxrf8",
+   "parent": "o_littorinimorpha",
+   "ja": "マガキガイ",
+   "sci": "Conomurex luhuanus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "細長い柄の先に目があり、鎌のようなふたで砂をけって跳ねるように動く巻貝。南の海では食用にされる。",
+   "tier": 3
+  },
+  {
+   "id": "c565hg",
+   "parent": "f_octopodidae",
+   "ja": "ミミックオクトパス",
+   "sci": "Thaumoctopus mimicus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ほかの動物の姿や動きをまねるタコ。ミノカサゴやウミヘビなどに似せて泳ぐ。",
+   "tier": 3
+  },
+  {
+   "id": "c6pbmw",
+   "parent": "t_chitonida",
+   "ja": "ヤスリヒザラガイ",
+   "sci": "Lepidozona coreanica",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "殻板の表面がやすりのようにざらざらしたヒザラガイ。",
+   "tier": 4
+  },
+  {
+   "id": "c776k3",
+   "parent": "f_aplysiidae",
+   "ja": "ウミナメクジ",
+   "sci": "Petalifera punctulata",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "アメフラシの仲間で、背中が平たい小さな種。殻は体の中に小さく残る。",
+   "tier": 4
+  },
+  {
+   "id": "cprdb",
+   "parent": "polycladida",
+   "ja": "カリオヒラムシ",
+   "sci": "Callioplana marginata",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "黒っぽい体のふちが黄色からだいだい色で縁どられた、大型のヒラムシ。",
+   "tier": 4
+  },
+  {
+   "id": "c5ybhj",
+   "parent": "f_sabellidae",
+   "ja": "クビワケヤリ",
+   "sci": "Chone mollis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "管の中にすみ、頭の先から羽のようなえら冠を広げて、水中の餌をこし取るケヤリムシの仲間。",
+   "tier": 4
+  },
+  {
+   "id": "c78yj4",
+   "parent": "f_ostreidae",
+   "ja": "ケガキ",
+   "sci": "Saccostrea kegaki",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "殻の表面にとげのような突起が並ぶカキ。岩礁の潮間帯に付く。",
+   "tier": 4
+  },
+  {
+   "id": "c64ds8",
+   "parent": "t_chitonida",
+   "ja": "ケハダヒザラガイ",
+   "sci": "Acanthochitona defilippii",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "殻板のまわりの肉帯が広く、そこに毛の束が並ぶヒザラガイ。岩礁の潮間帯でふつうに見られる。",
+   "tier": 4
+  },
+  {
+   "id": "cj6pr",
+   "parent": "f_branchiostomatidae",
+   "ja": "ゲイコツナメクジウオ",
+   "sci": "Asymmetron inferum",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "深海に沈んだ鯨の骨のまわりで見つかったナメクジウオ。骨が分解されてできる硫化水素の多い環境にすむ。",
+   "tier": 4
+  },
+  {
+   "id": "c7sc55",
+   "parent": "f_lottiidae",
+   "ja": "コウダカアオガイ",
+   "sci": "Nipponacmea concinna",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "殻が高い笠形の小さなカサガイ。岩礁の潮間帯でふつうに見られる。",
+   "tier": 4
+  },
+  {
+   "id": "c4wqrv",
+   "parent": "f_sepiidae",
+   "ja": "シリヤケイカ",
+   "sci": "Sepiella japonica",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "胴の後ろの端に穴があり、そこから茶色い液を出すコウイカの仲間。名はこの液でしりが焼けたように見えることから来たとされる。",
+   "tier": 3
+  },
+  {
+   "id": "c35wrw",
+   "parent": "t_aplousobranchia",
+   "ja": "シロウスボヤ",
+   "sci": "Didemnum moseleyi",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "白く薄い膜のように、岩などの表面に広がる群体ボヤ。共通の被嚢の中に石灰質の骨片をもつ。",
+   "tier": 4
+  },
+  {
+   "id": "cl29y2",
+   "parent": "f_xanthidae",
+   "ja": "シワオウギガニ",
+   "sci": "Macromedaeus distinguendus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "甲にしわのような凹凸がある、扇形のオウギガニの仲間。岩礁の石の下などにすむ。",
+   "tier": 4
+  },
+  {
+   "id": "c3x9gk",
+   "parent": "t_lepetellida",
+   "ja": "スカシガイ",
+   "sci": "Macroschisma sinense",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "殻の頂の近くに穴のあいた笠形の貝。体が大きく、殻は体の一部しかおおわない。",
+   "tier": 4
+  },
+  {
+   "id": "c52hl3",
+   "parent": "f_ommastrephidae",
+   "ja": "トビイカ",
+   "sci": "Sthenoteuthis oualaniensis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "外洋の表層にすむイカ。海面から飛び出して、空中を滑空することがある。",
+   "tier": 3
+  },
+  {
+   "id": "c6spyv",
+   "parent": "t_amphilepidida",
+   "ja": "ナガトゲクモヒトデ",
+   "sci": "Ophiothrix exigua",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "腕に長いとげが並ぶクモヒトデ。岩の下や海藻の間にすむ。",
+   "tier": 4
+  },
+  {
+   "id": "c49k9j",
+   "parent": "f_chitonidae",
+   "ja": "ニシキヒザラガイ",
+   "sci": "Onithochiton hirasei",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "殻板に錦のような模様があるヒザラガイ。岩礁の潮間帯にすむ。",
+   "tier": 4
+  },
+  {
+   "id": "c337ns",
+   "parent": "isopoda",
+   "ja": "ニホンコツブムシ",
+   "sci": "Cymodoce japonica",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "体を丸めることができる小さな海の等脚類。岩場の海藻の間にすむ。",
+   "tier": 4
+  },
+  {
+   "id": "c6hdtc",
+   "parent": "f_sepiolidae",
+   "ja": "ニヨリミミイカ",
+   "sci": "Euprymna berryi",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "丸い胴に耳のようなひれをもつ小さなイカ。この仲間は、発光する細菌をすまわせる器官をもつ。",
+   "tier": 4
+  },
+  {
+   "id": "c3jccn",
+   "parent": "demospongiae",
+   "ja": "ハイイロカワナシカイメン",
+   "sci": "Haliclona cinerea",
+   "jaStatus": "standard",
+   "aliases": [
+    "ムラサキカイメン"
+   ],
+   "fact": "柔らかい体をもつ普通海綿。灰色から紫色を帯び、浅い海の岩などに付く。",
+   "verify": {
+    "ja": "和名は BISMaL（Catalogue of Life 経由）。iNaturalist・Wikidata では「ムラサキカイメン」で、食い違う"
+   },
+   "tier": 4
+  },
+  {
+   "id": "c4jdmr",
+   "parent": "t_chitonida",
+   "ja": "ババガセ",
+   "sci": "Placiphorella stimpsoni",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "前の方が大きく広がった平たいヒザラガイ。この仲間は、肉帯の前の部分を持ち上げて小さな動物を捕らえて食べる。",
+   "tier": 4
+  },
+  {
+   "id": "c67fjw",
+   "parent": "f_actiniidae",
+   "ja": "ヒメイソギンチャク",
+   "sci": "Anthopleura asiatica",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "潮だまりや岩のすき間にすむ小さなイソギンチャク。体の側面に小さないぼが並ぶ。",
+   "tier": 4
+  },
+  {
+   "id": "c64ch2",
+   "parent": "t_chitonida",
+   "ja": "ヒメケハダヒザラガイ",
+   "sci": "Acanthochitona achates",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "殻板のまわりの肉帯に、細かい毛の束が並ぶ小型のヒザラガイ。",
+   "verify": {
+    "ja": "和名は BISMaL（Catalogue of Life 経由）。iNaturalist・Wikidata では「コケハダヒザラ」で、食い違う"
+   },
+   "tier": 4
+  },
+  {
+   "id": "w514465",
+   "parent": "f_palaemonidae",
+   "ja": "スジエビモドキ",
+   "sci": "Palaemon serrifer",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "透明な体に縦じまの模様があるエビ。潮だまりなどの浅い海にすむ。",
+   "tier": 4
+  },
+  {
+   "id": "w1437797",
+   "parent": "f_sepiolidae",
+   "ja": "ダンゴイカ",
+   "sci": "Lusepiola birostrata",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "丸い胴の両側に耳のようなひれがある小さなイカ。昼は砂にもぐっていることが多い。",
+   "tier": 4
+  },
+  {
+   "id": "w165853",
+   "parent": "f_halichondriidae",
+   "ja": "ナミイソカイメン",
+   "sci": "Halichondria panicea",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "岩や海藻をおおうように広がる、黄色や緑色のカイメン。北半球の冷たい海の沿岸に広く分布する。",
+   "tier": 4
+  },
+  {
+   "id": "w1667121",
+   "parent": "f_sepiidae",
+   "ja": "ハリイカ",
+   "sci": "Decorisepia madokai",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "体の中の甲（石灰質の殻）の後ろの端が、針のようにとがるコウイカの仲間。",
+   "tier": 4
+  },
+  {
+   "id": "w1437794",
+   "parent": "f_sepiolidae",
+   "ja": "ヒメダンゴイカ",
+   "sci": "Eumandya parva",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "丸い胴の両側に耳のようなひれがある、ダンゴイカの仲間の小さなイカ。",
+   "tier": 4
+  },
+  {
+   "id": "w103802",
+   "parent": "f_molgulidae",
+   "ja": "ヤマトレイシダマシ",
+   "sci": "Molgula siphonalis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "レイシダマシ（巻貝）に似た名前だが、ホヤの仲間（Molgulidae）。",
+   "tier": 4
+  },
+  {
+   "id": "w1653036",
+   "parent": "brachyura",
+   "ja": "ヨツハモガニ",
+   "sci": "Scyra quadridens",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "体に海藻などを付けて身を隠すクモガニの仲間。",
+   "tier": 4
+  },
+  {
+   "id": "w1775215",
+   "parent": "f_muricidae",
+   "ja": "レイシダマシ",
+   "sci": "Arakawania granulata",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "殻に黒い粒のような突起が並ぶ小さな巻貝。岩礁の潮間帯にすむ。",
+   "tier": 4
+  },
+  {
+   "id": "w1667136",
+   "parent": "f_sepiidae",
+   "ja": "エゾハリイカ",
+   "sci": "Doratosepion andreanum",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ハリイカと同じく、甲の後ろの端が針のようにとがるコウイカの仲間。日本の沿岸に広くすむ。",
+   "tier": 4
+  },
+  {
+   "id": "w1666975",
+   "parent": "f_sepiidae",
+   "ja": "カミナリイカ",
+   "sci": "Acanthosepion lycidas",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "背中に目玉のような模様が散らばるコウイカの仲間。市場ではモンゴウイカとも呼ばれる。",
+   "tier": 4
+  },
+  {
+   "id": "w515251",
+   "parent": "caridea",
+   "ja": "コシマガリモエビ",
+   "sci": "Heptacarpus geniculatus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "アマモ場などにすむ小さなエビ。腹部が背中側に折れ曲がった姿をしている。",
+   "tier": 4
+  },
+  {
+   "id": "w1667002",
+   "parent": "f_sepiidae",
+   "ja": "コブシメ",
+   "sci": "Ascarosepion latimanus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "胴の長さが50cmほどになる大型のコウイカ。サンゴ礁の浅い海にすむ。",
+   "tier": 3
+  },
+  {
+   "id": "lmeghimatiumfruhstorferi",
+   "parent": "f_philomycidae",
+   "ja": "ヤマナメクジ",
+   "sci": "Meghimatium fruhstorferi",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "日本の山地にすむ大型のナメクジ。体長10cmを超えることがある。",
+   "tier": 3
+  },
+  {
+   "id": "ljynxtorquilla",
+   "parent": "f_picidae",
+   "ja": "アリスイ",
+   "sci": "Jynx torquilla",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "キツツキの仲間だが木に穴を掘らず、長い舌でアリを食べる鳥。首をくねらせる動きで知られる。",
+   "tier": 3
+  },
+  {
+   "id": "hambigolimaxvalentianus",
+   "parent": "stylommatophora",
+   "ja": "チャコウラナメクジ",
+   "sci": "Ambigolimax valentianus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ヨーロッパ原産の外来のナメクジ。背中の前の方に甲羅のような外套膜があり、町の家の周りでふつうに見られる。",
+   "tier": 2,
+   "sciSynonyms": [
+    "Lehmannia valentiana"
+   ]
+  },
+  {
+   "id": "c4rqt9",
+   "parent": "f_muricidae",
+   "ja": "クリフレイシ",
+   "sci": "Reishia luteostoma",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "岩礁の潮間帯にすむ巻貝で、殻の口の内側が黄色っぽい。WoRMSではレイシガイ（Reishia bronni）もこの種に含める。",
+   "tier": 4
+  },
+  {
+   "id": "c3vvnh",
+   "parent": "o_terebellida",
+   "ja": "チンチロフサゴカイ",
+   "sci": "Loimia verrucosa",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "砂泥の中に管をつくってすみ、頭から伸ばした多数の細長い触手で海底の餌を集めるフサゴカイの仲間。",
+   "tier": 4
+  },
+  {
+   "id": "hlottiagigantea",
+   "parent": "f_lottiidae",
+   "ja": "ナスビカサガイ",
+   "sci": "Lottia gigantea",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "北米の太平洋岸にすむ大型のカサガイ。岩の上に縄張りをもち、近づくほかの生き物を殻で押しのける。",
+   "verify": {
+    "ja": "和名は Catalogue of Life（BISMaL 由来）だけで確認"
+   },
+   "tier": 4
+  },
+  {
+   "id": "s597",
+   "parent": "f_cyprinidae",
+   "ja": "ギンブナ",
+   "sci": "Carassius sp.",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "日本各地の川や池にすむ。多くは雌だけで、ほかのフナなどの精子の刺激で卵が発生する（雌性発生）。",
+   "verify": {
+    "sci": "ギンブナには正式な学名が付いていない（Carassius sp.）"
+   },
+   "tier": 1
+  },
+  {
+   "id": "s591",
+   "parent": "f_cyprinidae",
+   "ja": "キンギョ",
+   "sci": "Carassius auratus",
+   "jaStatus": "standard",
+   "aliases": [
+    "デメキン",
+    "ランチュウ"
+   ],
+   "fact": "中国でフナから作り出された観賞魚。デメキン・ランチュウなどは品種で、種としては同じ。",
+   "tier": 1
+  },
+  {
+   "id": "s710",
+   "parent": "f_salmonidae",
+   "ja": "マスノスケ",
+   "sci": "Oncorhynchus tshawytscha",
+   "jaStatus": "standard",
+   "aliases": [
+    "キングサーモン"
+   ],
+   "fact": "太平洋で最も大きくなるサケの仲間。キングサーモンとも呼ばれる。",
+   "tier": 2
+  },
+  {
+   "id": "s2647",
+   "parent": "f_poeciliidae",
+   "ja": "グッピー",
+   "sci": "Poecilia reticulata",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "南米北部原産。雌の体内で卵がかえって子を産む（卵胎生）。雄はひれの色が派手。",
+   "tier": 2
+  },
+  {
+   "id": "s244",
+   "parent": "f_lepisosteidae",
+   "ja": "アリゲーターガー",
+   "sci": "Atractosteus spatula",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "北米南部の川にすむ大型魚。硬いガノイン鱗に覆われ、うきぶくろで空気呼吸もできる。日本では特定外来生物。",
+   "verify": {
+    "ja": "日本産魚類全種目録では標準和名がない扱い（引用符付き）。一般に使われる呼び名"
+   },
+   "tier": 2
+  },
+  {
+   "id": "s2775",
+   "parent": "f_pomacentridae",
+   "ja": "クマノミ",
+   "sci": "Amphiprion clarkii",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "イソギンチャクと共生する。群れで一番大きな個体が雌で、雌がいなくなると雄が雌に性転換する。",
+   "tier": 1
+  },
+  {
+   "id": "s353",
+   "parent": "f_muraenidae",
+   "ja": "ハナヒゲウツボ",
+   "sci": "Rhinomuraena quaesita",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "鼻先にひらひらした鼻管をもつウツボ。成長につれて体色が黒、青、黄色と変わる。",
+   "tier": 3
+  },
+  {
+   "id": "s2507",
+   "parent": "f_istiophoridae",
+   "ja": "クロカジキ",
+   "sci": "Makaira nigricans",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "外洋を速く泳ぐ大型魚。上あごが槍のように長く伸びる。",
+   "tier": 2
+  },
+  {
+   "id": "s2521",
+   "parent": "f_carangidae",
+   "ja": "ロウニンアジ",
+   "sci": "Caranx ignobilis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "熱帯の浅い海にすむ大型のアジ。全長1.5mを超えることもあり、釣りの対象として人気がある。",
+   "tier": 2
+  },
+  {
+   "id": "s2581",
+   "parent": "f_coryphaenidae",
+   "ja": "シイラ",
+   "sci": "Coryphaena hippurus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "外洋の表層を泳ぐ。流れ藻などの漂流物の下に集まる。雄は成長すると額が張り出す。",
+   "tier": 2
+  },
+  {
+   "id": "s2572",
+   "parent": "f_echeneidae",
+   "ja": "コバンザメ",
+   "sci": "Echeneis naucrates",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "頭の上の吸盤（形の変わった背びれ）で、サメやウミガメなどにくっつく。サメの仲間ではない。",
+   "tier": 1
+  },
+  {
+   "id": "s3796",
+   "parent": "f_centrarchidae",
+   "ja": "ブルーギル",
+   "sci": "Lepomis macrochirus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "北米原産。1960年に日本に持ち込まれ、各地の池や湖に広がった特定外来生物。",
+   "verify": {
+    "sci": "日本産魚類全種目録では亜種 L. macrochirus macrochirus として載る。本家では種として扱う"
+   },
+   "tier": 1
+  },
+  {
+   "id": "lpapiliobianor",
+   "parent": "papilionidae",
+   "ja": "カラスアゲハ",
+   "sci": "Papilio bianor",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "黒い翅に青緑の鱗粉が輝くアゲハ。幼虫はカラスザンショウなどミカン科の葉を食べる。",
+   "verify": {
+    "ja": "環境省の対象種一覧の表記。iNaturalist では「ヤエヤマカラスアゲハ」"
+   },
+   "tier": 2
+  },
+  {
+   "id": "ldanausplexippus",
+   "parent": "f_nymphalidae",
+   "ja": "オオカバマダラ",
+   "sci": "Danaus plexippus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "北米で秋に数千kmを渡り、メキシコの山地で集団で冬を越す。幼虫が食べるトウワタの毒を体にためる。",
+   "tier": 3
+  },
+  {
+   "id": "iattacusatlas",
+   "parent": "f_saturniidae",
+   "ja": "ヨナグニサン",
+   "sci": "Attacus atlas",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "翅を広げると20cmを超える世界最大級のガ。日本では与那国島・石垣島・西表島にすむ。成虫は口が退化していて何も食べない。",
+   "tier": 3
+  },
+  {
+   "id": "ioxyayezoensis",
+   "parent": "f_acrididae",
+   "ja": "コバネイナゴ",
+   "sci": "Oxya yezoensis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "田んぼなどの草地に多いイナゴ。佃煮などにして食べられる。",
+   "tier": 2
+  },
+  {
+   "id": "lischnuraasiatica",
+   "parent": "f_coenagrionidae",
+   "ja": "アジアイトトンボ",
+   "sci": "Ischnura asiatica",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "池や田んぼに多い小型のイトトンボ。雄は胸が緑色で、腹の先が青い。",
+   "tier": 3
+  },
+  {
+   "id": "w955994",
+   "parent": "f_ligiidae",
+   "ja": "フナムシ",
+   "sci": "Ligia exotica",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "岩の多い海岸を素早く走り回る、ワラジムシの仲間。えらで呼吸するが、水の中に長くはいられない。",
+   "tier": 2
+  },
+  {
+   "id": "c67yqj",
+   "parent": "f_babyloniidae",
+   "ja": "バイ",
+   "sci": "Babylonia japonica",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "砂の海底にすむ巻貝。死んだ魚などを食べる。食用。貝殻は「ばいごま」（ベーゴマ）の元になった。",
+   "tier": 3
+  },
+  {
+   "id": "w440388",
+   "parent": "f_cancridae",
+   "ja": "ホクヨウイチョウガニ",
+   "sci": "Metacarcinus magister",
+   "jaStatus": "standard",
+   "aliases": [
+    "ダンジネスクラブ"
+   ],
+   "fact": "北米の太平洋岸で食用に獲られるカニ。ダンジネスクラブとも呼ばれる。",
+   "tier": 3
+  },
+  {
+   "id": "hchelydraserpentina",
+   "parent": "f_chelydridae",
+   "ja": "カミツキガメ",
+   "sci": "Chelydra serpentina",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "北米〜中米原産。長い首を伸ばして強くかみつく。千葉県の印旛沼周辺などに定着した特定外来生物。",
+   "tier": 2
+  },
+  {
+   "id": "hpercaflavescens",
+   "parent": "f_percidae",
+   "ja": "イエローパーチ",
+   "sci": "Perca flavescens",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "北米の湖や川にすむ。黄色っぽい体に黒い縦じまがある。北米では釣りや食用の対象。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名のみで確認（標準和名リストなし）。英名の片仮名"
+   },
+   "tier": 3
+  },
+  {
+   "id": "hesoxlucius",
+   "parent": "f_esocidae",
+   "ja": "ノーザンパイク",
+   "sci": "Esox lucius",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "北半球の寒い地域の川や湖にすむ肉食魚。細長い体で、待ち伏せして魚などを襲う。",
+   "verify": {
+    "ja": "和名は Wikidata・iNaturalist の一致のみ。英名の片仮名"
+   },
+   "tier": 3
+  },
+  {
+   "id": "hgarrarufa",
+   "parent": "f_cyprinidae",
+   "ja": "ドクターフィッシュ",
+   "sci": "Garra rufa",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "西アジアの川にすむコイ科の魚。人の古い角質をついばむので、足湯の「フィッシュセラピー」に使われる。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名のみで確認（標準和名リストなし）"
+   },
+   "tier": 3
+  },
+  {
+   "id": "hpterophyllumscalare",
+   "parent": "f_cichlidae",
+   "ja": "エンゼルフィッシュ",
+   "sci": "Pterophyllum scalare",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "南米アマゾン川流域原産。上下に長く伸びたひれをもち、観賞魚として広く飼われる。",
+   "verify": {
+    "ja": "和名は iNaturalist の日本語名のみで確認（標準和名リストなし）。Wikidataは「スカラレ・エンゼル」"
+   },
+   "tier": 2
+  },
+  {
+   "id": "hparacheirodoninnesi",
+   "parent": "f_characidae",
+   "ja": "ネオンテトラ",
+   "sci": "Paracheirodon innesi",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "南米アマゾン川上流原産の小さな魚。体の横に青く光る線と赤い帯がある、代表的な観賞魚。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名のみで確認（標準和名リストなし）"
+   },
+   "tier": 2
+  },
+  {
+   "id": "hpygocentrusnattereri",
+   "parent": "f_serrasalmidae",
+   "ja": "ピラニア・ナッテリー",
+   "sci": "Pygocentrus nattereri",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "南米の川にすむピラニアの一種。鋭い歯をもち、群れでいることが多い。",
+   "verify": {
+    "ja": "和名は Wikidata のみで、学名をカタカナにした形（学術的な和名は未確認）"
+   },
+   "tier": 2
+  },
+  {
+   "id": "hsalminusbrasiliensis",
+   "parent": "f_bryconidae",
+   "ja": "ドラド",
+   "sci": "Salminus brasiliensis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "南米の大きな川にすむ、金色の大型肉食魚。釣りの対象として人気がある。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名のみで確認（標準和名リストなし）"
+   },
+   "tier": 3
+  },
+  {
+   "id": "harapaimagigas",
+   "parent": "f_arapaimidae",
+   "ja": "ピラルク",
+   "sci": "Arapaima gigas",
+   "jaStatus": "standard",
+   "aliases": [
+    "ピラルクー"
+   ],
+   "fact": "南米アマゾン川流域にすむ、世界最大級の淡水魚。うきぶくろで空気呼吸をするため、ときどき水面に上がってくる。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名のみで確認（標準和名リストなし）（ピラルクー）",
+    "sci": "Arapaima 属は複数種に分ける扱いがある"
+   },
+   "tier": 2
+  },
+  {
+   "id": "hpolypterusendlicherii",
+   "parent": "f_polypteridae",
+   "ja": "ポリプテルス・エンドリケリー",
+   "sci": "Polypterus endlicherii",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "西〜中央アフリカの川や湖にすむ大型のポリプテルス。体に黒っぽい帯がある。観賞魚として飼われる。",
+   "verify": {
+    "ja": "和名は iNaturalist のみで、学名をカタカナにした形（学術的な和名は未確認）"
+   },
+   "tier": 3
+  },
+  {
+   "id": "hmorphomenelaus",
+   "parent": "f_nymphalidae",
+   "ja": "メネラウスモルフォ",
+   "sci": "Morpho menelaus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "中南米の森にすむ。翅の青い輝きは色素ではなく、鱗粉の細かいつくりによる構造色。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名のみで確認（標準和名リストなし）"
+   },
+   "tier": 2
+  },
+  {
+   "id": "htrogonopterabrookiana",
+   "parent": "papilionidae",
+   "ja": "アカエリトリバネアゲハ",
+   "sci": "Trogonoptera brookiana",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "マレー半島・ボルネオ島・スマトラ島にすむ。黒い翅に緑の帯があり、首元が赤い。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名のみで確認（標準和名リストなし）"
+   },
+   "tier": 3
+  },
+  {
+   "id": "hornithopteraalexandrae",
+   "parent": "papilionidae",
+   "ja": "アレキサンドラトリバネアゲハ",
+   "sci": "Ornithoptera alexandrae",
+   "jaStatus": "standard",
+   "aliases": [
+    "アレクサンドラトリバネアゲハ"
+   ],
+   "fact": "ニューギニア島の一部だけにすむ、世界最大のチョウ。雌は翅を広げると25cmを超える。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名のみで確認（標準和名リストなし）（アレクサンドラトリバネアゲハ）"
+   },
+   "tier": 3
+  },
+  {
+   "id": "hchrysiridiarhipheus",
+   "parent": "f_uraniidae",
+   "ja": "ニシキオオツバメガ",
+   "sci": "Chrysiridia rhipheus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "マダガスカルにすむ、昼に飛ぶガ。虹色の翅は構造色で、チョウとよく間違えられる。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名のみで確認（標準和名リストなし）"
+   },
+   "tier": 3
+  },
+  {
+   "id": "hhymenopuscoronatus",
+   "parent": "f_hymenopodidae",
+   "ja": "ハナカマキリ",
+   "sci": "Hymenopus coronatus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "東南アジアにすむ。花びらのような脚と体の色で花にまぎれ、寄ってきた虫を捕らえる。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名のみで確認（標準和名リストなし）"
+   },
+   "tier": 2
+  },
+  {
+   "id": "hcatacanthusincarnatus",
+   "parent": "f_pentatomidae",
+   "ja": "ジンメンカメムシ",
+   "sci": "Catacanthus incarnatus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "東南アジアにすむ。背中の模様が人の顔のように見える。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名のみで確認（標準和名リストなし）"
+   },
+   "tier": 3
+  },
+  {
+   "id": "hmormolycephyllodes",
+   "parent": "carabidae",
+   "ja": "バイオリンムシ",
+   "sci": "Mormolyce phyllodes",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "東南アジアの森にすむオサムシの仲間。薄く広がった上翅で、体がバイオリンのような形に見える。",
+   "verify": {
+    "ja": "和名は iNaturalist の日本語名のみで確認（標準和名リストなし）"
+   },
+   "tier": 3
+  },
+  {
+   "id": "heupholusschoenherri",
+   "parent": "f_curculionidae",
+   "ja": "ショーエンヘルホウセキゾウムシ",
+   "sci": "Eupholus schoenherri",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ニューギニア島にすむ。青緑の金属光沢のある体に、黒い帯がある。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名のみで確認（標準和名リストなし）"
+   },
+   "tier": 4
+  },
+  {
+   "id": "hscarabaeussacer",
+   "parent": "scarabaeidae",
+   "ja": "ヒジリタマオシコガネ",
+   "sci": "Scarabaeus sacer",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "地中海沿岸などにすむ。動物のふんを丸めて転がす。古代エジプトでは太陽の神の象徴とされた。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名のみで確認（標準和名リストなし）"
+   },
+   "tier": 2
+  },
+  {
+   "id": "hgoliathusgoliatus",
+   "parent": "scarabaeidae",
+   "ja": "ゴライアスオオツノハナムグリ",
+   "sci": "Goliathus goliatus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "アフリカ中部・西部の森にすむ。世界で最も重い甲虫の一つ。",
+   "verify": {
+    "ja": "和名は iNaturalist の日本語名のみで確認（標準和名リストなし）"
+   },
+   "tier": 3
+  },
+  {
+   "id": "hphalacrognathusmuelleri",
+   "parent": "lucanidae",
+   "ja": "ニジイロクワガタ",
+   "sci": "Phalacrognathus muelleri",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "オーストラリア北東部とニューギニア島にすむ。体に虹色の金属光沢がある。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名のみで確認（標準和名リストなし）"
+   },
+   "tier": 2
+  },
+  {
+   "id": "hcyclommatusmetallifer",
+   "parent": "lucanidae",
+   "ja": "メタリフェルホソアカクワガタ",
+   "sci": "Cyclommatus metallifer",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "インドネシアのスラウェシ島などにすむ。雄は体に比べてとても長い大あごをもつ。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名のみで確認（標準和名リストなし）"
+   },
+   "tier": 3
+  },
+  {
+   "id": "hallotopusrosenbergi",
+   "parent": "lucanidae",
+   "ja": "オウゴンオニクワガタ",
+   "sci": "Allotopus rosenbergi",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "インドネシアのジャワ島にすむ。体に金色の光沢がある。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名のみで確認（標準和名リストなし）"
+   },
+   "tier": 3
+  },
+  {
+   "id": "hprosopocoilusgirafa",
+   "parent": "lucanidae",
+   "ja": "ギラファノコギリクワガタ",
+   "sci": "Prosopocoilus girafa",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "東南アジアからインドにかけてすむ。雄の大あごが長く、世界最長のクワガタとして知られる。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名のみで確認（標準和名リストなし）"
+   },
+   "tier": 2
+  },
+  {
+   "id": "hchalcosomachiron",
+   "parent": "scarabaeidae",
+   "ja": "コーカサスオオカブト",
+   "sci": "Chalcosoma chiron",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "東南アジアにすむ、アジア最大のカブトムシ。雄は3本の長い角をもつ。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名のみで確認（標準和名リストなし）"
+   },
+   "tier": 2
+  },
+  {
+   "id": "hmegasomaelephas",
+   "parent": "scarabaeidae",
+   "ja": "ゾウカブト",
+   "sci": "Megasoma elephas",
+   "jaStatus": "standard",
+   "aliases": [
+    "エレファスゾウカブト"
+   ],
+   "fact": "中南米にすむ大型のカブトムシ。体が細かい毛で覆われる。",
+   "verify": {
+    "ja": "和名は iNaturalist の日本語名（Wikidataは「エレファスゾウカブト」）"
+   },
+   "tier": 3
+  },
+  {
+   "id": "hpulchriphylliumgiganteum",
+   "parent": "f_phylliidae",
+   "ja": "オオコノハムシ",
+   "sci": "Pulchriphyllium giganteum",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "マレー半島などにすむ。体も脚も木の葉そっくりの形と色をしている。",
+   "verify": {
+    "ja": "和名は iNaturalist の日本語名のみで確認（標準和名リストなし）",
+    "sci": "以前は Phyllium 属とされていた"
+   },
+   "tier": 3
+  },
+  {
+   "id": "hhapalogasterdentata",
+   "parent": "f_lithodidae",
+   "ja": "ヒラトゲガニ",
+   "sci": "Hapalogaster dentata",
+   "jaStatus": "standard",
+   "aliases": [
+    "イボトゲガニ"
+   ],
+   "fact": "カニのような形だが、タラバガニと同じくヤドカリの仲間（異尾下目）。平たい体の甲や脚に毛やとげが生え、岩礁の石の下にすむ。",
+   "verify": {
+    "ja": "Catalogue of Life（BISMaL 由来）では「イボトゲガニ／ヒラトゲガニ」と2つの名を併記"
+   },
+   "tier": 4
+  },
+  {
+   "id": "harminapapillata",
+   "parent": "cladobranchia",
+   "ja": "ニュウトウタテジマウミウシ",
+   "sci": "Armina papillata",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "背中に縦じまと乳頭のような小さな突起が並ぶウミウシ。この仲間は砂地にすみ、ウミエラなどの刺胞動物を食べる。",
+   "tier": 4
+  },
+  {
+   "id": "s4847",
+   "parent": "anura",
+   "ja": "アフリカツメガエル",
+   "sci": "Xenopus laevis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "アフリカ南部原産のカエル。卵が大きく胚の操作がしやすいので、発生生物学の研究に古くから使われてきた。",
+   "tier": 2
+  },
+  {
+   "id": "c4jt63",
+   "parent": "nereididae",
+   "ja": "イソツルヒゲゴカイ",
+   "sci": "Platynereis dumerilii",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ゴカイの仲間。飼育して世代を重ねられるので、発生や体の進化を調べるモデル動物として使われる。",
+   "tier": 4
+  },
+  {
+   "id": "c9nyr",
+   "parent": "f_acroporidae",
+   "ja": "コユビミドリイシ",
+   "sci": "Acropora digitifera",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "沖縄などのサンゴ礁に多いミドリイシ。全ゲノムが読まれ、サンゴが環境の変化にどう応じるかの研究に使われる。",
+   "tier": 3
+  },
+  {
+   "id": "c783s7",
+   "parent": "f_cydippidae",
+   "ja": "テマリクラゲ",
+   "sci": "Pleurobrachia rhodopis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "丸い体から2本の長い触手を伸ばす有櫛動物（クシクラゲ）。櫛板を打って泳ぐ。",
+   "tier": 3
+  },
+  {
+   "id": "w117368",
+   "parent": "t_leptothecata",
+   "ja": "フサウミコップ",
+   "sci": "Clytia hemisphaerica",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ポリプとクラゲの両方の時期をもつヒドロ虫の仲間。全ゲノムが読まれ、刺胞動物の生活環の研究に使われる。",
+   "tier": 4
+  },
+  {
+   "id": "hxenopustropicalis",
+   "parent": "anura",
+   "ja": "ネッタイツメガエル",
+   "sci": "Xenopus tropicalis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "西アフリカ原産のツメガエル。世代時間が4～6か月と短く、遺伝学の研究に使われる。",
+   "verify": {
+    "ja": "和名は Wikidata・iNaturalist の日本語名による（標準和名リストでは未確認）"
+   },
+   "tier": 4
+  },
+  {
+   "id": "hpleurodeleswaltl",
+   "parent": "f_salamandridae",
+   "ja": "イベリアトゲイモリ",
+   "sci": "Pleurodeles waltl",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "イベリア半島などにすむイモリ。世代時間が短く、体の再生を調べる研究のモデルとして使われる。",
+   "verify": {
+    "ja": "和名は Wikidata・iNaturalist の日本語名による（標準和名リストでは未確認）"
+   },
+   "tier": 3
+  },
+  {
+   "id": "hbombyxmandarina",
+   "parent": "f_bombycidae",
+   "ja": "クワコ",
+   "sci": "Bombyx mandarina",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "桑の葉を食べる野生のガで、カイコの祖先にあたる種と考えられている。",
+   "verify": {
+    "ja": "和名は Wikidata・iNaturalist の日本語名による（標準和名リストでは未確認）"
+   },
+   "tier": 3
+  },
+  {
+   "id": "htriboliumcastaneum",
+   "parent": "coleoptera",
+   "ja": "コクヌストモドキ",
+   "sci": "Tribolium castaneum",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "小麦粉などを食べる小さな甲虫で、貯蔵穀物の害虫。飼いやすく、遺伝学のモデル昆虫として使われる。",
+   "verify": {
+    "ja": "和名は Wikidata・iNaturalist の日本語名による（標準和名リストでは未確認）"
+   },
+   "tier": 3
+  },
+  {
+   "id": "hpetromyzonmarinus",
+   "parent": "f_petromyzontidae",
+   "ja": "ウミヤツメ",
+   "sci": "Petromyzon marinus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "大西洋にすむヤツメウナギ。あごのない脊椎動物の代表としてゲノムが読まれ、脊椎動物の進化の研究に使われる。日本にはいない。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名だけで確認（iNaturalist・標準和名リストでは未確認）"
+   },
+   "tier": 3
+  },
+  {
+   "id": "hcallorhinchusmilii",
+   "parent": "o_chimaeriformes",
+   "ja": "ゾウギンザメ",
+   "sci": "Callorhinchus milii",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "南半球の海にすむギンザメの仲間。鼻先が象の鼻のように伸びる。軟骨魚類の代表としてゲノムが読まれた。",
+   "verify": {
+    "ja": "和名は Wikidata・iNaturalist の日本語名による（標準和名リストでは未確認）"
+   },
+   "tier": 3
+  },
+  {
+   "id": "hstrongylocentrotuspurpuratus",
+   "parent": "f_strongylocentrotidae",
+   "ja": "アメリカムラサキウニ",
+   "sci": "Strongylocentrotus purpuratus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "北米太平洋岸の岩礁にすむウニ。発生生物学の研究に使われ、ウニで最初に全ゲノムが読まれた。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名だけで確認（iNaturalist・標準和名リストでは未確認）"
+   },
+   "tier": 4
+  },
+  {
+   "id": "haplysiacalifornica",
+   "parent": "f_aplysiidae",
+   "ja": "ジャンボアメフラシ",
+   "sci": "Aplysia californica",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "北米太平洋岸にすむ大型のアメフラシ。神経細胞が大きく、学習や記憶のしくみを調べる研究に使われてきた。",
+   "verify": {
+    "ja": "和名は Wikidata・iNaturalist の日本語名による（標準和名リストでは未確認）"
+   },
+   "tier": 4
+  },
+  {
+   "id": "c3msj5",
+   "parent": "nemertea",
+   "ja": "イイジマヒモムシ",
+   "sci": "Hubrechtella ijimai",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "紐形動物（ヒモムシ）の仲間。種小名は日本の動物学者・飯島魁にちなむ。",
+   "tier": 4
+  },
+  {
+   "id": "c3mz7s",
+   "parent": "heterobranchia",
+   "ja": "ミスガイ",
+   "sci": "Hydatina physis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "薄く丸い殻に細い黒線の模様がある巻貝。殻から大きな体を広げて砂の上を這う。",
+   "tier": 4
+  },
+  {
+   "id": "c73p3p",
+   "parent": "f_trochidae",
+   "ja": "オキナワイシダタミ",
+   "sci": "Monodonta labio",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "潮間帯の岩の上にすむ巻貝。殻の表面に石畳のような粒の列が並ぶ。",
+   "tier": 4
+  },
+  {
+   "id": "cj6ps",
+   "parent": "f_branchiostomatidae",
+   "ja": "オナガナメクジウオ",
+   "sci": "Asymmetron lucayanum",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ナメクジウオの仲間（頭索動物）。生殖巣が体の右側にだけ並ぶ点で、ナメクジウオ属と見分けられる。",
+   "tier": 4
+  },
+  {
+   "id": "c4db5x",
+   "parent": "chaetognatha",
+   "ja": "キタヤムシ",
+   "sci": "Parasagitta elegans",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "北の海に多いヤムシ（毛顎動物）。体の横のひれで素早く動き、小さなプランクトンを捕らえる。",
+   "tier": 3
+  },
+  {
+   "id": "clltn",
+   "parent": "f_beroidae",
+   "ja": "シンカイウリクラゲ",
+   "sci": "Beroe abyssicola",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "触手のないウリクラゲの仲間（有櫛動物）。口を大きく開けて、ほかのクシクラゲを丸のみにする。",
+   "tier": 4
+  },
+  {
+   "id": "c75djh",
+   "parent": "annelida",
+   "ja": "チマキゴカイ",
+   "sci": "Owenia fusiformis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "砂粒や貝殻のかけらを貼り合わせた細い管にすむゴカイ。",
+   "tier": 4
+  },
+  {
+   "id": "c8nf8",
+   "parent": "t_siphonophorae",
+   "ja": "ハコクラゲモドキ",
+   "sci": "Abylopsis tetragona",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "クダクラゲの仲間。役割の違う多くの個体がつながって、1つの群体として泳ぐ。",
+   "tier": 4
+  },
+  {
+   "id": "c472yn",
+   "parent": "phyllodocida",
+   "ja": "ハヤテシロガネゴカイ",
+   "sci": "Nephtys caeca",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "シロガネゴカイの仲間。砂の中を素早く潜り、小さな動物を捕らえて食べる。",
+   "tier": 4
+  },
+  {
+   "id": "w111802",
+   "parent": "f_barentsiidae",
+   "ja": "ヒメスズコケムシ",
+   "sci": "Barentsia gracilis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "内肛動物（スズコケムシの仲間）。細い柄の先に触手の冠をもつ小さな個体が、群体をつくる。",
+   "tier": 4
+  },
+  {
+   "id": "w128547",
+   "parent": "f_phoronidae",
+   "ja": "ホウキムシ",
+   "sci": "Phoronis australis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "箒虫動物。管の中にすみ、馬蹄形の触手冠で水中の餌をこしとる。ハナギンチャクの管の中に入り込んで暮らすことが多い。",
+   "tier": 3
+  },
+  {
+   "id": "w1297885",
+   "parent": "f_eunicidae",
+   "ja": "モミアゲムシ",
+   "sci": "Paucibranchia bellii",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "イソメの仲間の多毛類（環形動物）。",
+   "tier": 4
+  },
+  {
+   "id": "hspongillalacustris",
+   "parent": "f_spongillidae",
+   "ja": "ヌマカイメン",
+   "sci": "Spongilla lacustris",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "湖や川の石や木の枝につく淡水の海綿。冬を越すときは、芽球という小さな粒を作って休眠する。",
+   "verify": {
+    "ja": "和名は Wikidata・iNaturalist の日本語名による（標準和名リストでは未確認）"
+   },
+   "tier": 3
+  },
+  {
+   "id": "hcraspedacustasowerbii",
+   "parent": "f_olindiidae",
+   "ja": "マミズクラゲ",
+   "sci": "Craspedacusta sowerbii",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "池や湖などの淡水にすむ小さなクラゲ。年によって突然たくさん現れることがある。",
+   "verify": {
+    "ja": "和名は Wikidata・iNaturalist の日本語名による（標準和名リストでは未確認）"
+   },
+   "tier": 3
+  },
+  {
+   "id": "hhypsibiusdujardini",
+   "parent": "o_parachela",
+   "ja": "ドゥジャルダンヤマクマムシ",
+   "sci": "Hypsibius dujardini",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "実験室で飼いやすいクマムシで、発生や乾燥への強さを調べる研究に使われる。",
+   "verify": {
+    "ja": "和名は Wikidata・iNaturalist の日本語名による（標準和名リストでは未確認）"
+   },
+   "tier": 4
+  },
+  {
+   "id": "hlimuluspolyphemus",
+   "parent": "f_limulidae",
+   "ja": "アメリカカブトガニ",
+   "sci": "Limulus polyphemus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "北米の大西洋岸にすむカブトガニ。青い血液の成分から、細菌の毒素を調べる検査薬が作られる。",
+   "verify": {
+    "ja": "和名は Wikidata・iNaturalist の日本語名による（標準和名リストでは未確認）"
+   },
+   "tier": 3
+  },
+  {
+   "id": "hphagocatavivida",
+   "parent": "f_planariidae",
+   "ja": "ミヤマウズムシ",
+   "sci": "Phagocata vivida",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "山地の冷たい渓流や湧き水にすむ淡水のウズムシ。",
+   "tier": 3
+  },
+  {
+   "id": "hphagocatakawakatsui",
+   "parent": "f_planariidae",
+   "ja": "コガタウズムシ",
+   "sci": "Phagocata kawakatsui",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ミヤマウズムシと同じ Phagocata 属の、小型の淡水のウズムシ。",
+   "tier": 4
+  },
+  {
+   "id": "hseidliaauriculata",
+   "parent": "f_planariidae",
+   "ja": "カズメウズムシ",
+   "sci": "Seidlia auriculata",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "頭の縁に沿って小さな眼がたくさん並ぶ淡水のウズムシ。和名の「カズメ」は「数目」で、眼の多さにちなむ。",
+   "tier": 4
+  },
+  {
+   "id": "hbdellocephalabrunnea",
+   "parent": "f_dendrocoelidae",
+   "ja": "イズミオオウズムシ",
+   "sci": "Bdellocephala brunnea",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "湧き水や流れの緩い川にすむ、大型の淡水のウズムシ。",
+   "tier": 4
+  },
+  {
+   "id": "hdugesiaryukyuensis",
+   "parent": "f_dugesiidae",
+   "ja": "リュウキュウナミウズムシ",
+   "sci": "Dugesia ryukyuensis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "南西諸島などにすむ、ナミウズムシに近い種。無性生殖をする個体を有性生殖へ切り替える「有性化」の研究に使われる。",
+   "tier": 4
+  },
+  {
+   "id": "hbipaliumfuscatum",
+   "parent": "f_geoplanidae",
+   "ja": "クロイロコウガイビル",
+   "sci": "Bipalium fuscatum",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "黒褐色の体をもつコウガイビル。人家の庭や畑など身近な場所でよく見られる。",
+   "tier": 3
+  },
+  {
+   "id": "hplatydemusmanokwari",
+   "parent": "f_geoplanidae",
+   "ja": "ニューギニアヤリガタリクウズムシ",
+   "sci": "Platydemus manokwari",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "カタツムリなどを食べる陸生のウズムシ。各地の島に持ち込まれ、固有のカタツムリを減らす外来種として問題になっている。",
+   "tier": 3
+  },
+  {
+   "id": "hmesostomalingua",
+   "parent": "rhabdocoela",
+   "ja": "タンボヒメウズムシ",
+   "sci": "Mesostoma lingua",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "田んぼや水たまりにすむ小さなウズムシ。プラナリア（三岐腸目）とは別の目に属する。",
+   "tier": 4
+  },
+  {
+   "id": "hstomolophusmeleagris",
+   "parent": "t_rhizostomeae",
+   "ja": "ホウガンクラゲ",
+   "sci": "Stomolophus meleagris",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "丸く硬いかさをもつ根口クラゲ。アメリカ大陸の暖かい海に多く、とって食用に加工される。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名だけで確認（iNaturalist・標準和名リストでは未確認）"
+   },
+   "tier": 4
+  },
+  {
+   "id": "hbothrioplanasemperi",
+   "parent": "platyhelminthes",
+   "ja": "ヒメヒラウズムシ",
+   "sci": "Bothrioplana semperi",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "淡水にすむ小さな扁形動物。Bothrioplanida という独立した目に分けられる。",
+   "verify": {
+    "ja": "和名は iNaturalist の日本語名だけで確認（Wikidata・標準和名リストでは未確認）"
+   },
+   "tier": 4
+  },
+  {
+   "id": "hschmidteamediterranea",
+   "parent": "f_dugesiidae",
+   "ja": "チチュウカイナミウズムシ",
+   "sci": "Schmidtea mediterranea",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "地中海沿岸の淡水にすむプラナリア。体を切っても全身を再生する力が強く、幹細胞と再生の研究のモデルとして使われる。",
+   "verify": {
+    "ja": "和名は iNaturalist の日本語名だけで確認（Wikidata・標準和名リストでは未確認）"
+   },
+   "tier": 3
+  },
+  {
+   "id": "heudigraphistaiwaniensis",
+   "parent": "diplopoda",
+   "ja": "タイワンフサヤスデ",
+   "sci": "Eudigraphis taiwaniensis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "体に房のような毛の束をもつ小さなヤスデ（フサヤスデ目）。",
+   "verify": {
+    "ja": "和名は iNaturalist の日本語名だけで確認（Wikidata・標準和名リストでは未確認）"
+   },
+   "tier": 4
+  },
+  {
+   "id": "hfolsomiacandida",
+   "parent": "collembola",
+   "ja": "オオフォルソムトビムシ",
+   "sci": "Folsomia candida",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "土の中にすむ白いトビムシ。雌だけで増え、土の汚れが生き物に与える影響を調べる試験に使われる。",
+   "verify": {
+    "ja": "和名は iNaturalist の日本語名だけで確認（Wikidata・標準和名リストでは未確認）"
+   },
+   "tier": 4
+  },
+  {
+   "id": "hmacracanthorhynchushirudinaceus",
+   "parent": "acanthocephala",
+   "ja": "大鉤頭虫",
+   "sci": "Macracanthorhynchus hirudinaceus",
+   "jaStatus": "standard",
+   "aliases": [
+    "ダイコウトウチュウ"
+   ],
+   "fact": "ブタの腸に寄生する大型の鉤頭虫。コガネムシの仲間の幼虫を中間宿主にする。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名だけで確認（iNaturalist・標準和名リストでは未確認）"
+   },
+   "tier": 4
+  },
+  {
+   "id": "hhaemonchuscontortus",
+   "parent": "rhabditina",
+   "ja": "捻転胃虫",
+   "sci": "Haemonchus contortus",
+   "jaStatus": "standard",
+   "aliases": [
+    "ネンテンイチュウ"
+   ],
+   "fact": "ヒツジやヤギの胃に寄生する線虫。血を吸って家畜に貧血を起こす。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名だけで確認（iNaturalist・標準和名リストでは未確認）"
+   },
+   "tier": 4
+  },
+  {
+   "id": "hloaloa",
+   "parent": "f_onchocercidae",
+   "ja": "ロア糸状虫",
+   "sci": "Loa loa",
+   "jaStatus": "standard",
+   "aliases": [
+    "ロアシジョウチュウ"
+   ],
+   "fact": "アフリカの中部・西部でアブが運ぶ糸状虫。成虫が人の皮膚の下や目の結膜の下を動き回る。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名だけで確認（iNaturalist・標準和名リストでは未確認）"
+   },
+   "tier": 3
+  },
+  {
+   "id": "htrichurismuris",
+   "parent": "o_trichinellida",
+   "ja": "ネズミ鞭虫",
+   "sci": "Trichuris muris",
+   "jaStatus": "standard",
+   "aliases": [
+    "ネズミベンチュウ"
+   ],
+   "fact": "ネズミの大腸に寄生する鞭虫。人の鞭虫症を調べる研究のモデルとして使われる。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名だけで確認（iNaturalist・標準和名リストでは未確認）"
+   },
+   "tier": 4
   }
  ]
 }
