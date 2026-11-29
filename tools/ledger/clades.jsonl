@@ -2488,12 +2488,16 @@
 {"id": "g_lycodon", "parent": "sf_colubrinae", "ja": "オオカミヘビ属", "sci": "Lycodon", "rank": "属", "desc": ""}
 {"id": "g_euprepiophis", "parent": "sf_colubrinae", "ja": "ジムグリ属", "sci": "Euprepiophis", "rank": "属", "desc": ""}
 {"id": "g_elaphe", "parent": "sf_colubrinae", "ja": "ナメラ属", "sci": "Elaphe", "rank": "属", "desc": ""}
+{"id": "g_lampropeltis", "parent": "sf_colubrinae", "ja": "Lampropeltis", "sci": "Lampropeltis", "rank": "属", "desc": ""}
+{"id": "g_pantherophis", "parent": "sf_colubrinae", "ja": "Pantherophis", "sci": "Pantherophis", "rank": "属", "desc": ""}
 {"id": "sf_calamariinae", "parent": "f_colubridae", "ja": "ヒメヘビ亜科", "sci": "Calamariinae", "rank": "亜科", "desc": ""}
 {"id": "g_calamaria", "parent": "sf_calamariinae", "ja": "ヒメヘビ属", "sci": "Calamaria", "rank": "属", "desc": ""}
 {"id": "sf_natricinae", "parent": "f_colubridae", "ja": "ユウダ亜科", "sci": "Natricinae", "rank": "亜科", "desc": ""}
 {"id": "g_opisthotropis", "parent": "sf_natricinae", "ja": "サワヘビ属", "sci": "Opisthotropis", "rank": "属", "desc": ""}
 {"id": "g_hebius", "parent": "sf_natricinae", "ja": "ヒバカリ属", "sci": "Hebius", "rank": "属", "desc": ""}
 {"id": "g_rhabdophis", "parent": "sf_natricinae", "ja": "ヤマカガシ属", "sci": "Rhabdophis", "rank": "属", "desc": ""}
+{"id": "sf_dipsadinae", "parent": "f_colubridae", "ja": "Dipsadinae", "sci": "Dipsadinae", "rank": "亜科", "desc": ""}
+{"id": "g_heterodon", "parent": "sf_dipsadinae", "ja": "Heterodon", "sci": "Heterodon", "rank": "属", "desc": ""}
 {"id": "f_elapidae", "parent": "colubroidea", "ja": "コブラ科", "sci": "Elapidae", "rank": "科", "desc": "キングコブラやウミヘビ類を含む科。Lamprophiidae と姉妹群になり、ナミヘビ科とは別の系統である。", "main": {"order": 319}}
 {"id": "sf_elapinae", "parent": "f_elapidae", "ja": "コブラ亜科", "sci": "Elapinae", "rank": "亜科", "desc": ""}
 {"id": "g_sinomicrurus", "parent": "sf_elapinae", "ja": "ワモンベニヘビ属", "sci": "Sinomicrurus", "rank": "属", "desc": ""}
@@ -11299,6 +11303,7 @@
 {"id": "g_danio_danionidae", "parent": "f_danionidae", "ja": "Danio", "sci": "Danio", "rank": "属", "desc": ""}
 {"id": "g_ambystoma_ambystomatidae", "parent": "f_ambystomatidae", "ja": "Ambystoma", "sci": "Ambystoma", "rank": "属", "desc": ""}
 {"id": "g_malayopython_pythonidae", "parent": "f_pythonidae", "ja": "Malayopython", "sci": "Malayopython", "rank": "属", "desc": ""}
+{"id": "g_python_pythonidae", "parent": "f_pythonidae", "ja": "Python", "sci": "Python", "rank": "属", "desc": ""}
 {"id": "g_varanus_varanidae", "parent": "f_varanidae", "ja": "Varanus", "sci": "Varanus", "rank": "属", "desc": ""}
 {"id": "g_ophiophagus_elapinae", "parent": "sf_elapinae", "ja": "Ophiophagus", "sci": "Ophiophagus", "rank": "属", "desc": ""}
 {"id": "g_chelonoidis_testudinidae", "parent": "f_testudinidae", "ja": "Chelonoidis", "sci": "Chelonoidis", "rank": "属", "desc": ""}
