@@ -4998,7 +4998,7 @@
 {"id": "s5001", "parent": "g_protobothrops", "ja": "タイワンハブ", "sci": "Protobothrops mucrosquamatus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 2}
 {"id": "s5002", "parent": "g_protobothrops", "ja": "トカラハブ", "sci": "Protobothrops tokarensis", "jaStatus": "standard", "aliases": [], "fact": "トカラ列島の宝島と小宝島だけにすむハブの仲間。ハブより小さい。", "tier": 2, "main": {"order": 957, "tier": 4}}
 {"id": "s5003", "parent": "g_protobothrops", "ja": "ハブ", "sci": "Protobothrops flavoviridis", "jaStatus": "standard", "aliases": [], "fact": "南西諸島にすむ毒ヘビ。夜に活動する。", "tier": 1, "gbif": 2444178, "groups": ["ヘビ"], "main": {"order": 177, "id": "habu"}}
-{"id": "s5004", "parent": "g_gloydius", "ja": "ツシママムシ", "sci": "Gloydius tsushimaensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 2}
+{"id": "s5004", "parent": "g_gloydius", "ja": "ツシママムシ", "sci": "Gloydius tsushimaensis", "jaStatus": "standard", "aliases": [], "fact": "対馬だけにすむマムシ。", "tier": 2, "gbif": 2444579, "main": {"order": 1130}}
 {"id": "s5005", "parent": "g_gloydius", "ja": "ニホンマムシ", "sci": "Gloydius blomhoffii", "jaStatus": "standard", "aliases": ["マムシ"], "fact": "卵ではなく子ヘビを産む。", "tier": 1, "gbif": 8963116, "groups": ["ヘビ"], "main": {"order": 178, "id": "nihonmamushi"}}
 {"id": "s5006", "parent": "g_ovophis", "ja": "ヒメハブ", "sci": "Ovophis okinavensis", "jaStatus": "standard", "aliases": [], "fact": "奄美・沖縄諸島にすむ、太く短い体のクサリヘビ。動きが遅く、カエルなどを食べる。毒はハブより弱い。", "tier": 2, "main": {"order": 958, "tier": 3}}
 {"id": "coelacanth", "parent": "g_latimeria_sarcopterygii", "ja": "シーラカンス", "sci": "Latimeria chalumnae", "jaStatus": "standard", "aliases": ["ラティメリア"], "fact": "1938年に南アフリカ沖で生きた個体が見つかった。2013年にゲノムが読まれ、遺伝子の変化がほかの脊椎動物より遅いことが分かった。", "tier": 1, "gbif": 2441273, "main": {"order": 35}}

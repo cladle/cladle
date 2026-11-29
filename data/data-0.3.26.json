@@ -22752,6 +22752,17 @@
    },
    "tier": 3,
    "gbif": 2465380
+  },
+  {
+   "id": "s5004",
+   "parent": "viperidae",
+   "ja": "ツシママムシ",
+   "sci": "Gloydius tsushimaensis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "対馬だけにすむマムシ。",
+   "tier": 2,
+   "gbif": 2444579
   }
  ]
 }
