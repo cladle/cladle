@@ -10767,7 +10767,7 @@
 {"id": "g_gyrinus_gyrinidae", "parent": "f_gyrinidae", "ja": "Gyrinus", "sci": "Gyrinus", "rank": "属", "desc": ""}
 {"id": "f_pentatomidae", "parent": "t_pentatomoidea", "ja": "カメムシ科", "sci": "Pentatomidae", "rank": "科", "desc": "", "main": {"order": 860}}
 {"id": "g_erthesina_pentatomidae", "parent": "f_pentatomidae", "ja": "Erthesina", "sci": "Erthesina", "rank": "属", "desc": ""}
-{"id": "t_acrididea", "parent": "orthoptera", "ja": "バッタ下目", "sci": "Acrididea", "rank": "下目", "desc": "バッタ・イナゴ・オンブバッタなどの下目。近縁のキリギリス・コオロギの仲間と違い、触角が短く、後ろ脚と前翅をこすって鳴き、耳（鼓膜）は腹の付け根にある。"}
+{"id": "t_acrididea", "parent": "t_caelifera", "ja": "バッタ下目", "sci": "Acrididea", "rank": "下目", "desc": "バッタ・イナゴ・オンブバッタなどの下目。近縁のキリギリス・コオロギの仲間と違い、触角が短く、後ろ脚と前翅をこすって鳴き、耳（鼓膜）は腹の付け根にある。"}
 {"id": "f_acrididae", "parent": "t_acrididea", "ja": "バッタ科", "sci": "Acrididae", "rank": "科", "desc": "", "main": {"order": 861}}
 {"id": "g_patanga_acrididae", "parent": "sf_cyrtacanthacridinae", "ja": "Patanga", "sci": "Patanga", "rank": "属", "desc": ""}
 {"id": "f_chrysomelidae", "parent": "t_polyphaga", "ja": "ハムシ科", "sci": "Chrysomelidae", "rank": "科", "desc": "", "main": {"order": 862}}
@@ -10800,7 +10800,7 @@
 {"id": "t_blaberoidea", "parent": "blattodea", "ja": "Blaberoidea", "sci": "Blaberoidea", "rank": "上科", "desc": ""}
 {"id": "f_blattellidae", "parent": "t_blaberoidea", "ja": "Blattellidae", "sci": "Blattellidae", "rank": "科", "desc": "", "main": {"order": 866}}
 {"id": "g_blattella_blattellidae", "parent": "f_blattellidae", "ja": "Blattella", "sci": "Blattella", "rank": "属", "desc": ""}
-{"id": "t_ensifera", "parent": "orthoptera", "ja": "キリギリス亜目", "sci": "Ensifera", "rank": "亜目", "desc": "キリギリス・コオロギ・カマドウマ・ケラなどの亜目。近縁のバッタの仲間と違い、触角が体より長く、鳴く種は前翅をこすり合わせて鳴き、音を聞く耳（鼓膜）は前脚にある。"}
+{"id": "t_ensifera", "parent": "orthoptera", "ja": "キリギリス亜目", "sci": "Ensifera", "rank": "亜目", "desc": "キリギリス・コオロギ・カマドウマ・ケラなどの亜目。近縁のバッタの仲間と違い、触角が体より長く、鳴く種は前翅をこすり合わせて鳴き、音を聞く耳（鼓膜）は前脚にある。", "main": {"order": 1154}}
 {"id": "t_gryllidea", "parent": "t_ensifera", "ja": "コオロギ下目", "sci": "Gryllidea", "rank": "下目", "desc": "コオロギ・スズムシ・ケラなどの下目。近縁のキリギリス類と違い、跗節が3節で、雌の産卵管は針のように細い。"}
 {"id": "t_grylloidea", "parent": "t_gryllidea", "ja": "コオロギ上科", "sci": "Grylloidea", "rank": "上科", "desc": ""}
 {"id": "f_gryllidae", "parent": "t_grylloidea", "ja": "コオロギ科", "sci": "Gryllidae", "rank": "科", "desc": "", "main": {"order": 867}}
@@ -10843,7 +10843,7 @@
 {"id": "g_ducetia_tettigoniidae", "parent": "sf_phaneropterinae", "ja": "Ducetia", "sci": "Ducetia", "rank": "属", "desc": ""}
 {"id": "g_propylea_coccinellidae", "parent": "coccinellidae", "ja": "Propylea", "sci": "Propylea", "rank": "属", "desc": ""}
 {"id": "g_lymantria_erebidae", "parent": "sf_lymantriinae", "ja": "Lymantria", "sci": "Lymantria", "rank": "属", "desc": ""}
-{"id": "f_mogoplistidae", "parent": "t_grylloidea", "ja": "カネタタキ科", "sci": "Mogoplistidae", "rank": "科", "desc": ""}
+{"id": "f_mogoplistidae", "parent": "t_grylloidea", "ja": "カネタタキ科", "sci": "Mogoplistidae", "rank": "科", "desc": "", "main": {"order": 1155}}
 {"id": "g_ornebius_mogoplistidae", "parent": "f_mogoplistidae", "ja": "Ornebius", "sci": "Ornebius", "rank": "属", "desc": ""}
 {"id": "g_poecilocoris_scutelleridae", "parent": "f_scutelleridae", "ja": "Poecilocoris", "sci": "Poecilocoris", "rank": "属", "desc": ""}
 {"id": "g_bombus_apidae", "parent": "sf_apinae", "ja": "Bombus", "sci": "Bombus", "rank": "属", "desc": ""}
@@ -12181,3 +12181,23 @@
 {"id": "g_loa", "parent": "f_onchocercidae", "ja": "Loa", "sci": "Loa", "rank": "属", "desc": ""}
 {"id": "f_trichuridae", "parent": "o_trichinellida", "ja": "Trichuridae", "sci": "Trichuridae", "rank": "科", "desc": ""}
 {"id": "g_trichuris", "parent": "f_trichuridae", "ja": "Trichuris", "sci": "Trichuris", "rank": "属", "desc": ""}
+{"id": "t_caelifera", "parent": "orthoptera", "ja": "バッタ亜目", "sci": "Caelifera", "rank": "亜目", "desc": "", "main": {"order": 1156}}
+{"id": "f_tetrigidae", "parent": "t_acrididea", "ja": "ヒシバッタ科", "sci": "Tetrigidae", "rank": "科", "desc": "", "main": {"order": 1157}}
+{"id": "f_tridactylidae", "parent": "t_caelifera", "ja": "ノミバッタ科", "sci": "Tridactylidae", "rank": "科", "desc": "", "main": {"order": 1158}}
+{"id": "f_trigonidiidae", "parent": "t_grylloidea", "ja": "ヒバリモドキ科", "sci": "Trigonidiidae", "rank": "科", "desc": "", "main": {"order": 1159}}
+{"id": "sf_hexacentrinae", "parent": "f_tettigoniidae", "ja": "Hexacentrinae", "sci": "Hexacentrinae", "rank": "亜科", "desc": ""}
+{"id": "g_hexacentrus_tettigoniidae", "parent": "sf_hexacentrinae", "ja": "Hexacentrus", "sci": "Hexacentrus", "rank": "属", "desc": ""}
+{"id": "g_tetrix_tetrigidae", "parent": "f_tetrigidae", "ja": "Tetrix", "sci": "Tetrix", "rank": "属", "desc": ""}
+{"id": "g_acheta_gryllidae", "parent": "sf_gryllinae", "ja": "Acheta", "sci": "Acheta", "rank": "属", "desc": ""}
+{"id": "g_gryllus_gryllidae", "parent": "sf_gryllinae", "ja": "Gryllus", "sci": "Gryllus", "rank": "属", "desc": ""}
+{"id": "g_velarifictorus_gryllidae", "parent": "sf_gryllinae", "ja": "Velarifictorus", "sci": "Velarifictorus", "rank": "属", "desc": ""}
+{"id": "g_loxoblemmus_gryllidae", "parent": "sf_gryllinae", "ja": "Loxoblemmus", "sci": "Loxoblemmus", "rank": "属", "desc": ""}
+{"id": "g_schistocerca_acrididae", "parent": "sf_cyrtacanthacridinae", "ja": "Schistocerca", "sci": "Schistocerca", "rank": "属", "desc": ""}
+{"id": "g_gastrimargus_acrididae", "parent": "sf_oedipodinae", "ja": "Gastrimargus", "sci": "Gastrimargus", "rank": "属", "desc": ""}
+{"id": "g_eusphingonotus_acrididae", "parent": "sf_oedipodinae", "ja": "Eusphingonotus", "sci": "Eusphingonotus", "rank": "属", "desc": ""}
+{"id": "g_epacromius_acrididae", "parent": "sf_oedipodinae", "ja": "Epacromius", "sci": "Epacromius", "rank": "属", "desc": ""}
+{"id": "g_mongolotettix_acrididae", "parent": "sf_gomphocerinae", "ja": "Mongolotettix", "sci": "Mongolotettix", "rank": "属", "desc": ""}
+{"id": "g_oecanthus_oecanthidae", "parent": "f_oecanthidae", "ja": "Oecanthus", "sci": "Oecanthus", "rank": "属", "desc": ""}
+{"id": "g_xya_tridactylidae", "parent": "f_tridactylidae", "ja": "Xya", "sci": "Xya", "rank": "属", "desc": ""}
+{"id": "g_svistella_trigonidiidae", "parent": "f_trigonidiidae", "ja": "Svistella", "sci": "Svistella", "rank": "属", "desc": ""}
+{"id": "g_ruspolia_tettigoniidae", "parent": "sf_conocephalinae", "ja": "Ruspolia", "sci": "Ruspolia", "rank": "属", "desc": ""}

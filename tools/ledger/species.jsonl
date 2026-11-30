@@ -19656,7 +19656,7 @@
 {"id": "igyrinusminutus", "parent": "g_gyrinus_gyrinidae", "ja": "エゾヒメミズスマシ", "sci": "Gyrinus minutus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "ierthesinafullo", "parent": "g_erthesina_pentatomidae", "ja": "キマダラカメムシ", "sci": "Erthesina fullo", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "ieuremamandarina", "parent": "g_eurema_pieridae", "ja": "キタキチョウ", "sci": "Eurema mandarina", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "ipatangajaponica", "parent": "g_patanga_acrididae", "ja": "ツチイナゴ", "sci": "Patanga japonica", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "ipatangajaponica", "parent": "g_patanga_acrididae", "ja": "ツチイナゴ", "sci": "Patanga japonica", "jaStatus": "standard", "aliases": [], "fact": "大型のバッタ。成虫で冬を越し、目の下に涙のような黒い筋がある。", "tier": 4, "main": {"tier": 3, "order": 1131}}
 {"id": "iaulacophoranigripennis", "parent": "g_aulacophora_chrysomelidae", "ja": "クロウリハムシ", "sci": "Aulacophora nigripennis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "iglauciassubpunctatus", "parent": "g_glaucias_pentatomidae", "ja": "ツヤアオカメムシ", "sci": "Glaucias subpunctatus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "iexomalaorientalis", "parent": "g_exomala_scarabaeidae", "ja": "セマダラコガネ", "sci": "Exomala orientalis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -19693,7 +19693,7 @@
 {"id": "ixylocopatranquebarorum", "parent": "g_xylocopa_apidae", "ja": "タイワンタケクマバチ", "sci": "Xylocopa tranquebarorum", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "iriptortuspedestris", "parent": "g_riptortus_alydidae", "ja": "ホソヘリカメムシ", "sci": "Riptortus pedestris", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "ioxyayezoensis", "parent": "g_oxya_acrididae", "ja": "コバネイナゴ", "sci": "Oxya yezoensis", "jaStatus": "standard", "aliases": [], "fact": "田んぼなどの草地に多いイナゴ。佃煮などにして食べられる。", "tier": 4, "main": {"order": 1046, "tier": 2}}
-{"id": "itettigoniaorientalis", "parent": "g_tettigonia_tettigoniidae", "ja": "ヤブキリ", "sci": "Tettigonia orientalis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "itettigoniaorientalis", "parent": "g_tettigonia_tettigoniidae", "ja": "ヤブキリ", "sci": "Tettigonia orientalis", "jaStatus": "standard", "aliases": [], "fact": "大型のキリギリスの仲間。木や藪の上にすみ、ほかの虫も捕らえて食べる。", "tier": 4, "main": {"tier": 3, "order": 1132}}
 {"id": "iacanthocorissordidus", "parent": "g_acanthocoris_coreidae", "ja": "ホオズキカメムシ", "sci": "Acanthocoris sordidus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "iorthetrumjaponicum", "parent": "g_orthetrum_libellulidae", "ja": "シオヤトンボ", "sci": "Orthetrum japonicum", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "iparagleneafortunei", "parent": "g_paraglenea_cerambycidae", "ja": "ラミーカミキリ", "sci": "Paraglenea fortunei", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -19706,7 +19706,7 @@
 {"id": "iducetiajaponica", "parent": "g_ducetia_tettigoniidae", "ja": "セスジツユムシ", "sci": "Ducetia japonica", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "ipropyleajaponica", "parent": "g_propylea_coccinellidae", "ja": "ヒメカメノコテントウ", "sci": "Propylea japonica", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "ilymantriadispar", "parent": "g_lymantria_erebidae", "ja": "マイマイガ", "sci": "Lymantria dispar", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "iornebiuskanetataki", "parent": "g_ornebius_mogoplistidae", "ja": "カネタタキ", "sci": "Ornebius kanetataki", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "iornebiuskanetataki", "parent": "g_ornebius_mogoplistidae", "ja": "カネタタキ", "sci": "Ornebius kanetataki", "jaStatus": "standard", "aliases": [], "fact": "翅がほとんど目立たない小さなコオロギの仲間。「チン、チン」と鉦をたたくような声で鳴く。", "tier": 4, "main": {"tier": 3, "order": 1133}}
 {"id": "ipoecilocorislewisi", "parent": "g_poecilocoris_scutelleridae", "ja": "アカスジキンカメムシ", "sci": "Poecilocoris lewisi", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "ibombusdiversus", "parent": "g_bombus_apidae", "ja": "トラマルハナバチ", "sci": "Bombus diversus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "icyanahamata", "parent": "g_cyana_erebidae", "ja": "アカスジシロコケガ", "sci": "Cyana hamata", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -19752,7 +19752,7 @@
 {"id": "iarhopalabazalus", "parent": "g_arhopala_lycaenidae", "ja": "ムラサキツバメ", "sci": "Arhopala bazalus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "ieudocimatyrannus", "parent": "g_eudocima_erebidae", "ja": "アケビコノハ", "sci": "Eudocima tyrannus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "isipalinusgigas", "parent": "g_sipalinus_dryophthoridae", "ja": "オオゾウムシ", "sci": "Sipalinus gigas", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "iphaneropterafalcata", "parent": "g_phaneroptera_tettigoniidae", "ja": "ツユムシ", "sci": "Phaneroptera falcata", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "iphaneropterafalcata", "parent": "g_phaneroptera_tettigoniidae", "ja": "ツユムシ", "sci": "Phaneroptera falcata", "jaStatus": "standard", "aliases": [], "fact": "緑色で細長い体のキリギリスの仲間。翅が長く、草むらをよく飛ぶ。", "tier": 4, "main": {"tier": 2, "order": 1134}}
 {"id": "imelolonthajaponica", "parent": "g_melolontha_scarabaeidae", "ja": "コフキコガネ", "sci": "Melolontha japonica", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "idolichushalensis", "parent": "g_dolichus_carabidae", "ja": "セアカヒラタゴミムシ", "sci": "Dolichus halensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "iourapteryxnivea", "parent": "g_ourapteryx_geometridae", "ja": "ウスキツバメエダシャク", "sci": "Ourapteryx nivea", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -21123,3 +21123,20 @@
 {"id": "hlampropeltiscaliforniae", "parent": "g_lampropeltis", "ja": "カリフォルニアキングヘビ", "sci": "Lampropeltis californiae", "jaStatus": "standard", "aliases": ["カリフォルニアキングスネーク"], "fact": "以前は Lampropeltis getula の亜種とされていた。獲物に巻きついて締めつける。", "verify": {"ja": "和名は Wikidata・iNaturalist の日本語名で確認（標準和名リストなし）。飼育での呼び名はカリフォルニアキングスネーク"}, "tier": 3, "gbif": 8170369, "main": {"order": 1127}}
 {"id": "hpantherophisguttatus", "parent": "g_pantherophis", "ja": "コーンスネーク", "sci": "Pantherophis guttatus", "jaStatus": "standard", "aliases": ["アカダイショウ"], "fact": "アメリカ合衆国の南東部を中心に分布するヘビ。", "verify": {"ja": "和名は Wikidata の日本語名のみで確認（標準和名リストなし）。飼育で定着した呼び名"}, "tier": 3, "gbif": 2455615, "sciSynonyms": ["Elaphe guttata"], "main": {"order": 1128}}
 {"id": "hpythonregius", "parent": "g_python_pythonidae", "ja": "ボールニシキヘビ", "sci": "Python regius", "jaStatus": "standard", "aliases": ["ボールパイソン", "ロイヤルパイソン"], "fact": "西アフリカから中央アフリカにすむニシキヘビ。ペットとして人気があり、飼育下で多くの色変わりが作られている。", "verify": {"ja": "和名は Wikidata・Catalogue of Life の日本語名で確認（標準和名リストなし）。飼育での呼び名はボールパイソン"}, "tier": 3, "gbif": 2465380, "main": {"order": 1129}}
+{"id": "hhexacentrushareyamai", "parent": "g_hexacentrus_tettigoniidae", "ja": "ハヤシノウマオイ", "sci": "Hexacentrus hareyamai", "jaStatus": "standard", "aliases": [], "fact": "林の縁の草や木の上で、夜に「スィーッ・チョン」とゆっくり鳴くキリギリスの仲間。ほかの虫を捕らえて食べる。よく似たハタケノウマオイとは鳴き方で見分ける。", "tier": 2, "main": {"order": 1135}}
+{"id": "hhexacentrusjaponicus", "parent": "g_hexacentrus_tettigoniidae", "ja": "ハタケノウマオイ", "sci": "Hexacentrus japonicus", "jaStatus": "standard", "aliases": [], "fact": "草地や畑のまわりにすむウマオイ。ハヤシノウマオイより速い調子で「シッチョン」と鳴く。", "verify": {"ja": "Wikidata は H. japonicus をハヤシノウマオイとしている。CoL・iNaturalist（ハヤシノウマオイは H. hareyamai）に従った"}, "tier": 4}
+{"id": "htetrixjaponica", "parent": "g_tetrix_tetrigidae", "ja": "ハラヒシバッタ", "sci": "Tetrix japonica", "jaStatus": "standard", "aliases": [], "fact": "体長1cmほどの小さなバッタ。胸の背中の板が腹の先までのび、上から見るとひし形に見える。", "tier": 2, "main": {"order": 1136}}
+{"id": "hachetadomesticus", "parent": "g_acheta_gryllidae", "ja": "ヨーロッパイエコオロギ", "sci": "Acheta domesticus", "jaStatus": "standard", "aliases": ["イエコオロギ"], "fact": "爬虫類などの餌として広く飼われるコオロギ。食用にも養殖されている。", "tier": 2, "main": {"order": 1137}}
+{"id": "hgryllusbimaculatus", "parent": "g_gryllus_gryllidae", "ja": "フタホシコオロギ", "sci": "Gryllus bimaculatus", "jaStatus": "standard", "aliases": [], "fact": "前翅の付け根に2つの淡い黄色の紋がある黒いコオロギ。飼いやすく、餌用や研究の材料に使われる。", "tier": 2, "main": {"order": 1138}}
+{"id": "hschistocercagregaria", "parent": "g_schistocerca_acrididae", "ja": "サバクトビバッタ", "sci": "Schistocerca gregaria", "jaStatus": "standard", "aliases": [], "fact": "アフリカから南西アジアにすむ。数が増えると体の色や形が変わった「群生相」になり、大群で移動して農作物を食べ尽くす。", "tier": 2, "main": {"order": 1139}}
+{"id": "hoecanthuslongicauda", "parent": "g_oecanthus_oecanthidae", "ja": "カンタン", "sci": "Oecanthus longicauda", "jaStatus": "standard", "aliases": [], "fact": "淡い緑色の細長いコオロギの仲間。草の上で「ルルルル」と澄んだ声で長く鳴く。", "tier": 3, "main": {"order": 1140}}
+{"id": "hoecanthuseuryelytra", "parent": "g_oecanthus_oecanthidae", "ja": "ヒロバネカンタン", "sci": "Oecanthus euryelytra", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "hvelarifictorusmicado", "parent": "g_velarifictorus_gryllidae", "ja": "ツヅレサセコオロギ", "sci": "Velarifictorus micado", "jaStatus": "standard", "aliases": [], "fact": "秋に人家のまわりでもよく鳴く、身近なコオロギ。", "tier": 2, "main": {"order": 1141}}
+{"id": "hloxoblemmusdoenitzi", "parent": "g_loxoblemmus_gryllidae", "ja": "ミツカドコオロギ", "sci": "Loxoblemmus doenitzi", "jaStatus": "standard", "aliases": [], "fact": "オスの顔が平たく、頭が角ばって見えるコオロギ。", "tier": 3, "main": {"order": 1142}}
+{"id": "hgastrimargusmarmoratus", "parent": "g_gastrimargus_acrididae", "ja": "クルマバッタ", "sci": "Gastrimargus marmoratus", "jaStatus": "standard", "aliases": [], "fact": "後ろ翅に黒い帯があり、飛ぶと車輪のような模様が見える大型のバッタ。", "tier": 3, "main": {"order": 1143}}
+{"id": "heusphingonotusjaponicus", "parent": "g_eusphingonotus_acrididae", "ja": "カワラバッタ", "sci": "Eusphingonotus japonicus", "jaStatus": "standard", "aliases": [], "fact": "河原の石の上にすむ灰色のバッタ。体の色が石にまぎれる。河原の環境の変化で数を減らしている。", "tier": 3, "main": {"order": 1144}}
+{"id": "hepacromiusjaponicus", "parent": "g_epacromius_acrididae", "ja": "ヤマトマダラバッタ", "sci": "Epacromius japonicus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "hmongolotettixjaponicus", "parent": "g_mongolotettix_acrididae", "ja": "ナキイナゴ", "sci": "Mongolotettix japonicus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "hxyajaponica", "parent": "g_xya_tridactylidae", "ja": "ノミバッタ", "sci": "Xya japonica", "jaStatus": "standard", "aliases": [], "fact": "体長5mmほどの小さなバッタの仲間。水辺の地面にすみ、ノミのようによく跳ぶ。", "tier": 3, "main": {"order": 1145}}
+{"id": "hsvistellabifasciata", "parent": "g_svistella_trigonidiidae", "ja": "クサヒバリ", "sci": "Svistella bifasciata", "jaStatus": "standard", "aliases": [], "fact": "体長7mmほどの小さなコオロギの仲間。木の葉の上で「フィリリリ」と澄んだ声で鳴く。", "tier": 3, "main": {"order": 1146}}
+{"id": "hruspolialineosa", "parent": "g_ruspolia_tettigoniidae", "ja": "クサキリ", "sci": "Ruspolia lineosa", "jaStatus": "standard", "aliases": [], "fact": "とがった頭をもつキリギリスの仲間。夏から秋に草むらで「ジーー」と長く鳴く。", "tier": 3, "main": {"order": 1147}}
