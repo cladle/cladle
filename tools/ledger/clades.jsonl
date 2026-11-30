@@ -12212,3 +12212,6 @@
 {"id": "g_praedatophasma_mantophasmatidae", "parent": "f_mantophasmatidae", "ja": "Praedatophasma", "sci": "Praedatophasma", "rank": "属", "desc": ""}
 {"id": "g_tyrannophasma_mantophasmatidae", "parent": "f_mantophasmatidae", "ja": "Tyrannophasma", "sci": "Tyrannophasma", "rank": "属", "desc": ""}
 {"id": "g_tanzaniophasma_mantophasmatidae", "parent": "f_mantophasmatidae", "ja": "Tanzaniophasma", "sci": "Tanzaniophasma", "rank": "属", "desc": ""}
+{"id": "f_gryllacrididae", "parent": "t_tettigoniidea", "ja": "コロギス科", "sci": "Gryllacrididae", "rank": "科", "desc": "", "main": {"order": 1161}}
+{"id": "g_radigryllacris_gryllacrididae", "parent": "f_gryllacrididae", "ja": "Radigryllacris", "sci": "Radigryllacris", "rank": "属", "desc": ""}
+{"id": "g_eobiana_tettigoniidae", "parent": "sf_tettigoniinae", "ja": "Eobiana", "sci": "Eobiana", "rank": "属", "desc": ""}

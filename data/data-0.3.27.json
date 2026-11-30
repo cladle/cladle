@@ -9520,6 +9520,14 @@
    "verify": {
     "placement": "ガロアムシ目と近いこと（Notoptera）はCoLの分類と日本語版ウィキペディアによる。総説・論文の本文では未照合"
    }
+  },
+  {
+   "id": "f_gryllacrididae",
+   "parent": "t_ensifera",
+   "ja": "コロギス科",
+   "sci": "Gryllacrididae",
+   "rank": "科",
+   "desc": ""
   }
  ],
  "species": [
@@ -23012,6 +23020,36 @@
    "sciSynonyms": [
     "Mantophasma zephyra"
    ]
+  },
+  {
+   "id": "hradigryllacrisjaponica",
+   "parent": "f_gryllacrididae",
+   "ja": "コロギス",
+   "sci": "Radigryllacris japonica",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "コオロギに似るが別の科の虫。口から出す糸で葉をつづって巣を作り、夜に出てほかの虫を食べる。",
+   "verify": {
+    "sci": "GBIF は Eugryllacris japonica。CoL・iNaturalist の Radigryllacris japonica に従った"
+   },
+   "tier": 3,
+   "sciSynonyms": [
+    "Prosopogryllacris japonica",
+    "Eugryllacris japonica"
+   ]
+  },
+  {
+   "id": "heobianaengelhardti",
+   "parent": "f_tettigoniidae",
+   "ja": "ヒメギス",
+   "sci": "Eobiana engelhardti",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "草地にすむ、黒っぽい小型のキリギリスの仲間。",
+   "verify": {
+    "ja": "ヒメギスは日本などにすむ亜種 E. e. subtropica の和名（CoL・Wikidata・iNaturalist）。種としてはこの名で収録した"
+   },
+   "tier": 3
   }
  ]
 }
