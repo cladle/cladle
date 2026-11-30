@@ -12201,3 +12201,14 @@
 {"id": "g_xya_tridactylidae", "parent": "f_tridactylidae", "ja": "Xya", "sci": "Xya", "rank": "属", "desc": ""}
 {"id": "g_svistella_trigonidiidae", "parent": "f_trigonidiidae", "ja": "Svistella", "sci": "Svistella", "rank": "属", "desc": ""}
 {"id": "g_ruspolia_tettigoniidae", "parent": "sf_conocephalinae", "ja": "Ruspolia", "sci": "Ruspolia", "rank": "属", "desc": ""}
+{"id": "t_mantophasmatodea", "parent": "polyneoptera", "ja": "カカトアルキ目", "sci": "Mantophasmatodea", "rank": "目", "desc": "カカトアルキ（マントファスマ）の目。アフリカ南部・東部にすむ、翅のない肉食の昆虫。歩くとき脚の先を持ち上げ、かかとで歩くように見える。2002年に新しい目として記載された。ガロアムシ目に近いとされる。", "verify": {"placement": "ガロアムシ目と近いこと（Notoptera）はCoLの分類と日本語版ウィキペディアによる。総説・論文の本文では未照合"}, "main": {"order": 1160}}
+{"id": "f_mantophasmatidae", "parent": "t_mantophasmatodea", "ja": "カカトアルキ科", "sci": "Mantophasmatidae", "rank": "科", "desc": ""}
+{"id": "g_austrophasma_mantophasmatidae", "parent": "f_mantophasmatidae", "ja": "Austrophasma", "sci": "Austrophasma", "rank": "属", "desc": ""}
+{"id": "g_hemilobophasma_mantophasmatidae", "parent": "f_mantophasmatidae", "ja": "Hemilobophasma", "sci": "Hemilobophasma", "rank": "属", "desc": ""}
+{"id": "g_karoophasma_mantophasmatidae", "parent": "f_mantophasmatidae", "ja": "Karoophasma", "sci": "Karoophasma", "rank": "属", "desc": ""}
+{"id": "g_lobatophasma_mantophasmatidae", "parent": "f_mantophasmatidae", "ja": "Lobatophasma", "sci": "Lobatophasma", "rank": "属", "desc": ""}
+{"id": "g_namaquaphasma_mantophasmatidae", "parent": "f_mantophasmatidae", "ja": "Namaquaphasma", "sci": "Namaquaphasma", "rank": "属", "desc": ""}
+{"id": "g_mantophasma_mantophasmatidae", "parent": "f_mantophasmatidae", "ja": "Mantophasma", "sci": "Mantophasma", "rank": "属", "desc": ""}
+{"id": "g_praedatophasma_mantophasmatidae", "parent": "f_mantophasmatidae", "ja": "Praedatophasma", "sci": "Praedatophasma", "rank": "属", "desc": ""}
+{"id": "g_tyrannophasma_mantophasmatidae", "parent": "f_mantophasmatidae", "ja": "Tyrannophasma", "sci": "Tyrannophasma", "rank": "属", "desc": ""}
+{"id": "g_tanzaniophasma_mantophasmatidae", "parent": "f_mantophasmatidae", "ja": "Tanzaniophasma", "sci": "Tanzaniophasma", "rank": "属", "desc": ""}

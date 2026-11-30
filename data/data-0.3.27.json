@@ -9509,6 +9509,17 @@
    "sci": "Trigonidiidae",
    "rank": "科",
    "desc": ""
+  },
+  {
+   "id": "t_mantophasmatodea",
+   "parent": "polyneoptera",
+   "ja": "カカトアルキ目",
+   "sci": "Mantophasmatodea",
+   "rank": "目",
+   "desc": "カカトアルキ（マントファスマ）の目。アフリカ南部・東部にすむ、翅のない肉食の昆虫。歩くとき脚の先を持ち上げ、かかとで歩くように見える。2002年に新しい目として記載された。ガロアムシ目に近いとされる。",
+   "verify": {
+    "placement": "ガロアムシ目と近いこと（Notoptera）はCoLの分類と日本語版ウィキペディアによる。総説・論文の本文では未照合"
+   }
   }
  ],
  "species": [
@@ -22983,6 +22994,24 @@
    "aliases": [],
    "fact": "とがった頭をもつキリギリスの仲間。夏から秋に草むらで「ジーー」と長く鳴く。",
    "tier": 3
+  },
+  {
+   "id": "hmantophasmazephyrum",
+   "parent": "t_mantophasmatodea",
+   "ja": "ナミビアカカトアルキ",
+   "sci": "Mantophasma zephyrum",
+   "jaStatus": "common",
+   "aliases": [
+    "Mantophasma zephyra"
+   ],
+   "fact": "ナミビアにすむ。カカトアルキ目が新しい目として記載されたときに含まれた種の一つ。",
+   "verify": {
+    "ja": "日本語版ウィキペディア「マントファスマ」に載る和名。出典の脚注はなく、標準和名リストでも未確認。出どころは東城ほか（2005）『生物科学』57(1)と思われるが未読"
+   },
+   "tier": 4,
+   "sciSynonyms": [
+    "Mantophasma zephyra"
+   ]
   }
  ]
 }
