@@ -1723,6 +1723,17 @@
    }
   },
   {
+   "id": "tylenchina",
+   "parent": "rhabditida",
+   "ja": "Tylenchina",
+   "sci": "Tylenchina",
+   "rank": "亜目",
+   "desc": "口針で植物の細胞を吸う植物寄生線虫などを含む。近縁のSpirurinaと違い、多くは口の中に中空の針（口針）をもち、植物の根などに刺して汁を吸う。",
+   "verify": {
+    "ja": "定着した和名が確認できないため学名で表記"
+   }
+  },
+  {
    "id": "marsupialia",
    "parent": "theria",
    "ja": "有袋類",
@@ -2418,6 +2429,17 @@
    "sci": "Monopisthocotyla",
    "rank": "綱",
    "desc": "かつての単生綱の一部。体の後ろの固着器は1つの円盤状で、鉤をもつ。魚の体表やえらにつく。近縁のPolyopisthocotylaと違い、固着器にはさみ状の小さな器官が並ばず、主に宿主の体表の粘液や皮膚を食べる。",
+   "verify": {
+    "ja": "日本語の学術文献で定着した和名を確認できないため学名で表記"
+   }
+  },
+  {
+   "id": "polyopisthocotyla",
+   "parent": "neodermata",
+   "ja": "Polyopisthocotyla",
+   "sci": "Polyopisthocotyla",
+   "rank": "綱",
+   "desc": "かつての単生綱の一部。体の後ろに小さなはさみ状の固着器が多数並び、主に魚のえらにつく。近縁のMonopisthocotylaと違い、宿主の血を吸うものが多い。",
    "verify": {
     "ja": "日本語の学術文献で定着した和名を確認できないため学名で表記"
    }
@@ -5067,6 +5089,14 @@
    "desc": ""
   },
   {
+   "id": "f_onuphidae",
+   "parent": "eunicida",
+   "ja": "Onuphidae",
+   "sci": "Onuphidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
    "id": "f_sesarmidae",
    "parent": "brachyura",
    "ja": "Sesarmidae",
@@ -5611,6 +5641,14 @@
    "desc": ""
   },
   {
+   "id": "f_pectinariidae",
+   "parent": "o_terebellida",
+   "ja": "Pectinariidae",
+   "sci": "Pectinariidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
    "id": "f_alcyoniidae",
    "parent": "t_malacalcyonacea",
    "ja": "Alcyoniidae",
@@ -5675,6 +5713,14 @@
    "desc": ""
   },
   {
+   "id": "f_diclidophoridae",
+   "parent": "o_mazocraeidea",
+   "ja": "Diclidophoridae",
+   "sci": "Diclidophoridae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
    "id": "f_pterotracheidae",
    "parent": "o_littorinimorpha",
    "ja": "Pterotracheidae",
@@ -5727,6 +5773,14 @@
    "parent": "o_amphidiscosida",
    "ja": "Hyalonematidae",
    "sci": "Hyalonematidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_dotillidae",
+   "parent": "brachyura",
+   "ja": "Dotillidae",
+   "sci": "Dotillidae",
    "rank": "科",
    "desc": ""
   },
@@ -6087,6 +6141,14 @@
    "parent": "t_limnomedusae",
    "ja": "Olindiidae",
    "sci": "Olindiidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_opheliidae",
+   "parent": "sedentaria",
+   "ja": "Opheliidae",
+   "sci": "Opheliidae",
    "rank": "科",
    "desc": ""
   },
@@ -6907,6 +6969,14 @@
    "desc": ""
   },
   {
+   "id": "f_rhinolophidae",
+   "parent": "chiroptera",
+   "ja": "Rhinolophidae",
+   "sci": "Rhinolophidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
    "id": "f_vespertilionidae",
    "parent": "chiroptera",
    "ja": "Vespertilionidae",
@@ -7103,6 +7173,14 @@
    "parent": "coleoptera",
    "ja": "コメツキムシ科",
    "sci": "Elateridae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_acanthosomatidae",
+   "parent": "heteroptera",
+   "ja": "ツノカメムシ科",
+   "sci": "Acanthosomatidae",
    "rank": "科",
    "desc": ""
   },
@@ -8070,6 +8148,14 @@
    "desc": ""
   },
   {
+   "id": "o_mazocraeidea",
+   "parent": "polyopisthocotyla",
+   "ja": "Mazocraeidea",
+   "sci": "Mazocraeidea",
+   "rank": "目",
+   "desc": ""
+  },
+  {
    "id": "o_coelacanthiformes",
    "parent": "sarcopterygii",
    "ja": "Coelacanthiformes",
@@ -8396,6 +8482,17 @@
    "desc": ""
   },
   {
+   "id": "f_pyroglyphidae",
+   "parent": "o_sarcoptiformes",
+   "ja": "Pyroglyphidae",
+   "sci": "Pyroglyphidae",
+   "rank": "科",
+   "desc": "",
+   "verify": {
+    "sci": "GBIF だけで確認（WoRMS・CoL に無し）"
+   }
+  },
+  {
    "id": "f_phalangiidae",
    "parent": "o_opiliones",
    "ja": "Phalangiidae",
@@ -8548,6 +8645,14 @@
    "desc": ""
   },
   {
+   "id": "f_diplozoidae",
+   "parent": "o_mazocraeidea",
+   "ja": "Diplozoidae",
+   "sci": "Diplozoidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
    "id": "f_polypteridae",
    "parent": "polypteriformes",
    "ja": "Polypteridae",
@@ -8608,6 +8713,14 @@
    "parent": "spirurina",
    "ja": "Ascarididae",
    "sci": "Ascarididae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_anisakidae",
+   "parent": "spirurina",
+   "ja": "Anisakidae",
+   "sci": "Anisakidae",
    "rank": "科",
    "desc": ""
   },
@@ -8684,6 +8797,14 @@
    "desc": ""
   },
   {
+   "id": "f_paragonimidae",
+   "parent": "o_plagiorchiida",
+   "ja": "Paragonimidae",
+   "sci": "Paragonimidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
    "id": "f_fasciolidae",
    "parent": "o_plagiorchiida",
    "ja": "Fasciolidae",
@@ -8704,6 +8825,22 @@
    "parent": "t_geoplanoidea",
    "ja": "Geoplanidae",
    "sci": "Geoplanidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_aphelenchoididae",
+   "parent": "tylenchina",
+   "ja": "Aphelenchoididae",
+   "sci": "Aphelenchoididae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_meloidogynidae",
+   "parent": "tylenchina",
+   "ja": "Meloidogynidae",
+   "sci": "Meloidogynidae",
    "rank": "科",
    "desc": ""
   },
@@ -9479,62 +9616,6 @@
    "sci": "Pelecanidae",
    "rank": "科",
    "desc": ""
-  },
-  {
-   "id": "f_arminidae",
-   "parent": "cladobranchia",
-   "ja": "Arminidae",
-   "sci": "Arminidae",
-   "rank": "科",
-   "desc": ""
-  },
-  {
-   "id": "f_spengelidae",
-   "parent": "hemichordata",
-   "ja": "Spengelidae",
-   "sci": "Spengelidae",
-   "rank": "科",
-   "desc": ""
-  },
-  {
-   "id": "f_goniodorididae",
-   "parent": "doridina",
-   "ja": "Goniodorididae",
-   "sci": "Goniodorididae",
-   "rank": "科",
-   "desc": ""
-  },
-  {
-   "id": "f_pleioplanidae",
-   "parent": "polycladida",
-   "ja": "Pleioplanidae",
-   "sci": "Pleioplanidae",
-   "rank": "科",
-   "desc": ""
-  },
-  {
-   "id": "f_prosthiostomidae",
-   "parent": "polycladida",
-   "ja": "Prosthiostomidae",
-   "sci": "Prosthiostomidae",
-   "rank": "科",
-   "desc": ""
-  },
-  {
-   "id": "f_pseudostylochidae",
-   "parent": "polycladida",
-   "ja": "Pseudostylochidae",
-   "sci": "Pseudostylochidae",
-   "rank": "科",
-   "desc": ""
-  },
-  {
-   "id": "f_edwardsiidae",
-   "parent": "actiniaria",
-   "ja": "Edwardsiidae",
-   "sci": "Edwardsiidae",
-   "rank": "科",
-   "desc": ""
   }
  ],
  "species": [
@@ -10195,6 +10276,20 @@
    ]
   },
   {
+   "id": "kikugashira",
+   "parent": "f_rhinolophidae",
+   "ja": "キクガシラコウモリ",
+   "sci": "Rhinolophus nippon",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "鼻から超音波を出してエコーロケーションする。日本産は R. ferrumequinum から分けられた。",
+   "tier": 2,
+   "gbif": 8810193,
+   "groups": [
+    "コウモリ"
+   ]
+  },
+  {
    "id": "tanuki",
    "parent": "canidae",
    "ja": "タヌキ",
@@ -10486,7 +10581,7 @@
    "verify": {
     "ja": "標準和名はない。日本語の文献で使われる表記「C. エレガンス」で示す"
    },
-   "tier": 1,
+   "tier": 2,
    "gbif": 2283683,
    "groups": [
     "線虫"
@@ -10503,8 +10598,19 @@
     "回虫"
    ],
    "fact": "かつて日本人の多くが感染していた寄生虫。",
-   "tier": 3,
+   "tier": 2,
    "gbif": 4558786
+  },
+  {
+   "id": "matsunozaisenchu",
+   "parent": "f_aphelenchoididae",
+   "ja": "マツノザイセンチュウ",
+   "sci": "Bursaphelenchus xylophilus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "マツ材線虫病（松枯れ）の原因。カミキリムシに運ばれる。",
+   "tier": 3,
+   "gbif": 8848401
   },
   {
    "id": "yokozunakumamushi",
@@ -10620,7 +10726,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "ヤスデは体節ごとに2対の脚をもつ。",
-   "tier": 4,
+   "tier": 3,
    "gbif": 1017419,
    "groups": [
     "ヤスデ"
@@ -10645,7 +10751,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "フジツボの仲間（鞘甲類）。岩に固着し、蔓脚で餌を集める。",
-   "tier": 1,
+   "tier": 2,
    "gbif": 5862485,
    "groups": [
     "フジツボ"
@@ -10961,7 +11067,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "魚の稚魚の餌として大量培養される。",
-   "tier": 3,
+   "tier": 4,
    "gbif": 4984146,
    "groups": [
     "ワムシ"
@@ -10977,7 +11083,7 @@
     "プラナリア"
    ],
    "fact": "体を切っても各断片から全身が再生する。「プラナリア」の名で実験に使われる代表的な種。プラナリアはもともとウズムシの仲間を広く指す呼び名。",
-   "tier": 1,
+   "tier": 2,
    "gbif": 5892108,
    "groups": [
     "ウズムシ"
@@ -11173,7 +11279,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "口も消化管もなく、共生細菌から栄養を得る。",
-   "tier": 4,
+   "tier": 3,
    "gbif": 2329587,
    "groups": [
     "ハオリムシ",
@@ -11222,7 +11328,7 @@
    "verify": {
     "ja": "標準和名と学名の対応を要確認"
    },
-   "tier": 3,
+   "tier": 4,
    "gbif": 2508398,
    "sciSynonyms": [
     "Notospermus fuscoviridis"
@@ -11239,7 +11345,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "古生代から姿の変わらない「生きた化石」とされる。2015年にゲノムが読まれ、姿は変わらなくても遺伝子は変化してきたことが分かった。",
-   "tier": 2,
+   "tier": 3,
    "gbif": 5183826,
    "groups": [
     "シャミセンガイ"
@@ -12372,7 +12478,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "深海にすむ最大級の等脚類。長期間食べずに生きられる。",
-   "tier": 1,
+   "tier": 2,
    "gbif": 5177166,
    "groups": [
     "グソクムシ"
@@ -12389,7 +12495,7 @@
    "verify": {
     "sci": "日本産を別属（Oratosquilla 以外）に置く見解がある"
    },
-   "tier": 1,
+   "tier": 2,
    "gbif": 4316670
   },
   {
@@ -12500,7 +12606,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "カゲロウは亜成虫という翅のある段階を経て、もう一度脱皮して成虫になる。",
-   "tier": 4,
+   "tier": 3,
    "gbif": 6934529,
    "groups": [
     "カゲロウ"
@@ -12738,7 +12844,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "角のような筒形の殻をもつ掘足類。砂に潜って細い触手で餌を集める。",
-   "tier": 4,
+   "tier": 3,
    "gbif": 2284844,
    "groups": [
     "ツノガイ"
@@ -12867,7 +12973,7 @@
     "アンボイナガイ"
    ],
    "fact": "イモガイの一種。毒のある銛のような歯舌で魚を刺す。人が死亡した例もある。",
-   "tier": 4,
+   "tier": 3,
    "gbif": 5728277,
    "groups": [
     "イモガイ"
@@ -12967,7 +13073,7 @@
     "ヒレジャコ"
    ],
    "fact": "外套膜に褐虫藻を共生させ、光合成の産物を利用する。",
-   "tier": 4,
+   "tier": 3,
    "gbif": 4372624,
    "groups": [
     "シャコガイ"
@@ -12999,7 +13105,7 @@
    "verify": {
     "ja": "日本産の種名は要確認"
    },
-   "tier": 2,
+   "tier": 3,
    "gbif": 5197032
   },
   {
@@ -13013,7 +13119,7 @@
    "verify": {
     "sci": "日本産を別種とする研究がある"
    },
-   "tier": 4,
+   "tier": 3,
    "gbif": 2322248,
    "groups": [
     "イソメ"
@@ -13055,7 +13161,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "堆肥の中に多い。生ごみ処理にも使われる。",
-   "tier": 4,
+   "tier": 3,
    "gbif": 5815560,
    "groups": [
     "ミミズ"
@@ -13139,6 +13245,23 @@
    "gbif": 7725417
   },
   {
+   "id": "anisakis",
+   "parent": "f_anisakidae",
+   "ja": "イルカウミカイチュウ",
+   "sci": "Anisakis simplex",
+   "jaStatus": "standard",
+   "aliases": [
+    "アニサキス",
+    "アニサキス・シンプレックス"
+   ],
+   "fact": "幼虫がサバやイカなどにいて、生食すると胃に激痛を起こすことがある。",
+   "verify": {
+    "ja": "和名は GBIF・iNaturalist で一致。一般には属名のアニサキスで呼ばれる。標準和名リストでは未確認"
+   },
+   "tier": 2,
+   "gbif": 2284295
+  },
+  {
    "id": "gyochu",
    "parent": "f_oxyuridae",
    "ja": "ヒトギョウチュウ",
@@ -13151,6 +13274,34 @@
    "fact": "夜に肛門の周りに出てきて卵を産む。",
    "tier": 2,
    "gbif": 2284340
+  },
+  {
+   "id": "inushijouchu",
+   "parent": "f_onchocercidae",
+   "ja": "イヌ糸状虫",
+   "sci": "Dirofilaria immitis",
+   "jaStatus": "standard",
+   "aliases": [
+    "フィラリア",
+    "イヌシジョウチュウ"
+   ],
+   "fact": "蚊が媒介し、イヌの心臓や肺動脈にすむ（フィラリア症）。",
+   "tier": 3,
+   "gbif": 5188737
+  },
+  {
+   "id": "nekobusenchu",
+   "parent": "f_meloidogynidae",
+   "ja": "サツマイモネコブセンチュウ",
+   "sci": "Meloidogyne incognita",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "根に入りこんでこぶを作る。世界的な農業害虫。",
+   "tier": 3,
+   "gbif": 4556282,
+   "groups": [
+    "ネコブセンチュウ"
+   ]
   },
   {
    "id": "senmouchu",
@@ -13194,7 +13345,7 @@
    "verify": {
     "ja": "標準和名と学名の対応を要確認"
    },
-   "tier": 3,
+   "tier": 4,
    "gbif": 2500699,
    "sciSynonyms": [
     "Pomphorhynchus pagrosomi"
@@ -13214,7 +13365,7 @@
    "verify": {
     "ja": "標準和名と学名の対応を要確認"
    },
-   "tier": 3,
+   "tier": 4,
    "gbif": 2508351,
    "groups": [
     "ヒモムシ"
@@ -14175,7 +14326,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "海で暮らすが、産卵は陸の岩の隙間で行う。",
-   "tier": 4,
+   "tier": 3,
    "gbif": 5222129
   },
   {
@@ -14186,7 +14337,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "世界最長のヘビ。東南アジアの森や水辺にすむ。",
-   "tier": 2,
+   "tier": 3,
    "gbif": 9260388,
    "sciSynonyms": [
     "Python reticulatus"
@@ -14343,7 +14494,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "家の隅に不規則な網を張る。発生研究のモデル生物。",
-   "tier": 4,
+   "tier": 3,
    "gbif": 2157402
   },
   {
@@ -14387,7 +14538,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "ダンゴムシに似るが丸まれない。",
-   "tier": 1,
+   "tier": 2,
    "gbif": 6284337
   },
   {
@@ -14524,7 +14675,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "日本固有種。トンボとイトトンボの中間的な特徴をもつ。",
-   "tier": 4,
+   "tier": 3,
    "gbif": 1421306
   },
   {
@@ -14584,7 +14735,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "腹部の幅が広いカマキリ。",
-   "tier": 2,
+   "tier": 3,
    "gbif": 1405951
   },
   {
@@ -14650,7 +14801,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "日本最大の水生カメムシ。雄が卵を守る。",
-   "tier": 1,
+   "tier": 2,
    "gbif": 9490978
   },
   {
@@ -14699,8 +14850,19 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "傘のような形の巣を作る。",
-   "tier": 2,
+   "tier": 3,
    "gbif": 1310772
+  },
+  {
+   "id": "argentinaari",
+   "parent": "formicidae",
+   "ja": "アルゼンチンアリ",
+   "sci": "Linepithema humile",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "南米原産の特定外来生物。巨大な巣のネットワークを作る。",
+   "tier": 3,
+   "gbif": 1316908
   },
   {
    "id": "aosujiageha",
@@ -14771,7 +14933,7 @@
    "verify": {
     "sci": "日本産の種名は要確認"
    },
-   "tier": 1,
+   "tier": 2,
    "gbif": 2289328
   },
   {
@@ -14796,7 +14958,7 @@
    "verify": {
     "sci": "複数の隠蔽種を含むとされる"
    },
-   "tier": 1,
+   "tier": 2,
    "gbif": 8920970
   },
   {
@@ -14850,6 +15012,19 @@
    "gbif": 10411125
   },
   {
+   "id": "haikyuchu",
+   "parent": "f_paragonimidae",
+   "ja": "ウェステルマン肺吸虫",
+   "sci": "Paragonimus westermani",
+   "jaStatus": "standard",
+   "aliases": [
+    "ハイキュウチュウ"
+   ],
+   "fact": "サワガニなどの生食で感染し、肺に寄生する。",
+   "tier": 4,
+   "gbif": 2504051
+  },
+  {
    "id": "mukoujouchu",
    "parent": "f_taeniidae",
    "ja": "無鉤条虫",
@@ -14860,7 +15035,7 @@
     "サナダムシ"
    ],
    "fact": "牛肉の生食で感染する。「サナダムシ」と呼ばれる条虫の一種。",
-   "tier": 4,
+   "tier": 3,
    "gbif": 6101574
   },
   {
@@ -14876,6 +15051,19 @@
    "fact": "豚肉の生食で感染する。頭部に鉤をもつ。「サナダムシ」と呼ばれる条虫の一種。",
    "tier": 3,
    "gbif": 6101576
+  },
+  {
+   "id": "inukaichu",
+   "parent": "f_ascarididae",
+   "ja": "イヌ回虫",
+   "sci": "Toxocara canis",
+   "jaStatus": "standard",
+   "aliases": [
+    "イヌカイチュウ"
+   ],
+   "fact": "イヌの腸に寄生する回虫。",
+   "tier": 3,
+   "gbif": 2284239
   },
   {
    "id": "koala",
@@ -15717,7 +15905,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "夕方に大きな円網を張り、朝にたたむ。",
-   "tier": 3
+   "tier": 2
   },
   {
    "id": "koganegumo",
@@ -15760,6 +15948,16 @@
    "tier": 3
   },
   {
+   "id": "konahyouhidani",
+   "parent": "f_pyroglyphidae",
+   "ja": "コナヒョウヒダニ",
+   "sci": "Dermatophagoides farinae",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "家のほこりにすむチリダニ。アレルギーの原因になる。",
+   "tier": 3
+  },
+  {
    "id": "gohontogezatoumushi",
    "parent": "f_phalangiidae",
    "ja": "ゴホントゲザトウムシ",
@@ -15792,7 +15990,7 @@
     "ブラックタイガー"
    ],
    "fact": "ブラックタイガーの名で輸入される養殖エビ。",
-   "tier": 2
+   "tier": 3
   },
   {
    "id": "sakuraebi",
@@ -15814,7 +16012,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "雄の第2脚が体より長くなる。",
-   "tier": 1
+   "tier": 2
   },
   {
    "id": "yamatonumaebi",
@@ -15824,7 +16022,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "水槽のコケとりに使われる。幼生は海で育つ。",
-   "tier": 2
+   "tier": 3
   },
   {
    "id": "hokkokuakaebi",
@@ -15860,7 +16058,7 @@
     "ロブスター"
    ],
    "fact": "北米大西洋岸の大型のエビ。アメリカンロブスターとも呼ばれ、オマールエビの名で売られる。",
-   "tier": 1
+   "tier": 2
   },
   {
    "id": "semiebi",
@@ -15870,7 +16068,22 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "平たい触角をもち、セミのような姿をしている。",
-   "tier": 2
+   "tier": 3
+  },
+  {
+   "id": "hakusenshiomaneki",
+   "parent": "f_ocypodidae",
+   "ja": "ハクセンシオマネキ",
+   "sci": "Austruca lactea",
+   "jaStatus": "standard",
+   "aliases": [
+    "シオマネキ"
+   ],
+   "fact": "雄は片方の大きなはさみを振って雌を呼ぶ。昔は世界のシオマネキが1つの属にまとめられていたが、今はいくつもの属に分けられている。",
+   "tier": 3,
+   "sciSynonyms": [
+    "Uca lactea"
+   ]
   },
   {
    "id": "sunagani",
@@ -15880,7 +16093,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "砂浜に穴を掘ってすみ、素早く走る。",
-   "tier": 4
+   "tier": 3
   },
   {
    "id": "himehamatobimushi",
@@ -15892,7 +16105,7 @@
     "ヒメハマトビムシ"
    ],
    "fact": "砂浜の打ち上げ海藻の下にいて、よく跳ねる。ヨコエビの仲間。",
-   "tier": 3
+   "tier": 4
   },
   {
    "id": "isazaami",
@@ -15904,7 +16117,7 @@
     "クロイサザアミ"
    ],
    "fact": "汽水域で群れる小さなアミ。佃煮にされる。",
-   "tier": 3
+   "tier": 4
   },
   {
    "id": "akafujitsubo",
@@ -15924,7 +16137,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "岩礁の潮間帯の上の方にすむ。",
-   "tier": 1
+   "tier": 3
   },
   {
    "id": "sakejirami",
@@ -15988,7 +16201,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "翅のない原始的な昆虫。寒い山地の石の下などにすむ。1924年に日光の中禅寺湖付近の標本から記載された。",
-   "tier": 4
+   "tier": 3
   },
   {
    "id": "kamadouma",
@@ -16250,7 +16463,7 @@
     "Achatina fulica"
    ],
    "fact": "世界最大級の陸貝。南西諸島などで外来種。広東住血線虫を運ぶ。",
-   "tier": 4
+   "tier": 3
   },
   {
    "id": "ikaritogeobimushi",
@@ -16273,7 +16486,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "巻貝のイシダタミの殻の中にすむ小さなヒラムシ。",
-   "tier": 2
+   "tier": 4
   },
   {
    "id": "usuhiramushi",
@@ -16283,7 +16496,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "日本の磯で石の下によく見つかる、薄く平たいヒラムシ。",
-   "tier": 2
+   "tier": 4
   },
   {
    "id": "isoawamochi",
@@ -16326,6 +16539,16 @@
    "tier": 4
   },
   {
+   "id": "himeawamochi",
+   "parent": "onchidiidae",
+   "ja": "ヒメアワモチ",
+   "sci": "Onchidella kurodai",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "磯にすむ小型のアワモチの仲間。",
+   "tier": 4
+  },
+  {
    "id": "beika",
    "parent": "loliolus",
    "ja": "ベイカ",
@@ -16333,7 +16556,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "有明海などの内湾にすむ小型のイカ。",
-   "tier": 2
+   "tier": 4
   },
   {
    "id": "himejindouika",
@@ -16513,7 +16736,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "幼虫が毛織物などを食べる小さなガ。",
-   "tier": 4
+   "tier": 3
   },
   {
    "id": "shiroarimodoki",
@@ -16895,7 +17118,7 @@
     "アオイソメ"
    ],
    "fact": "「アオイソメ」の名で釣り餌として売られる。",
-   "tier": 2
+   "tier": 3
   },
   {
    "id": "chirori",
@@ -16906,6 +17129,16 @@
    "aliases": [],
    "fact": "口を勢いよく突き出して獲物を捕らえる。釣り餌にもされる。",
    "tier": 3
+  },
+  {
+   "id": "yachiurokomushi",
+   "parent": "f_polynoidae",
+   "ja": "ヤチウロコムシ",
+   "sci": "Lepidonotus elongatus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "背中がうろこのような板でおおわれた多毛類。",
+   "tier": 4
   },
   {
    "id": "oyogigokai",
@@ -16928,6 +17161,16 @@
    "tier": 3
   },
   {
+   "id": "sugokaiisome",
+   "parent": "f_onuphidae",
+   "ja": "スゴカイイソメ",
+   "sci": "Diopatra sugokai",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "貝殻のかけらなどを貼りつけた管の中にすむ。",
+   "tier": 4
+  },
+  {
    "id": "ibarakanzashi",
    "parent": "f_serpulidae",
    "ja": "イバラカンザシ",
@@ -16935,7 +17178,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "サンゴに埋まった石灰の管から、色とりどりのらせん状の触手を出す。",
-   "tier": 4
+   "tier": 3
   },
   {
    "id": "kasanekanzashigokai",
@@ -16980,6 +17223,26 @@
    "tier": 4
   },
   {
+   "id": "umiisagomushi",
+   "parent": "f_pectinariidae",
+   "ja": "ウミイサゴムシ",
+   "sci": "Lagis bocki",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "砂粒を貼りつけた円すい形の管の中にすむ。",
+   "tier": 4
+  },
+  {
+   "id": "tsutsuoofelia",
+   "parent": "f_opheliidae",
+   "ja": "ツツオオフェリア",
+   "sci": "Armandia lanceolata",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "砂の中にすむ小型の多毛類。",
+   "tier": 4
+  },
+  {
    "id": "tsubasagokai",
    "parent": "f_chaetopteridae",
    "ja": "ツバサゴカイ",
@@ -16987,7 +17250,17 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "U字形の管の中にすみ、翼のような突起で水流を起こす。",
-   "tier": 2
+   "tier": 4
+  },
+  {
+   "id": "eramimizu",
+   "parent": "f_naididae",
+   "ja": "エラミミズ",
+   "sci": "Branchiura sowerbyi",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "体の後ろにえらをもつ水中のミミズ。",
+   "tier": 4
   },
   {
    "id": "kakapo",
@@ -17079,7 +17352,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "甲羅に眼鏡のような模様があるカラッパ。",
-   "tier": 3
+   "tier": 4
   },
   {
    "id": "tanago",
@@ -17262,6 +17535,29 @@
    "tier": 3
   },
   {
+   "id": "esakimonkitsunokamemushi",
+   "parent": "f_acanthosomatidae",
+   "ja": "エサキモンキツノカメムシ",
+   "sci": "Sastragala esakii",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "背中に黄色いハート形の紋がある。雌が卵や幼虫に覆いかぶさって守る。",
+   "tier": 3
+  },
+  {
+   "id": "akasujikamemushi",
+   "parent": "f_pentatomidae",
+   "ja": "アカスジカメムシ",
+   "sci": "Graphosoma rubrolineatum",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "赤と黒の縦縞が目立つ。セリ科の植物によくとまる。",
+   "verify": {
+    "sci": "Catalogue of Life では未確認（GBIF のみ）"
+   },
+   "tier": 3
+  },
+  {
    "id": "marukamemushi",
    "parent": "f_plataspidae",
    "ja": "マルカメムシ",
@@ -17305,7 +17601,7 @@
     "ワタフキカイガラムシ"
    ],
    "fact": "柑橘類の害虫。天敵のベダリアテントウを導入して抑えた、生物的防除の代表例。",
-   "tier": 3
+   "tier": 4
   },
   {
    "id": "tobiirounka",
@@ -17584,7 +17880,7 @@
    "verify": {
     "sci": "日本の肝蛭は F. hepatica と巨大肝蛭 F. gigantica の雑種に由来するとされる系統が多い"
    },
-   "tier": 3
+   "tier": 4
   },
   {
    "id": "nunomeitomakihitode",
@@ -17654,7 +17950,17 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "セミエビの仲間。平たい体が草履に似る。岩礁にすむ。",
-   "tier": 4
+   "tier": 3
+  },
+  {
+   "id": "akazaebi",
+   "parent": "f_nephropidae",
+   "ja": "アカザエビ",
+   "sci": "Metanephrops japonicus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "細長いはさみをもつ赤いエビ。やや深い海の泥底に穴を掘ってすむ。食用にされる。",
+   "tier": 2
   },
   {
    "id": "uchidazarigani",
@@ -17664,7 +17970,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "北米原産のザリガニ。食用として持ち込まれ、北海道などで野生化した。特定外来生物。",
-   "tier": 3
+   "tier": 2
   },
   {
    "id": "botanebi",
@@ -17734,7 +18040,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "赤と白の縞模様のエビ。魚の体についた寄生虫などを食べる掃除エビとして知られる。",
-   "tier": 4
+   "tier": 3
   },
   {
    "id": "shibaebi",
@@ -17747,6 +18053,16 @@
    "tier": 3
   },
   {
+   "id": "aburagani",
+   "parent": "f_lithodidae",
+   "ja": "アブラガニ",
+   "sci": "Paralithodes platypus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "タラバガニと同じ属のヤドカリの仲間。タラバガニより甲羅の色が青みがかる。",
+   "tier": 3
+  },
+  {
    "id": "somenyadokari",
    "parent": "f_diogenidae",
    "ja": "ソメンヤドカリ",
@@ -17754,7 +18070,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "貝殻にイソギンチャクをつけて背負うヤドカリ。イソギンチャクは身を守るのに役立つ。",
-   "tier": 4
+   "tier": 3
   },
   {
    "id": "okayadokari",
@@ -17827,7 +18143,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "甲羅の凹凸が怒った人の顔に見える。平家の武者の怨念という言い伝えから名がついた。",
-   "tier": 3
+   "tier": 2
   },
   {
    "id": "isogani",
@@ -17870,6 +18186,36 @@
    "tier": 2
   },
   {
+   "id": "ashiharagani",
+   "parent": "f_varunidae",
+   "ja": "アシハラガニ",
+   "sci": "Helice tridens",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "河口のヨシ原などにすむカニ。",
+   "tier": 3
+  },
+  {
+   "id": "kometsukigani",
+   "parent": "f_dotillidae",
+   "ja": "コメツキガニ",
+   "sci": "Scopimera globosa",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "砂浜の干潟にすむ小さなカニ。砂を食べて残りを団子にして並べる。",
+   "tier": 3
+  },
+  {
+   "id": "chigogani",
+   "parent": "f_dotillidae",
+   "ja": "チゴガニ",
+   "sci": "Ilyoplax pusilla",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "泥の干潟にすむ小さなカニ。雄ははさみを上げ下げして求愛する。",
+   "tier": 3
+  },
+  {
    "id": "minamikometsukigani",
    "parent": "f_mictyridae",
    "ja": "ミナミコメツキガニ",
@@ -17910,6 +18256,26 @@
    "tier": 4
   },
   {
+   "id": "hiramesinsakatemushi",
+   "parent": "f_diclidophoridae",
+   "ja": "ヒラメシンサカテムシ",
+   "sci": "Neoheterobothrium hirame",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ヒラメのえらや口の中に寄生し、貧血を起こさせる。",
+   "tier": 4
+  },
+  {
+   "id": "futagomushi",
+   "parent": "f_diplozoidae",
+   "ja": "フタゴムシ",
+   "sci": "Eudiplozoon nipponicum",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "コイなどのえらにつく。2匹の幼虫が出会って体が合わさり、一生X字形につながったまま暮らす。",
+   "tier": 3
+  },
+  {
    "id": "kumanoashitsuki",
    "parent": "f_acrocirridae",
    "ja": "クマノアシツキ",
@@ -17917,7 +18283,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "磯の石の下などにすむゴカイの仲間（多毛類）。",
-   "tier": 3
+   "tier": 4
   },
   {
    "id": "samidorisashiba",
@@ -17957,7 +18323,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "背中にミノのような突起が並ぶウミウシ。内湾の岸壁などでよく見られる。",
-   "tier": 4
+   "tier": 3
   },
   {
    "id": "dainanginpo",
@@ -18083,6 +18449,16 @@
    "aliases": [],
    "fact": "港の岸壁や船底に付着し、赤黒い板状の群体をつくるコケムシ。",
    "tier": 4
+  },
+  {
+   "id": "tagayasanminashi",
+   "parent": "f_conidae",
+   "ja": "タガヤサンミナシ",
+   "sci": "Conus textile",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "イモガイの一種。網目模様の殻をもつ。毒のある銛のような歯舌で獲物を刺し、人も刺されると危険。",
+   "tier": 3
   },
   {
    "id": "ashihidanamekuji",
@@ -21907,7 +22283,7 @@
   },
   {
    "id": "harminapapillata",
-   "parent": "f_arminidae",
+   "parent": "cladobranchia",
    "ja": "ニュウトウタテジマウミウシ",
    "sci": "Armina papillata",
    "jaStatus": "standard",
@@ -23523,190 +23899,6 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "「オロロン鳥」とも呼ばれる。日本では天売島でわずかに繁殖する。",
-   "tier": 3
-  },
-  {
-   "id": "w514862",
-   "parent": "f_alpheidae",
-   "ja": "オニテッポウエビ",
-   "sci": "Alpheus digitalis",
-   "jaStatus": "standard",
-   "aliases": [],
-   "fact": "はさみを勢いよく閉じて「パチン」と大きな音を出すテッポウエビの仲間。",
-   "tier": 4
-  },
-  {
-   "id": "cgssc",
-   "parent": "f_arminidae",
-   "ja": "タテジマウミウシ",
-   "sci": "Armina japonica",
-   "jaStatus": "standard",
-   "aliases": [],
-   "fact": "黒地に白い縦すじが並ぶウミウシ。砂地にすみ、ウミエラの仲間を食べる。",
-   "tier": 3
-  },
-  {
-   "id": "c34q75",
-   "parent": "f_dendrodorididae",
-   "ja": "ホンクロシタナシウミウシ",
-   "sci": "Dendrodoris nigra",
-   "jaStatus": "standard",
-   "aliases": [],
-   "fact": "全身が黒いウミウシ。この仲間は歯舌（餌を削りとる歯）をもたない。",
-   "tier": 4
-  },
-  {
-   "id": "w266596",
-   "parent": "f_spengelidae",
-   "ja": "ハネナシギボシムシ",
-   "sci": "Glandiceps hacksi",
-   "jaStatus": "standard",
-   "aliases": [],
-   "fact": "",
-   "verify": {
-    "ja": "和名は GBIF の日本語名だけで確かめた（iNaturalist・BISMaL では未確認）"
-   },
-   "tier": 4
-  },
-  {
-   "id": "c3qzfg",
-   "parent": "f_polyceridae",
-   "ja": "エダウミウシ",
-   "sci": "Kaloplocamus ramosus",
-   "jaStatus": "standard",
-   "aliases": [],
-   "fact": "体の縁に枝分かれした突起が並ぶウミウシ。",
-   "verify": {
-    "ja": "和名は GBIF の日本語名だけで確かめた（iNaturalist・BISMaL では未確認）"
-   },
-   "tier": 4
-  },
-  {
-   "id": "c4bqfj",
-   "parent": "f_cerianthidae",
-   "ja": "ヒメハナギンチャク",
-   "sci": "Pachycerianthus magnus",
-   "jaStatus": "standard",
-   "aliases": [],
-   "fact": "砂泥の中に管を作ってすみ、長い触手を広げるハナギンチャクの仲間。",
-   "tier": 4
-  },
-  {
-   "id": "cbdr5w",
-   "parent": "f_goniodorididae",
-   "ja": "ネコジタウミウシ",
-   "sci": "Pelagella castanea",
-   "jaStatus": "standard",
-   "aliases": [],
-   "fact": "",
-   "tier": 4
-  },
-  {
-   "id": "w483535",
-   "parent": "f_pleioplanidae",
-   "ja": "ヤワヒラムシ",
-   "sci": "Pleioplana delicata",
-   "jaStatus": "standard",
-   "aliases": [],
-   "fact": "",
-   "verify": {
-    "ja": "和名は GBIF の日本語名だけで確かめた（iNaturalist・BISMaL では未確認）"
-   },
-   "tier": 4
-  },
-  {
-   "id": "c4myqs",
-   "parent": "f_prosthiostomidae",
-   "ja": "アカテンホソヒラムシ",
-   "sci": "Prosthiostomum grande",
-   "jaStatus": "standard",
-   "aliases": [],
-   "fact": "",
-   "verify": {
-    "ja": "和名は GBIF の日本語名だけで確かめた（iNaturalist・BISMaL では未確認）"
-   },
-   "tier": 4
-  },
-  {
-   "id": "w483893",
-   "parent": "f_prosthiostomidae",
-   "ja": "ホソヒラムシ",
-   "sci": "Prosthiostomum vulgare",
-   "jaStatus": "standard",
-   "aliases": [],
-   "fact": "",
-   "verify": {
-    "ja": "和名は GBIF の日本語名だけで確かめた（iNaturalist・BISMaL では未確認）"
-   },
-   "tier": 4
-  },
-  {
-   "id": "w879577",
-   "parent": "f_pseudocerotidae",
-   "ja": "クロスジニセツノヒラムシ",
-   "sci": "Pseudobiceros gratus",
-   "jaStatus": "standard",
-   "aliases": [],
-   "fact": "頭の前に耳のような1対の突起をもつ、ニセツノヒラムシ科のヒラムシ。",
-   "tier": 4
-  },
-  {
-   "id": "c6wdlc",
-   "parent": "f_pseudocerotidae",
-   "ja": "クロニセツノヒラムシ",
-   "sci": "Pseudoceros flavomarginatus",
-   "jaStatus": "standard",
-   "aliases": [],
-   "fact": "",
-   "verify": {
-    "ja": "和名は GBIF の日本語名だけで確かめた（iNaturalist・BISMaL では未確認）"
-   },
-   "tier": 4
-  },
-  {
-   "id": "c6whvn",
-   "parent": "f_pseudostylochidae",
-   "ja": "ニセスチロヒラムシ",
-   "sci": "Pseudostylochus obscurus",
-   "jaStatus": "standard",
-   "aliases": [],
-   "fact": "",
-   "verify": {
-    "ja": "和名は GBIF の日本語名だけで確かめた（iNaturalist・BISMaL では未確認）"
-   },
-   "tier": 4
-  },
-  {
-   "id": "c538b5",
-   "parent": "f_styelidae",
-   "ja": "シロボヤ",
-   "sci": "Styela plicata",
-   "jaStatus": "standard",
-   "aliases": [],
-   "fact": "港の岸壁などに多い白っぽいホヤ。船について世界の暖かい海に広がった。",
-   "tier": 3
-  },
-  {
-   "id": "c539qf",
-   "parent": "f_stylochoplanidae",
-   "ja": "ミドリヒラムシ",
-   "sci": "Stylochoplana clara",
-   "jaStatus": "standard",
-   "aliases": [],
-   "fact": "",
-   "verify": {
-    "ja": "和名は GBIF の日本語名だけで確かめた（iNaturalist・BISMaL では未確認）"
-   },
-   "tier": 4
-  },
-  {
-   "id": "c7c32b",
-   "parent": "f_edwardsiidae",
-   "ja": "テンプライソギンチャク",
-   "sci": "Tempuractis rinkai",
-   "jaStatus": "standard",
-   "aliases": [],
-   "fact": "海綿の中に体を埋めて共生するイソギンチャク。2017年に新属新種として記載された。",
    "tier": 3
   }
  ]
