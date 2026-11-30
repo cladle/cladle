@@ -47,7 +47,11 @@
    },
    "bucketWeight": "sqrt"
   },
-  "datasetVersion": "0.3.26"
+  "datasetVersion": "0.3.26",
+  "next": {
+   "from": "2026-12-04",
+   "file": "data-0.3.27.json"
+  }
  },
  "clades": [
   {
@@ -12232,7 +12236,7 @@
    "sci": "Parus cinereus",
    "jaStatus": "standard",
    "aliases": [],
-   "fact": "鳴き声を組み合わせて「文」のように使うことが研究で示された。日本のものを別種 Parus minor とする扱いもあったが、IOC世界鳥類リスト（15.2版）と日本鳥類目録改訂第8版は P. cinereus の亜種とする。",
+   "fact": "鳴き声を組み合わせて「文」のように使うことが研究で示された。日本のものを別種 Parus minor とする扱いもあったが、IOC世界鳥類リスト（15.2版）と日本鳥類目録改訂第8版は P. cinereus の亜種とする。魚のシジュウカラとは別の生き物。",
    "tier": 2,
    "gbif": 6101070,
    "sciSynonyms": [
@@ -14259,7 +14263,7 @@
    "sci": "Syrmaticus soemmerringii",
    "jaStatus": "standard",
    "aliases": [],
-   "fact": "日本固有種。雄は長い尾をもつ。",
+   "fact": "日本固有種。雄は長い尾をもつ。魚のヤマドリとは別の生き物。",
    "tier": 3,
    "gbif": 2473484
   },
