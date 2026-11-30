@@ -9616,6 +9616,62 @@
    "sci": "Pelecanidae",
    "rank": "科",
    "desc": ""
+  },
+  {
+   "id": "f_gerreidae",
+   "parent": "acanthuriformes",
+   "ja": "クロサギ科",
+   "sci": "Gerreidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_callionymidae",
+   "parent": "syngnathiformes",
+   "ja": "ネズッポ科",
+   "sci": "Callionymidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_haematopodidae",
+   "parent": "charadriiformes",
+   "ja": "ミヤコドリ科",
+   "sci": "Haematopodidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_phenacolepadidae",
+   "parent": "t_cycloneritida",
+   "ja": "Phenacolepadidae",
+   "sci": "Phenacolepadidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_oriolidae",
+   "parent": "passeriformes",
+   "ja": "コウライウグイス科",
+   "sci": "Oriolidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_pteriidae",
+   "parent": "t_ostreida",
+   "ja": "Pteriidae",
+   "sci": "Pteriidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "t_cycloneritida",
+   "parent": "gastropoda",
+   "ja": "Cycloneritida",
+   "sci": "Cycloneritida",
+   "rank": "目",
+   "desc": "アマオブネガイ・ヤマキサゴなどを含む目。石灰質のふたをもち、殻の内側の仕切りを溶かして中を広く使う。ほかの巻貝の群より先に分かれた古い系統で、海から川や陸にまで進出した。"
   }
  ],
  "species": [
@@ -12387,7 +12443,7 @@
    "sci": "Parus cinereus",
    "jaStatus": "standard",
    "aliases": [],
-   "fact": "鳴き声を組み合わせて「文」のように使うことが研究で示された。日本のものを別種 Parus minor とする扱いもあったが、IOC世界鳥類リスト（15.2版）と日本鳥類目録改訂第8版は P. cinereus の亜種とする。",
+   "fact": "鳴き声を組み合わせて「文」のように使うことが研究で示された。日本のものを別種 Parus minor とする扱いもあったが、IOC世界鳥類リスト（15.2版）と日本鳥類目録改訂第8版は P. cinereus の亜種とする。魚のシジュウカラとは別の生き物。",
    "tier": 2,
    "gbif": 6101070,
    "sciSynonyms": [
@@ -14414,7 +14470,7 @@
    "sci": "Syrmaticus soemmerringii",
    "jaStatus": "standard",
    "aliases": [],
-   "fact": "日本固有種。雄は長い尾をもつ。",
+   "fact": "日本固有種。雄は長い尾をもつ。魚のヤマドリとは別の生き物。",
    "tier": 4,
    "gbif": 2473484
   },
@@ -23900,6 +23956,109 @@
    "aliases": [],
    "fact": "「オロロン鳥」とも呼ばれる。日本では天売島でわずかに繁殖する。",
    "tier": 3
+  },
+  {
+   "id": "s2548",
+   "parent": "f_carangidae",
+   "ja": "シマアジ",
+   "sci": "Pseudocaranx dentex",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "高級魚として養殖もされるアジ科の魚。鳥のシマアジとは別の生き物。",
+   "tier": 2
+  },
+  {
+   "id": "s4723",
+   "parent": "f_ostraciidae",
+   "ja": "ウミスズメ",
+   "sci": "Lactoria diaphana",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ハコフグの仲間で、体は硬い骨板の箱に包まれる。鳥のウミスズメとは別の生き物。",
+   "tier": 3
+  },
+  {
+   "id": "s4142",
+   "parent": "f_gerreidae",
+   "ja": "クロサギ",
+   "sci": "Gerres equulus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "銀色の魚。口を前へ筒のように伸ばして、砂の中の小動物を食べる。鳥のクロサギとは別の生き物。",
+   "tier": 3
+  },
+  {
+   "id": "legrettasacra",
+   "parent": "f_ardeidae",
+   "ja": "クロサギ",
+   "sci": "Egretta sacra",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "海岸の岩場にすむ黒っぽいサギ。南の地域には白い羽の個体もいる。魚のクロサギとは別の生き物。",
+   "tier": 3
+  },
+  {
+   "id": "s3973",
+   "parent": "f_labridae",
+   "ja": "シジュウカラ",
+   "sci": "Chlorurus japanensis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ブダイの仲間の魚。鳥のシジュウカラとは別の生き物。",
+   "tier": 4
+  },
+  {
+   "id": "s2144",
+   "parent": "f_callionymidae",
+   "ja": "ヤマドリ",
+   "sci": "Synchiropus ijimai",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ネズッポ（メゴチ）の仲間の魚。鳥のヤマドリとは別の生き物。",
+   "tier": 4
+  },
+  {
+   "id": "lhaematopusostralegus",
+   "parent": "f_haematopodidae",
+   "ja": "ミヤコドリ",
+   "sci": "Haematopus ostralegus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "赤く長いくちばしで二枚貝をこじ開けて食べる、白黒のチドリ目の鳥。巻貝のミヤコドリとは別の生き物。",
+   "tier": 3
+  },
+  {
+   "id": "w1323135",
+   "parent": "f_phenacolepadidae",
+   "ja": "ミヤコドリ",
+   "sci": "Plesiothyreus cinnamomeus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "カサガイのような平たい殻をもつが、アマオブネガイに近い巻貝。鳥のミヤコドリとは別の生き物。",
+   "tier": 4
+  },
+  {
+   "id": "lorioluschinensis",
+   "parent": "f_oriolidae",
+   "ja": "コウライウグイス",
+   "sci": "Oriolus chinensis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "全身が鮮やかな黄色で、目を通る黒い帯がある鳥。日本にはまれに渡来する。二枚貝のコウライウグイスとは別の生き物。",
+   "tier": 3
+  },
+  {
+   "id": "c4pts5",
+   "parent": "f_pteriidae",
+   "ja": "コウライウグイス",
+   "sci": "Pteria tortirostris",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ウグイスガイの仲間の二枚貝。鳥のコウライウグイスとは別の生き物。",
+   "verify": {
+    "ja": "和名は Catalogue of Life と WoRMS の日本語名だけで確かめた（iNaturalist には日本語名なし）"
+   },
+   "tier": 4
   }
  ]
 }

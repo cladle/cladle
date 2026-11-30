@@ -2138,7 +2138,7 @@
 {"id": "s2141", "parent": "g_eleutherochir", "ja": "オオクチヌメリ", "sci": "Eleutherochir opercularis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 3}
 {"id": "s2142", "parent": "g_synchiropus", "ja": "ベニテグリ", "sci": "Synchiropus altivelis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 3}
 {"id": "s2143", "parent": "g_synchiropus", "ja": "サンゴハナビヌメリ", "sci": "Synchiropus corallinus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 3}
-{"id": "s2144", "parent": "g_synchiropus", "ja": "ヤマドリ", "sci": "Synchiropus ijimai", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 2}
+{"id": "s2144", "parent": "g_synchiropus", "ja": "ヤマドリ", "sci": "Synchiropus ijimai", "jaStatus": "standard", "aliases": [], "fact": "ネズッポ（メゴチ）の仲間の魚。鳥のヤマドリとは別の生き物。", "tier": 2, "main": {"tier": 4, "order": 1260}}
 {"id": "s2145", "parent": "g_synchiropus", "ja": "アミメノドクサリ", "sci": "Synchiropus kamoharai", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "s2146", "parent": "g_synchiropus", "ja": "ヒメテグリ", "sci": "Synchiropus kiyoae", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 2}
 {"id": "s2147", "parent": "g_synchiropus", "ja": "ルソンベニテグリ", "sci": "Synchiropus masudai", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 3}
@@ -2542,7 +2542,7 @@
 {"id": "s2545", "parent": "g_parastromateus", "ja": "クロアジモドキ", "sci": "Parastromateus niger", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 2}
 {"id": "s2546", "parent": "g_platycaranx", "ja": "ヒシヨロイアジ", "sci": "Platycaranx chrysophrys", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 3}
 {"id": "s2547", "parent": "g_platycaranx", "ja": "タイワンヨロイアジ", "sci": "Platycaranx malabaricus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 3}
-{"id": "s2548", "parent": "g_pseudocaranx", "ja": "シマアジ", "sci": "Pseudocaranx dentex", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 1}
+{"id": "s2548", "parent": "g_pseudocaranx", "ja": "シマアジ", "sci": "Pseudocaranx dentex", "jaStatus": "standard", "aliases": [], "fact": "高級魚として養殖もされるアジ科の魚。鳥のシマアジとは別の生き物。", "tier": 1, "main": {"tier": 2, "order": 1254}}
 {"id": "s2549", "parent": "g_scomberoides", "ja": "オオクチイケカツオ", "sci": "Scomberoides commersonnianus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 3}
 {"id": "s2550", "parent": "g_scomberoides", "ja": "イケカツオ", "sci": "Scomberoides lysan", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 1}
 {"id": "s2551", "parent": "g_scomberoides", "ja": "アキイロイケカツオ", "sci": "Scomberoides tala", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -3967,7 +3967,7 @@
 {"id": "s3970", "parent": "g_chlorurus", "ja": "オカメブダイ", "sci": "Chlorurus bleekeri", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "s3971", "parent": "g_chlorurus", "ja": "オオモンハゲブダイ", "sci": "Chlorurus bowersi", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 3}
 {"id": "s3972", "parent": "g_chlorurus", "ja": "オニハゲブダイ", "sci": "Chlorurus frontalis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 3}
-{"id": "s3973", "parent": "g_chlorurus", "ja": "シジュウカラ", "sci": "Chlorurus japanensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 3}
+{"id": "s3973", "parent": "g_chlorurus", "ja": "シジュウカラ", "sci": "Chlorurus japanensis", "jaStatus": "standard", "aliases": [], "fact": "ブダイの仲間の魚。鳥のシジュウカラとは別の生き物。", "tier": 3, "main": {"tier": 4, "order": 1259}}
 {"id": "s3974", "parent": "g_chlorurus", "ja": "ナンヨウブダイ", "sci": "Chlorurus microrhinos", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 2}
 {"id": "s3975", "parent": "g_chlorurus", "ja": "コブブダイ", "sci": "Chlorurus oedema", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 3}
 {"id": "s3976", "parent": "g_chlorurus", "ja": "ハゲブダイ", "sci": "Chlorurus spilurus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 2}
@@ -4136,7 +4136,7 @@
 {"id": "s4139", "parent": "g_neobathyclupea", "ja": "ソコニシン", "sci": "Neobathyclupea japanotaiwana", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "s4140", "parent": "g_gerres", "ja": "セダカダイミョウサギ", "sci": "Gerres akazakii", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 2}
 {"id": "s4141", "parent": "g_gerres", "ja": "オガサワラクロサギ", "sci": "Gerres baconensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "s4142", "parent": "g_gerres", "ja": "クロサギ", "sci": "Gerres equulus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 1}
+{"id": "s4142", "parent": "g_gerres", "ja": "クロサギ", "sci": "Gerres equulus", "jaStatus": "standard", "aliases": [], "fact": "銀色の魚。口を前へ筒のように伸ばして、砂の中の小動物を食べる。鳥のクロサギとは別の生き物。", "tier": 1, "main": {"tier": 3, "order": 1256}}
 {"id": "s4143", "parent": "g_gerres", "ja": "セダカクロサギ", "sci": "Gerres erythrourus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 3}
 {"id": "s4144", "parent": "g_gerres", "ja": "イトヒキサギ", "sci": "Gerres filamentosus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 2}
 {"id": "s4145", "parent": "g_gerres", "ja": "ダイミョウサギ", "sci": "Gerres japonicus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 3}
@@ -4717,7 +4717,7 @@
 {"id": "s4720", "parent": "g_kentrocapros", "ja": "イトマキフグ", "sci": "Kentrocapros aculeatus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 3}
 {"id": "s4721", "parent": "g_kentrocapros", "ja": "キスジイトマキフグ", "sci": "Kentrocapros flavofasciatus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "s4722", "parent": "g_lactoria", "ja": "コンゴウフグ", "sci": "Lactoria cornuta", "jaStatus": "standard", "aliases": [], "fact": "目の前と尾の近くに角のような長い突起があるハコフグの仲間。", "tier": 1, "main": {"order": 758, "id": "kongoufugu", "tier": 3}}
-{"id": "s4723", "parent": "g_lactoria", "ja": "ウミスズメ", "sci": "Lactoria diaphana", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 1}
+{"id": "s4723", "parent": "g_lactoria", "ja": "ウミスズメ", "sci": "Lactoria diaphana", "jaStatus": "standard", "aliases": [], "fact": "ハコフグの仲間で、体は硬い骨板の箱に包まれる。鳥のウミスズメとは別の生き物。", "tier": 1, "main": {"tier": 3, "order": 1255}}
 {"id": "s4724", "parent": "g_lactoria", "ja": "シマウミスズメ", "sci": "Lactoria fornasini", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 1}
 {"id": "s4725", "parent": "g_ostracion", "ja": "ミナミハコフグ", "sci": "Ostracion cubicum", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 1}
 {"id": "s4726", "parent": "g_ostracion", "ja": "ハコフグ", "sci": "Ostracion immaculatum", "jaStatus": "standard", "aliases": [], "fact": "骨板が組み合わさった箱のような体をもつ。", "tier": 1, "gbif": 5213785, "main": {"order": 299, "id": "hakofugu", "tier": 2}}
@@ -9736,7 +9736,7 @@
 {"id": "c4cthb", "parent": "g_paradiopatra_onuphidae", "ja": "コウモリイソメ", "sci": "Paradiopatra unica", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "cy9yd", "parent": "g_coralliophila_muricidae", "ja": "コウモリサンゴヤドリ", "sci": "Coralliophila fimbriata", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "c6x5nh", "parent": "g_rhinoclama_cuspidariidae", "ja": "コウモリシャクシ", "sci": "Rhinoclama dubia", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "c4pts5", "parent": "g_pteria_pteriidae", "ja": "コウライウグイス", "sci": "Pteria tortirostris", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "c4pts5", "parent": "g_pteria_pteriidae", "ja": "コウライウグイス", "sci": "Pteria tortirostris", "jaStatus": "standard", "aliases": [], "fact": "ウグイスガイの仲間の二枚貝。鳥のコウライウグイスとは別の生き物。", "tier": 4, "main": {"order": 1268}, "verify": {"ja": "和名は Catalogue of Life と WoRMS の日本語名だけで確かめた（iNaturalist には日本語名なし）"}}
 {"id": "c5cbrm", "parent": "g_xenostrobus_modiolidae", "ja": "コウロエンカワヒバリガイ", "sci": "Xenostrobus securis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "c3pv6s", "parent": "g_iphinopsis_cancellariidae", "ja": "コエゾネジヌキ", "sci": "Iphinopsis choshiensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "c68sg9", "parent": "g_buccinum_buccinidae", "ja": "コエゾバイ", "sci": "Buccinum mirandum", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -14754,7 +14754,7 @@
 {"id": "w1433826", "parent": "g_cyclocoeloma_epialtidae", "ja": "ミミズクガニ", "sci": "Cyclocoeloma tuberculatum", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "w169474", "parent": "g_myxilla_myxillidae", "ja": "ミミタブカイメン", "sci": "Myxilla lobata", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "w550448", "parent": "g_dendrodoris_dendrodorididae", "ja": "ミヤコウミウシ", "sci": "Dendrodoris krusensternii", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "w1323135", "parent": "g_plesiothyreus_phenacolepadidae", "ja": "ミヤコドリ", "sci": "Plesiothyreus cinnamomeus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "w1323135", "parent": "g_plesiothyreus_phenacolepadidae", "ja": "ミヤコドリ", "sci": "Plesiothyreus cinnamomeus", "jaStatus": "standard", "aliases": [], "fact": "カサガイのような平たい殻をもつが、アマオブネガイに近い巻貝。鳥のミヤコドリとは別の生き物。", "tier": 4, "main": {"order": 1264}}
 {"id": "w733447", "parent": "g_scalpellum_scalpellidae", "ja": "ミョウガガイ", "sci": "Scalpellum stearnsi", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "w392565", "parent": "g_munidopsis_munidopsidae", "ja": "ミョウジンシンカイコシオリエビ", "sci": "Munidopsis myojinensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "w1643202", "parent": "g_composetia_nereididae", "ja": "ムアゴカイ", "sci": "Composetia moorei", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -17291,7 +17291,7 @@
 {"id": "lardeaintermedia", "parent": "g_ardea_ardeidae", "ja": "チュウサギ", "sci": "Ardea intermedia", "jaStatus": "standard", "aliases": [], "fact": "ダイサギとコサギの中間の大きさのシラサギ。水田でよく見られる夏鳥。", "tier": 4, "main": {"tier": 3, "order": 1167}}
 {"id": "legrettagarzetta", "parent": "g_egretta_ardeidae", "ja": "コサギ", "sci": "Egretta garzetta", "jaStatus": "standard", "aliases": [], "fact": "足の指が黄色いシラサギ。足で水底をかき回して獲物を追い出す。", "tier": 4, "main": {"tier": 2, "order": 1190}}
 {"id": "legrettaeulophotes", "parent": "g_egretta_ardeidae", "ja": "カラシラサギ", "sci": "Egretta eulophotes", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "legrettasacra", "parent": "g_egretta_ardeidae", "ja": "クロサギ", "sci": "Egretta sacra", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "legrettasacra", "parent": "g_egretta_ardeidae", "ja": "クロサギ", "sci": "Egretta sacra", "jaStatus": "standard", "aliases": [], "fact": "海岸の岩場にすむ黒っぽいサギ。南の地域には白い羽の個体もいる。魚のクロサギとは別の生き物。", "tier": 4, "main": {"tier": 3, "order": 1258}}
 {"id": "lardeapurpurea", "parent": "g_ardea_ardeidae", "ja": "ムラサキサギ", "sci": "Ardea purpurea", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lciconianigra", "parent": "g_ciconia_ciconiidae", "ja": "ナベコウ", "sci": "Ciconia nigra", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lplatalealeucorodia", "parent": "g_platalea_threskiornithidae", "ja": "ヘラサギ", "sci": "Platalea leucorodia", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -17393,7 +17393,7 @@
 {"id": "ltetraxtetrax", "parent": "g_tetrax_otididae", "ja": "ヒメノガン", "sci": "Tetrax tetrax", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lhydrophasianuschirurgus", "parent": "g_hydrophasianus_jacanidae", "ja": "レンカク", "sci": "Hydrophasianus chirurgus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lrostratulabenghalensis", "parent": "g_rostratula_rostratulidae", "ja": "タマシギ", "sci": "Rostratula benghalensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lhaematopusostralegus", "parent": "g_haematopus_haematopodidae", "ja": "ミヤコドリ", "sci": "Haematopus ostralegus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lhaematopusostralegus", "parent": "g_haematopus_haematopodidae", "ja": "ミヤコドリ", "sci": "Haematopus ostralegus", "jaStatus": "standard", "aliases": [], "fact": "赤く長いくちばしで二枚貝をこじ開けて食べる、白黒のチドリ目の鳥。巻貝のミヤコドリとは別の生き物。", "tier": 4, "main": {"tier": 3, "order": 1262}}
 {"id": "lcharadriushiaticula", "parent": "g_charadrius_charadriidae", "ja": "ハジロコチドリ", "sci": "Charadrius hiaticula", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lcharadriusplacidus", "parent": "g_charadrius_charadriidae", "ja": "イカルチドリ", "sci": "Charadrius placidus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lcharadriusalexandrinus", "parent": "g_charadrius_charadriidae", "ja": "シロチドリ", "sci": "Charadrius alexandrinus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -17745,7 +17745,7 @@
 {"id": "lgracupicacontra", "parent": "g_gracupica_sturnidae", "ja": "ホオジロムクドリ", "sci": "Gracupica contra", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lacridotherestristis", "parent": "g_acridotheres_sturnidae", "ja": "インドハッカ", "sci": "Acridotheres tristis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lacridotheresginginianus", "parent": "g_acridotheres_sturnidae", "ja": "ハイイロハッカ", "sci": "Acridotheres ginginianus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lorioluschinensis", "parent": "g_oriolus_oriolidae", "ja": "コウライウグイス", "sci": "Oriolus chinensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lorioluschinensis", "parent": "g_oriolus_oriolidae", "ja": "コウライウグイス", "sci": "Oriolus chinensis", "jaStatus": "standard", "aliases": [], "fact": "全身が鮮やかな黄色で、目を通る黒い帯がある鳥。日本にはまれに渡来する。二枚貝のコウライウグイスとは別の生き物。", "tier": 4, "main": {"tier": 3, "order": 1266}}
 {"id": "ldicrurusmacrocercus", "parent": "g_dicrurus_dicruridae", "ja": "オウチュウ", "sci": "Dicrurus macrocercus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "ldicrurusleucophaeus", "parent": "g_dicrurus_dicruridae", "ja": "ハイイロオウチュウ", "sci": "Dicrurus leucophaeus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lartamusleucorynchus", "parent": "g_artamus_artamidae", "ja": "モリツバメ", "sci": "Artamus leucorynchus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -20187,7 +20187,7 @@
 {"id": "sekiseiinko", "parent": "g_melopsittacus_psittaciformes", "ja": "セキセイインコ", "sci": "Melopsittacus undulatus", "jaStatus": "standard", "aliases": [], "fact": "オーストラリア原産。人の言葉をまねることができる。", "tier": 1, "gbif": 2479798, "groups": ["インコ"], "main": {"order": 189}}
 {"id": "hashibosogarasu", "parent": "corvus", "ja": "ハシボソガラス", "sci": "Corvus corone", "jaStatus": "standard", "aliases": [], "fact": "ハシブトガラスよりくちばしが細い。クルミを車にひかせて割ることがある。", "tier": 1, "gbif": 9409796, "groups": ["カラス"], "main": {"order": 190}}
 {"id": "uguisu", "parent": "g_horornis_cettiidae", "ja": "ウグイス", "sci": "Horornis diphone", "jaStatus": "standard", "aliases": [], "fact": "「ホーホケキョ」とさえずるのは雄。姿は地味で茂みの中にいる。", "tier": 1, "gbif": 8351644, "main": {"order": 191}}
-{"id": "shijuukara", "parent": "g_parus_paridae", "ja": "シジュウカラ", "sci": "Parus cinereus", "jaStatus": "standard", "aliases": [], "fact": "鳴き声を組み合わせて「文」のように使うことが研究で示された。日本のものを別種 Parus minor とする扱いもあったが、IOC世界鳥類リスト（15.2版）と日本鳥類目録改訂第8版は P. cinereus の亜種とする。", "tier": 2, "gbif": 6101070, "sciSynonyms": ["Parus minor"], "main": {"order": 192}}
+{"id": "shijuukara", "parent": "g_parus_paridae", "ja": "シジュウカラ", "sci": "Parus cinereus", "jaStatus": "standard", "aliases": [], "fact": "鳴き声を組み合わせて「文」のように使うことが研究で示された。日本のものを別種 Parus minor とする扱いもあったが、IOC世界鳥類リスト（15.2版）と日本鳥類目録改訂第8版は P. cinereus の亜種とする。魚のシジュウカラとは別の生き物。", "tier": 2, "gbif": 6101070, "sciSynonyms": ["Parus minor"], "main": {"order": 192}}
 {"id": "ashidakagumo", "parent": "g_heteropoda_sparassidae", "ja": "アシダカグモ", "sci": "Heteropoda venatoria", "jaStatus": "standard", "aliases": [], "fact": "網を張らずに歩き回って獲物を捕らえる大型のクモ。家の中でゴキブリを食べる。", "tier": 2, "gbif": 2161710, "groups": ["クモ"], "main": {"order": 193}}
 {"id": "adansonhaetori", "parent": "g_hasarius_salticidae", "ja": "アダンソンハエトリ", "sci": "Hasarius adansoni", "jaStatus": "standard", "aliases": [], "fact": "大きな前の目で距離を測り、跳びかかって虫を捕らえる。", "tier": 2, "gbif": 2177741, "groups": ["ハエトリグモ", "クモ"], "main": {"order": 194}}
 {"id": "namihadani", "parent": "g_tetranychus_euchelicerata", "ja": "ナミハダニ", "sci": "Tetranychus urticae", "jaStatus": "standard", "aliases": [], "fact": "植物の汁を吸う小さなダニ。農作物の害虫。2011年に鋏角類（クモ・ダニの仲間）で初めてゲノムが読まれた。", "tier": 3, "gbif": 2130185, "groups": ["ハダニ", "ダニ"], "main": {"order": 195}}
@@ -20304,7 +20304,7 @@
 {"id": "shirosai", "parent": "g_ceratotherium_perissodactyla", "ja": "シロサイ", "sci": "Ceratotherium simum", "jaStatus": "common", "aliases": [], "fact": "幅の広い口で草を食べる。", "tier": 1, "gbif": 2440880, "main": {"order": 333}}
 {"id": "mareebaku", "parent": "g_tapirus_perissodactyla", "ja": "マレーバク", "sci": "Tapirus indicus", "jaStatus": "common", "aliases": [], "fact": "白黒の体色。サイやウマと同じ奇蹄目。", "verify": {"sci": "Acrocodia 属に分ける扱いもある"}, "tier": 2, "gbif": 7818962, "sciSynonyms": ["Acrocodia indica"], "main": {"order": 334}}
 {"id": "raichou", "parent": "g_lagopus_galliformes", "ja": "ライチョウ", "sci": "Lagopus muta", "jaStatus": "standard", "aliases": [], "fact": "日本アルプスなどの高山にすむ。冬は白い羽に生え変わる。", "tier": 2, "gbif": 5227679, "main": {"order": 343, "tier": 1}}
-{"id": "yamadori", "parent": "g_syrmaticus_galliformes", "ja": "ヤマドリ", "sci": "Syrmaticus soemmerringii", "jaStatus": "standard", "aliases": [], "fact": "日本固有種。雄は長い尾をもつ。", "tier": 3, "gbif": 2473484, "main": {"order": 344, "tier": 4}}
+{"id": "yamadori", "parent": "g_syrmaticus_galliformes", "ja": "ヤマドリ", "sci": "Syrmaticus soemmerringii", "jaStatus": "standard", "aliases": [], "fact": "日本固有種。雄は長い尾をもつ。魚のヤマドリとは別の生き物。", "tier": 3, "gbif": 2473484, "main": {"order": 344, "tier": 4}}
 {"id": "kujaku", "parent": "g_pavo_galliformes", "ja": "インドクジャク", "sci": "Pavo cristatus", "jaStatus": "standard", "aliases": ["クジャク"], "fact": "雄の飾り羽は尾ではなく背中の羽。", "tier": 1, "gbif": 9451184, "main": {"order": 345}}
 {"id": "oshidori", "parent": "g_aix_anseriformes", "ja": "オシドリ", "sci": "Aix galericulata", "jaStatus": "standard", "aliases": [], "fact": "雄は銀杏羽と呼ばれる飾り羽をもつ。", "tier": 2, "gbif": 2498388, "main": {"order": 346}}
 {"id": "karugamo", "parent": "g_anas_anatidae", "ja": "カルガモ", "sci": "Anas zonorhyncha", "jaStatus": "standard", "aliases": [], "fact": "雌雄が似た色のカモ。日本で一年中見られる。", "tier": 2, "gbif": 2498061, "main": {"order": 347}}
