@@ -17267,36 +17267,36 @@
 {"id": "lhydrobatestristrami", "parent": "g_hydrobates_hydrobatidae", "ja": "オーストンウミツバメ", "sci": "Hydrobates tristrami", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lhydrobatesmatsudairae", "parent": "g_hydrobates_hydrobatidae", "ja": "クロウミツバメ", "sci": "Hydrobates matsudairae", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lphaethonlepturus", "parent": "g_phaethon_phaethontidae", "ja": "シラオネッタイチョウ", "sci": "Phaethon lepturus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lpelecanusonocrotalus", "parent": "g_pelecanus_pelecanidae", "ja": "モモイロペリカン", "sci": "Pelecanus onocrotalus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lpelecanusonocrotalus", "parent": "g_pelecanus_pelecanidae", "ja": "モモイロペリカン", "sci": "Pelecanus onocrotalus", "jaStatus": "standard", "aliases": [], "fact": "体が淡いピンク色を帯びたペリカン。動物園でよく飼われている。", "tier": 4, "main": {"tier": 2, "order": 1218}}
 {"id": "lpelecanuscrispus", "parent": "g_pelecanus_pelecanidae", "ja": "ハイイロペリカン", "sci": "Pelecanus crispus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lsuladactylatra", "parent": "g_sula_sulidae", "ja": "アオツラカツオドリ", "sci": "Sula dactylatra", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lsulasula", "parent": "g_sula_sulidae", "ja": "アカアシカツオドリ", "sci": "Sula sula", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lphalacrocoraxcapillatus", "parent": "g_phalacrocorax_phalacrocoracidae", "ja": "ウミウ", "sci": "Phalacrocorax capillatus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lphalacrocoraxcapillatus", "parent": "g_phalacrocorax_phalacrocoracidae", "ja": "ウミウ", "sci": "Phalacrocorax capillatus", "jaStatus": "standard", "aliases": [], "fact": "鵜飼いに使われる鵜。海岸の崖で繁殖する。", "tier": 4, "main": {"tier": 3, "order": 1221}}
 {"id": "lurilepelagicus", "parent": "g_urile_phalacrocoracidae", "ja": "ヒメウ", "sci": "Urile pelagicus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lurileurile", "parent": "g_urile_phalacrocoracidae", "ja": "チシマウガラス", "sci": "Urile urile", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lfregataminor", "parent": "g_fregata_fregatidae", "ja": "オオグンカンドリ", "sci": "Fregata minor", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lfregataariel", "parent": "g_fregata_fregatidae", "ja": "コグンカンドリ", "sci": "Fregata ariel", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lbotaurusstellaris", "parent": "g_botaurus_ardeidae", "ja": "サンカノゴイ", "sci": "Botaurus stellaris", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lbotaurussinensis", "parent": "g_botaurus_ardeidae", "ja": "ヨシゴイ", "sci": "Botaurus sinensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4, "sciSynonyms": ["Ixobrychus sinensis"]}
+{"id": "lbotaurussinensis", "parent": "g_botaurus_ardeidae", "ja": "ヨシゴイ", "sci": "Botaurus sinensis", "jaStatus": "standard", "aliases": [], "fact": "ヨシ原にすむ小型のサギの仲間。危険を感じると首を上に伸ばしてじっとし、ヨシに紛れる。", "tier": 4, "sciSynonyms": ["Ixobrychus sinensis"], "main": {"tier": 4, "order": 1172}}
 {"id": "lbotauruseurhythmus", "parent": "g_botaurus_ardeidae", "ja": "オオヨシゴイ", "sci": "Botaurus eurhythmus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4, "sciSynonyms": ["Ixobrychus eurhythmus"]}
 {"id": "lbotauruscinnamomeus", "parent": "g_botaurus_ardeidae", "ja": "リュウキュウヨシゴイ", "sci": "Botaurus cinnamomeus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4, "sciSynonyms": ["Ixobrychus cinnamomeus"]}
 {"id": "lbotaurusflavicollis", "parent": "g_botaurus_ardeidae", "ja": "タカサゴクロサギ", "sci": "Botaurus flavicollis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4, "sciSynonyms": ["Ixobrychus flavicollis"]}
 {"id": "lgorsachiusgoisagi", "parent": "g_gorsachius_ardeidae", "ja": "ミゾゴイ", "sci": "Gorsachius goisagi", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lgorsachiusmelanolophus", "parent": "g_gorsachius_ardeidae", "ja": "ズグロミゾゴイ", "sci": "Gorsachius melanolophus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lnycticoraxcaledonicus", "parent": "g_nycticorax_ardeidae", "ja": "ハシブトゴイ", "sci": "Nycticorax caledonicus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lbutoridesstriata", "parent": "g_butorides_ardeidae", "ja": "ササゴイ", "sci": "Butorides striata", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lbutoridesstriata", "parent": "g_butorides_ardeidae", "ja": "ササゴイ", "sci": "Butorides striata", "jaStatus": "standard", "aliases": [], "fact": "羽や虫を水面に落として魚をおびき寄せることがある。", "tier": 4, "main": {"tier": 4, "order": 1176}}
 {"id": "lardeolabacchus", "parent": "g_ardeola_ardeidae", "ja": "アカガシラサギ", "sci": "Ardeola bacchus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lardeaibis", "parent": "g_ardea_ardeidae", "ja": "アマサギ", "sci": "Ardea ibis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4, "sciSynonyms": ["Bubulcus ibis"]}
-{"id": "lardeaalba", "parent": "g_ardea_ardeidae", "ja": "ダイサギ", "sci": "Ardea alba", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lardeaintermedia", "parent": "g_ardea_ardeidae", "ja": "チュウサギ", "sci": "Ardea intermedia", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "legrettagarzetta", "parent": "g_egretta_ardeidae", "ja": "コサギ", "sci": "Egretta garzetta", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lardeaalba", "parent": "g_ardea_ardeidae", "ja": "ダイサギ", "sci": "Ardea alba", "jaStatus": "standard", "aliases": [], "fact": "日本のシラサギの中でいちばん大きい。", "tier": 4, "main": {"tier": 2, "order": 1166}}
+{"id": "lardeaintermedia", "parent": "g_ardea_ardeidae", "ja": "チュウサギ", "sci": "Ardea intermedia", "jaStatus": "standard", "aliases": [], "fact": "ダイサギとコサギの中間の大きさのシラサギ。水田でよく見られる夏鳥。", "tier": 4, "main": {"tier": 3, "order": 1167}}
+{"id": "legrettagarzetta", "parent": "g_egretta_ardeidae", "ja": "コサギ", "sci": "Egretta garzetta", "jaStatus": "standard", "aliases": [], "fact": "足の指が黄色いシラサギ。足で水底をかき回して獲物を追い出す。", "tier": 4, "main": {"tier": 2, "order": 1190}}
 {"id": "legrettaeulophotes", "parent": "g_egretta_ardeidae", "ja": "カラシラサギ", "sci": "Egretta eulophotes", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "legrettasacra", "parent": "g_egretta_ardeidae", "ja": "クロサギ", "sci": "Egretta sacra", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lardeapurpurea", "parent": "g_ardea_ardeidae", "ja": "ムラサキサギ", "sci": "Ardea purpurea", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lciconianigra", "parent": "g_ciconia_ciconiidae", "ja": "ナベコウ", "sci": "Ciconia nigra", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lplatalealeucorodia", "parent": "g_platalea_threskiornithidae", "ja": "ヘラサギ", "sci": "Platalea leucorodia", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lplataleaminor", "parent": "g_platalea_threskiornithidae", "ja": "クロツラヘラサギ", "sci": "Platalea minor", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lthreskiornismelanocephalus", "parent": "g_threskiornis_threskiornithidae", "ja": "クロトキ", "sci": "Threskiornis melanocephalus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lplataleaminor", "parent": "g_platalea_threskiornithidae", "ja": "クロツラヘラサギ", "sci": "Platalea minor", "jaStatus": "standard", "aliases": [], "fact": "へらのような黒いくちばしをもつ。数の少ない絶滅危惧種。", "tier": 4, "main": {"tier": 3, "order": 1225}}
+{"id": "lthreskiornismelanocephalus", "parent": "g_threskiornis_threskiornithidae", "ja": "クロトキ", "sci": "Threskiornis melanocephalus", "jaStatus": "standard", "aliases": [], "fact": "頭と首が黒く、下に曲がったくちばしをもつトキの仲間。", "tier": 4, "main": {"tier": 4, "order": 1235}}
 {"id": "lbrantacanadensis", "parent": "g_branta_anatidae", "ja": "カナダガン", "sci": "Branta canadensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lbrantabernicla", "parent": "g_branta_anatidae", "ja": "コクガン", "sci": "Branta bernicla", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lanseranser", "parent": "g_anser_anatidae", "ja": "ハイイロガン", "sci": "Anser anser", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -17304,7 +17304,7 @@
 {"id": "lansercaerulescens", "parent": "g_anser_anatidae", "ja": "ハクガン", "sci": "Anser caerulescens", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lansercanagicus", "parent": "g_anser_anatidae", "ja": "ミカドガン", "sci": "Anser canagicus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lansercygnoid", "parent": "g_anser_anatidae", "ja": "サカツラガン", "sci": "Anser cygnoid", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lcygnusolor", "parent": "g_cygnus_anatidae", "ja": "コブハクチョウ", "sci": "Cygnus olor", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lcygnusolor", "parent": "g_cygnus_anatidae", "ja": "コブハクチョウ", "sci": "Cygnus olor", "jaStatus": "standard", "aliases": [], "fact": "くちばしの付け根に黒いこぶがある。ヨーロッパ原産で、日本では公園で飼われ、野生化したものもいる。", "tier": 4, "main": {"tier": 2, "order": 1187}}
 {"id": "lcygnusbuccinator", "parent": "g_cygnus_anatidae", "ja": "ナキハクチョウ", "sci": "Cygnus buccinator", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "ldendrocygnajavanica", "parent": "g_dendrocygna_anatidae", "ja": "リュウキュウガモ", "sci": "Dendrocygna javanica", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "ltadornaferruginea", "parent": "g_tadorna_anatidae", "ja": "アカツクシガモ", "sci": "Tadorna ferruginea", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -17317,7 +17317,7 @@
 {"id": "lmarecapenelope", "parent": "g_mareca_anatidae", "ja": "ヒドリガモ", "sci": "Mareca penelope", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lmarecaamericana", "parent": "g_mareca_anatidae", "ja": "アメリカヒドリ", "sci": "Mareca americana", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lanasacuta", "parent": "g_anas_anatidae", "ja": "オナガガモ", "sci": "Anas acuta", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lspatulaquerquedula", "parent": "g_spatula_anatidae", "ja": "シマアジ", "sci": "Spatula querquedula", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lspatulaquerquedula", "parent": "g_spatula_anatidae", "ja": "シマアジ", "sci": "Spatula querquedula", "jaStatus": "standard", "aliases": [], "fact": "白い眉のような模様のある小型のカモ。魚のシマアジとは別の生き物。", "tier": 4, "main": {"tier": 4, "order": 1229}}
 {"id": "lspatulaclypeata", "parent": "g_spatula_anatidae", "ja": "ハシビロガモ", "sci": "Spatula clypeata", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lnettarufina", "parent": "g_netta_anatidae", "ja": "アカハシハジロ", "sci": "Netta rufina", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "laythyaferina", "parent": "g_aythya_anatidae", "ja": "ホシハジロ", "sci": "Aythya ferina", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -17326,7 +17326,7 @@
 {"id": "laythyacollaris", "parent": "g_aythya_anatidae", "ja": "クビワキンクロ", "sci": "Aythya collaris", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "laythyanyroca", "parent": "g_aythya_anatidae", "ja": "メジロガモ", "sci": "Aythya nyroca", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "laythyabaeri", "parent": "g_aythya_anatidae", "ja": "アカハジロ", "sci": "Aythya baeri", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "laythyafuligula", "parent": "g_aythya_anatidae", "ja": "キンクロハジロ", "sci": "Aythya fuligula", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "laythyafuligula", "parent": "g_aythya_anatidae", "ja": "キンクロハジロ", "sci": "Aythya fuligula", "jaStatus": "standard", "aliases": [], "fact": "金色の目と白い脇腹をもつ、潜って餌をとるカモ。冬に池や湖に渡来する。", "tier": 4, "main": {"tier": 3, "order": 1168}}
 {"id": "laythyamarila", "parent": "g_aythya_anatidae", "ja": "スズガモ", "sci": "Aythya marila", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "laythyaaffinis", "parent": "g_aythya_anatidae", "ja": "コスズガモ", "sci": "Aythya affinis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lpolystictastelleri", "parent": "g_polysticta_anatidae", "ja": "コケワタガモ", "sci": "Polysticta stelleri", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -17344,43 +17344,43 @@
 {"id": "lmergusmerganser", "parent": "g_mergus_anatidae", "ja": "カワアイサ", "sci": "Mergus merganser", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lanserindicus", "parent": "g_anser_anatidae", "ja": "インドガン", "sci": "Anser indicus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lspatuladiscors", "parent": "g_spatula_anatidae", "ja": "ミカヅキシマアジ", "sci": "Spatula discors", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lcygnusatratus", "parent": "g_cygnus_anatidae", "ja": "コクチョウ", "sci": "Cygnus atratus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lpandionhaliaetus", "parent": "g_pandion_pandionidae", "ja": "ミサゴ", "sci": "Pandion haliaetus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lpernisptilorhynchus", "parent": "g_pernis_accipitridae", "ja": "ハチクマ", "sci": "Pernis ptilorhynchus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lhaliaeetusalbicilla", "parent": "g_haliaeetus_accipitridae", "ja": "オジロワシ", "sci": "Haliaeetus albicilla", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lhaliaeetuspelagicus", "parent": "g_haliaeetus_accipitridae", "ja": "オオワシ", "sci": "Haliaeetus pelagicus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lcygnusatratus", "parent": "g_cygnus_anatidae", "ja": "コクチョウ", "sci": "Cygnus atratus", "jaStatus": "standard", "aliases": [], "fact": "オーストラリア原産の黒いハクチョウ。日本では公園で飼われ、野生化したものもいる。", "tier": 4, "main": {"tier": 2, "order": 1186}}
+{"id": "lpandionhaliaetus", "parent": "g_pandion_pandionidae", "ja": "ミサゴ", "sci": "Pandion haliaetus", "jaStatus": "standard", "aliases": [], "fact": "水面に足から飛び込んで魚を捕らえる。", "tier": 4, "main": {"tier": 3, "order": 1216}}
+{"id": "lpernisptilorhynchus", "parent": "g_pernis_accipitridae", "ja": "ハチクマ", "sci": "Pernis ptilorhynchus", "jaStatus": "standard", "aliases": [], "fact": "スズメバチなどの巣を襲い、幼虫やさなぎを食べるタカの仲間。", "tier": 4, "main": {"tier": 3, "order": 1220}}
+{"id": "lhaliaeetusalbicilla", "parent": "g_haliaeetus_accipitridae", "ja": "オジロワシ", "sci": "Haliaeetus albicilla", "jaStatus": "standard", "aliases": [], "fact": "尾が白い大型のワシ。冬に北海道などで見られる。", "tier": 4, "main": {"tier": 3, "order": 1199}}
+{"id": "lhaliaeetuspelagicus", "parent": "g_haliaeetus_accipitridae", "ja": "オオワシ", "sci": "Haliaeetus pelagicus", "jaStatus": "standard", "aliases": [], "fact": "黄色の大きなくちばしと白い肩をもつ大型のワシ。冬に北海道などへ渡来する。", "tier": 4, "main": {"tier": 2, "order": 1200}}
 {"id": "ltachyspizasoloensis", "parent": "g_tachyspiza_accipitridae", "ja": "アカハラダカ", "sci": "Tachyspiza soloensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4, "sciSynonyms": ["Accipiter soloensis"]}
 {"id": "ltachyspizagularis", "parent": "g_tachyspiza_accipitridae", "ja": "ツミ", "sci": "Tachyspiza gularis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4, "sciSynonyms": ["Accipiter gularis"]}
 {"id": "laccipiternisus", "parent": "g_accipiter_accipitridae", "ja": "ハイタカ", "sci": "Accipiter nisus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lbuteolagopus", "parent": "g_buteo_accipitridae", "ja": "ケアシノスリ", "sci": "Buteo lagopus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lbuteohemilasius", "parent": "g_buteo_accipitridae", "ja": "オオノスリ", "sci": "Buteo hemilasius", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lbuteojaponicus", "parent": "g_buteo_accipitridae", "ja": "ノスリ", "sci": "Buteo japonicus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lbutasturindicus", "parent": "g_butastur_accipitridae", "ja": "サシバ", "sci": "Butastur indicus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lbuteojaponicus", "parent": "g_buteo_accipitridae", "ja": "ノスリ", "sci": "Buteo japonicus", "jaStatus": "standard", "aliases": [], "fact": "ネズミなどを捕らえる中型のタカ。日本で一年中見られる。", "tier": 4, "main": {"tier": 3, "order": 1175}}
+{"id": "lbutasturindicus", "parent": "g_butastur_accipitridae", "ja": "サシバ", "sci": "Butastur indicus", "jaStatus": "standard", "aliases": [], "fact": "秋に大きな群れで南へ渡るタカ。カエルや昆虫をよく食べる。", "tier": 4, "main": {"tier": 3, "order": 1174}}
 {"id": "lnisaetusnipalensis", "parent": "g_nisaetus_accipitridae", "ja": "クマタカ", "sci": "Nisaetus nipalensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lclangaclanga", "parent": "g_clanga_accipitridae", "ja": "カラフトワシ", "sci": "Clanga clanga", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "laquilaheliaca", "parent": "g_aquila_accipitridae", "ja": "カタシロワシ", "sci": "Aquila heliaca", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "laegypiusmonachus", "parent": "g_aegypius_accipitridae", "ja": "クロハゲワシ", "sci": "Aegypius monachus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lspilornischeela", "parent": "g_spilornis_accipitridae", "ja": "カンムリワシ", "sci": "Spilornis cheela", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lspilornischeela", "parent": "g_spilornis_accipitridae", "ja": "カンムリワシ", "sci": "Spilornis cheela", "jaStatus": "standard", "aliases": [], "fact": "石垣島や西表島にすむワシの仲間。特別天然記念物。", "tier": 4, "main": {"tier": 3, "order": 1230}}
 {"id": "lcircuscyaneus", "parent": "g_circus_accipitridae", "ja": "ハイイロチュウヒ", "sci": "Circus cyaneus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lcircusmelanoleucos", "parent": "g_circus_accipitridae", "ja": "マダラチュウヒ", "sci": "Circus melanoleucos", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lcircusspilonotus", "parent": "g_circus_accipitridae", "ja": "チュウヒ", "sci": "Circus spilonotus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lcircusspilonotus", "parent": "g_circus_accipitridae", "ja": "チュウヒ", "sci": "Circus spilonotus", "jaStatus": "standard", "aliases": [], "fact": "ヨシ原の上を低く飛んで獲物を探すタカ。", "tier": 4, "main": {"tier": 4, "order": 1182}}
 {"id": "lfalcorusticolus", "parent": "g_falco_falconidae", "ja": "シロハヤブサ", "sci": "Falco rusticolus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lfalcosubbuteo", "parent": "g_falco_falconidae", "ja": "チゴハヤブサ", "sci": "Falco subbuteo", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lfalcocolumbarius", "parent": "g_falco_falconidae", "ja": "コチョウゲンボウ", "sci": "Falco columbarius", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lfalcoamurensis", "parent": "g_falco_falconidae", "ja": "アカアシチョウゲンボウ", "sci": "Falco amurensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lfalconaumanni", "parent": "g_falco_falconidae", "ja": "ヒメチョウゲンボウ", "sci": "Falco naumanni", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "ltetrastesbonasia", "parent": "g_tetrastes_phasianidae", "ja": "エゾライチョウ", "sci": "Tetrastes bonasia", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lbambusicolathoracicus", "parent": "g_bambusicola_phasianidae", "ja": "コジュケイ", "sci": "Bambusicola thoracicus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lbambusicolathoracicus", "parent": "g_bambusicola_phasianidae", "ja": "コジュケイ", "sci": "Bambusicola thoracicus", "jaStatus": "standard", "aliases": [], "fact": "中国原産で、狩猟鳥として日本に放された。「チョットコイ」と聞こえる声で鳴く。", "tier": 4, "main": {"tier": 3, "order": 1169}}
 {"id": "lcolinusvirginianus", "parent": "g_colinus_odontophoridae", "ja": "コリンウズラ", "sci": "Colinus virginianus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lturnixsuscitator", "parent": "g_turnix_turnicidae", "ja": "ミフウズラ", "sci": "Turnix suscitator", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lgrusgrus", "parent": "g_grus_gruidae", "ja": "クロヅル", "sci": "Grus grus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lgrusmonacha", "parent": "g_grus_gruidae", "ja": "ナベヅル", "sci": "Grus monacha", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lgrusmonacha", "parent": "g_grus_gruidae", "ja": "ナベヅル", "sci": "Grus monacha", "jaStatus": "standard", "aliases": [], "fact": "黒っぽい体のツル。鹿児島県出水市に毎年冬に大群で越冬する。", "tier": 4, "main": {"tier": 3, "order": 1197}}
 {"id": "lantigonecanadensis", "parent": "g_antigone_gruidae", "ja": "カナダヅル", "sci": "Antigone canadensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lantigonevipio", "parent": "g_antigone_gruidae", "ja": "マナヅル", "sci": "Antigone vipio", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lantigonevipio", "parent": "g_antigone_gruidae", "ja": "マナヅル", "sci": "Antigone vipio", "jaStatus": "standard", "aliases": [], "fact": "目の周りが赤いツル。鹿児島県出水市でナベヅルとともに越冬する。", "tier": 4, "main": {"tier": 3, "order": 1165}}
 {"id": "lleucogeranusleucogeranus", "parent": "g_leucogeranus_gruidae", "ja": "ソデグロヅル", "sci": "Leucogeranus leucogeranus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lgrusvirgo", "parent": "g_grus_gruidae", "ja": "アネハヅル", "sci": "Grus virgo", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4, "sciSynonyms": ["Anthropoides virgo"]}
 {"id": "lrallusindicus", "parent": "g_rallus_rallidae", "ja": "クイナ", "sci": "Rallus indicus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lhypotaenidiaokinawae", "parent": "g_hypotaenidia_rallidae", "ja": "ヤンバルクイナ", "sci": "Hypotaenidia okinawae", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lhypotaenidiaokinawae", "parent": "g_hypotaenidia_rallidae", "ja": "ヤンバルクイナ", "sci": "Hypotaenidia okinawae", "jaStatus": "standard", "aliases": [], "fact": "沖縄島北部のやんばるだけにすむ、ほとんど飛べないクイナ。1981年に新種として記載された。", "tier": 4, "main": {"tier": 2, "order": 1202}}
 {"id": "lrallinaeurizonoides", "parent": "g_rallina_rallidae", "ja": "オオクイナ", "sci": "Rallina eurizonoides", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lzaporniapaykullii", "parent": "g_zapornia_rallidae", "ja": "コウライクイナ", "sci": "Zapornia paykullii", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lzaporniapusilla", "parent": "g_zapornia_rallidae", "ja": "ヒメクイナ", "sci": "Zapornia pusilla", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -17419,7 +17419,7 @@
 {"id": "lcalidrisferruginea", "parent": "g_calidris_scolopacidae", "ja": "サルハマシギ", "sci": "Calidris ferruginea", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lcalidriscanutus", "parent": "g_calidris_scolopacidae", "ja": "コオバシギ", "sci": "Calidris canutus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lcalidristenuirostris", "parent": "g_calidris_scolopacidae", "ja": "オバシギ", "sci": "Calidris tenuirostris", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lcalidrisalba", "parent": "g_calidris_scolopacidae", "ja": "ミユビシギ", "sci": "Calidris alba", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lcalidrisalba", "parent": "g_calidris_scolopacidae", "ja": "ミユビシギ", "sci": "Calidris alba", "jaStatus": "standard", "aliases": [], "fact": "後ろ指がない。砂浜の波打ち際を、波を追うように走り回る。", "tier": 4, "main": {"tier": 4, "order": 1177}}
 {"id": "lcalidrishimantopus", "parent": "g_calidris_scolopacidae", "ja": "アシナガシギ", "sci": "Calidris himantopus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lcalidrispygmaea", "parent": "g_calidris_scolopacidae", "ja": "ヘラシギ", "sci": "Calidris pygmaea", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lcalidrispugnax", "parent": "g_calidris_scolopacidae", "ja": "エリマキシギ", "sci": "Calidris pugnax", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -17439,19 +17439,19 @@
 {"id": "ltringaglareola", "parent": "g_tringa_scolopacidae", "ja": "タカブシギ", "sci": "Tringa glareola", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "ltringaincana", "parent": "g_tringa_scolopacidae", "ja": "メリケンキアシシギ", "sci": "Tringa incana", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "ltringabrevipes", "parent": "g_tringa_scolopacidae", "ja": "キアシシギ", "sci": "Tringa brevipes", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lactitishypoleucos", "parent": "g_actitis_scolopacidae", "ja": "イソシギ", "sci": "Actitis hypoleucos", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lactitishypoleucos", "parent": "g_actitis_scolopacidae", "ja": "イソシギ", "sci": "Actitis hypoleucos", "jaStatus": "standard", "aliases": [], "fact": "川や海辺の水ぎわを、尾を上下に振りながら歩く。", "tier": 4, "main": {"tier": 4, "order": 1163}}
 {"id": "lxenuscinereus", "parent": "g_xenus_scolopacidae", "ja": "ソリハシシギ", "sci": "Xenus cinereus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "llimosalimosa", "parent": "g_limosa_scolopacidae", "ja": "オグロシギ", "sci": "Limosa limosa", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "llimosalapponica", "parent": "g_limosa_scolopacidae", "ja": "オオソリハシシギ", "sci": "Limosa lapponica", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lnumeniusarquata", "parent": "g_numenius_scolopacidae", "ja": "ダイシャクシギ", "sci": "Numenius arquata", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lnumeniusmadagascariensis", "parent": "g_numenius_scolopacidae", "ja": "ホウロクシギ", "sci": "Numenius madagascariensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lnumeniustenuirostris", "parent": "g_numenius_scolopacidae", "ja": "シロハラチュウシャクシギ", "sci": "Numenius tenuirostris", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lnumeniusphaeopus", "parent": "g_numenius_scolopacidae", "ja": "チュウシャクシギ", "sci": "Numenius phaeopus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lnumeniusphaeopus", "parent": "g_numenius_scolopacidae", "ja": "チュウシャクシギ", "sci": "Numenius phaeopus", "jaStatus": "standard", "aliases": [], "fact": "下に曲がった長いくちばしをもつシギ。春と秋の渡りの途中に立ち寄る。", "tier": 4, "main": {"tier": 4, "order": 1215}}
 {"id": "lnumeniustahitiensis", "parent": "g_numenius_scolopacidae", "ja": "ハリモモチュウシャク", "sci": "Numenius tahitiensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lnumeniusminutus", "parent": "g_numenius_scolopacidae", "ja": "コシャクシギ", "sci": "Numenius minutus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lscolopaxrusticola", "parent": "g_scolopax_scolopacidae", "ja": "ヤマシギ", "sci": "Scolopax rusticola", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lscolopaxrusticola", "parent": "g_scolopax_scolopacidae", "ja": "ヤマシギ", "sci": "Scolopax rusticola", "jaStatus": "standard", "aliases": [], "fact": "森にすむずんぐりしたシギ。目が頭の後ろ寄りにあり、広い範囲を見渡せる。", "tier": 4, "main": {"tier": 4, "order": 1227}}
 {"id": "lscolopaxmira", "parent": "g_scolopax_scolopacidae", "ja": "アマミヤマシギ", "sci": "Scolopax mira", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lgallinagogallinago", "parent": "g_gallinago_scolopacidae", "ja": "タシギ", "sci": "Gallinago gallinago", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lgallinagogallinago", "parent": "g_gallinago_scolopacidae", "ja": "タシギ", "sci": "Gallinago gallinago", "jaStatus": "standard", "aliases": [], "fact": "長いくちばしを泥に差し込んで餌を探す。水田や湿地で見られる。", "tier": 4, "main": {"tier": 3, "order": 1195}}
 {"id": "lgallinagostenura", "parent": "g_gallinago_scolopacidae", "ja": "ハリオシギ", "sci": "Gallinago stenura", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lgallinagomegala", "parent": "g_gallinago_scolopacidae", "ja": "チュウジシギ", "sci": "Gallinago megala", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lgallinagohardwickii", "parent": "g_gallinago_scolopacidae", "ja": "オオジシギ", "sci": "Gallinago hardwickii", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -17469,13 +17469,13 @@
 {"id": "lstercorariuslongicaudus", "parent": "g_stercorarius_stercorariidae", "ja": "シロハラトウゾクカモメ", "sci": "Stercorarius longicaudus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lichthyaetusichthyaetus", "parent": "g_ichthyaetus_laridae", "ja": "オオズグロカモメ", "sci": "Ichthyaetus ichthyaetus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lhydrocoloeusminutus", "parent": "g_hydrocoloeus_laridae", "ja": "ヒメカモメ", "sci": "Hydrocoloeus minutus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lchroicocephalusridibundus", "parent": "g_chroicocephalus_laridae", "ja": "ユリカモメ", "sci": "Chroicocephalus ridibundus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lchroicocephalusridibundus", "parent": "g_chroicocephalus_laridae", "ja": "ユリカモメ", "sci": "Chroicocephalus ridibundus", "jaStatus": "standard", "aliases": [], "fact": "赤いくちばしと足をもつカモメの仲間。冬鳥で、東京都の鳥。", "tier": 4, "main": {"tier": 2, "order": 1180}}
 {"id": "lchroicocephalusgenei", "parent": "g_chroicocephalus_laridae", "ja": "ハシボソカモメ", "sci": "Chroicocephalus genei", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "llarusvegae", "parent": "g_larus_laridae", "ja": "セグロカモメ", "sci": "Larus vegae", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "llarusschistisagus", "parent": "g_larus_laridae", "ja": "オオセグロカモメ", "sci": "Larus schistisagus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "llarusglaucescens", "parent": "g_larus_laridae", "ja": "ワシカモメ", "sci": "Larus glaucescens", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "llarushyperboreus", "parent": "g_larus_laridae", "ja": "シロカモメ", "sci": "Larus hyperboreus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "llaruscanus", "parent": "g_larus_laridae", "ja": "カモメ", "sci": "Larus canus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "llaruscanus", "parent": "g_larus_laridae", "ja": "カモメ", "sci": "Larus canus", "jaStatus": "standard", "aliases": [], "fact": "冬に渡来する、くちばしと足が黄色いカモメ。", "tier": 4, "main": {"tier": 2, "order": 1205}}
 {"id": "lchroicocephalussaundersi", "parent": "g_chroicocephalus_laridae", "ja": "ズグロカモメ", "sci": "Chroicocephalus saundersi", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4, "sciSynonyms": ["Saundersilarus saundersi"]}
 {"id": "lichthyaetusrelictus", "parent": "g_ichthyaetus_laridae", "ja": "ゴビズキンカモメ", "sci": "Ichthyaetus relictus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lxemasabini", "parent": "g_xema_laridae", "ja": "クビワカモメ", "sci": "Xema sabini", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -17489,14 +17489,14 @@
 {"id": "lhydroprognecaspia", "parent": "g_hydroprogne_laridae", "ja": "オニアジサシ", "sci": "Hydroprogne caspia", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lthalasseusbergii", "parent": "g_thalasseus_laridae", "ja": "オオアジサシ", "sci": "Thalasseus bergii", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lgelochelidonnilotica", "parent": "g_gelochelidon_laridae", "ja": "ハシブトアジサシ", "sci": "Gelochelidon nilotica", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lsternahirundo", "parent": "g_sterna_laridae", "ja": "アジサシ", "sci": "Sterna hirundo", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lsternahirundo", "parent": "g_sterna_laridae", "ja": "アジサシ", "sci": "Sterna hirundo", "jaStatus": "standard", "aliases": [], "fact": "細長い翼で飛び、水に飛び込んで小魚を捕らえる。", "tier": 4, "main": {"tier": 3, "order": 1231}}
 {"id": "lsternadougallii", "parent": "g_sterna_laridae", "ja": "ベニアジサシ", "sci": "Sterna dougallii", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lsternasumatrana", "parent": "g_sterna_laridae", "ja": "エリグロアジサシ", "sci": "Sterna sumatrana", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lonychoprionaleuticus", "parent": "g_onychoprion_laridae", "ja": "コシジロアジサシ", "sci": "Onychoprion aleuticus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lonychoprionlunatus", "parent": "g_onychoprion_laridae", "ja": "ナンヨウマミジロアジサシ", "sci": "Onychoprion lunatus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lonychoprionanaethetus", "parent": "g_onychoprion_laridae", "ja": "マミジロアジサシ", "sci": "Onychoprion anaethetus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lonychoprionfuscatus", "parent": "g_onychoprion_laridae", "ja": "セグロアジサシ", "sci": "Onychoprion fuscatus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lsternulaalbifrons", "parent": "g_sternula_laridae", "ja": "コアジサシ", "sci": "Sternula albifrons", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lsternulaalbifrons", "parent": "g_sternula_laridae", "ja": "コアジサシ", "sci": "Sternula albifrons", "jaStatus": "standard", "aliases": [], "fact": "夏に砂浜や河原で集団で繁殖する小型のアジサシ。", "tier": 4, "main": {"tier": 4, "order": 1232}}
 {"id": "lanousceruleus", "parent": "g_anous_laridae", "ja": "ハイイロアジサシ", "sci": "Anous ceruleus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lanousstolidus", "parent": "g_anous_laridae", "ja": "クロアジサシ", "sci": "Anous stolidus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lanousminutus", "parent": "g_anous_laridae", "ja": "ヒメクロアジサシ", "sci": "Anous minutus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -17507,12 +17507,12 @@
 {"id": "llarusfuscus", "parent": "g_larus_laridae", "ja": "ニシセグロカモメ", "sci": "Larus fuscus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lthalasseusbengalensis", "parent": "g_thalasseus_laridae", "ja": "ベンガルアジサシ", "sci": "Thalasseus bengalensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lsternaparadisaea", "parent": "g_sterna_laridae", "ja": "キョクアジサシ", "sci": "Sterna paradisaea", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "luriaaalge", "parent": "g_uria_alcidae", "ja": "ウミガラス", "sci": "Uria aalge", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "luriaaalge", "parent": "g_uria_alcidae", "ja": "ウミガラス", "sci": "Uria aalge", "jaStatus": "standard", "aliases": [], "fact": "「オロロン鳥」とも呼ばれる。日本では天売島でわずかに繁殖する。", "tier": 4, "main": {"tier": 3, "order": 1238}}
 {"id": "lurialomvia", "parent": "g_uria_alcidae", "ja": "ハシブトウミガラス", "sci": "Uria lomvia", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lcepphuscolumba", "parent": "g_cepphus_alcidae", "ja": "ウミバト", "sci": "Cepphus columba", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lcepphuscarbo", "parent": "g_cepphus_alcidae", "ja": "ケイマフリ", "sci": "Cepphus carbo", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lbrachyramphusperdix", "parent": "g_brachyramphus_alcidae", "ja": "マダラウミスズメ", "sci": "Brachyramphus perdix", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lsynthliboramphusantiquus", "parent": "g_synthliboramphus_alcidae", "ja": "ウミスズメ", "sci": "Synthliboramphus antiquus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lsynthliboramphusantiquus", "parent": "g_synthliboramphus_alcidae", "ja": "ウミスズメ", "sci": "Synthliboramphus antiquus", "jaStatus": "standard", "aliases": [], "fact": "海に潜って魚などを捕らえる小型の海鳥。魚のウミスズメとは別の生き物。", "tier": 4, "main": {"tier": 4, "order": 1234}}
 {"id": "lsynthliboramphuswumizusume", "parent": "g_synthliboramphus_alcidae", "ja": "カンムリウミスズメ", "sci": "Synthliboramphus wumizusume", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "laethiacristatella", "parent": "g_aethia_alcidae", "ja": "エトロフウミスズメ", "sci": "Aethia cristatella", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "laethiapygmaea", "parent": "g_aethia_alcidae", "ja": "シラヒゲウミスズメ", "sci": "Aethia pygmaea", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -17521,42 +17521,42 @@
 {"id": "lcerorhincamonocerata", "parent": "g_cerorhinca_alcidae", "ja": "ウトウ", "sci": "Cerorhinca monocerata", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lfraterculacorniculata", "parent": "g_fratercula_alcidae", "ja": "ツノメドリ", "sci": "Fratercula corniculata", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lallealle", "parent": "g_alle_alcidae", "ja": "ヒメウミスズメ", "sci": "Alle alle", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lcolumbajanthina", "parent": "g_columba_columbidae", "ja": "カラスバト", "sci": "Columba janthina", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lcolumbajanthina", "parent": "g_columba_columbidae", "ja": "カラスバト", "sci": "Columba janthina", "jaStatus": "standard", "aliases": [], "fact": "島の森にすむ黒っぽい大型のハト。", "tier": 4, "main": {"tier": 4, "order": 1183}}
 {"id": "lcolumbajouyi", "parent": "g_columba_columbidae", "ja": "リュウキュウカラスバト", "sci": "Columba jouyi", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lcolumbaversicolor", "parent": "g_columba_columbidae", "ja": "オガサワラカラスバト", "sci": "Columba versicolor", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lstreptopeliadecaocto", "parent": "g_streptopelia_columbidae", "ja": "シラコバト", "sci": "Streptopelia decaocto", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lstreptopeliatranquebarica", "parent": "g_streptopelia_columbidae", "ja": "ベニバト", "sci": "Streptopelia tranquebarica", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lchalcophapsindica", "parent": "g_chalcophaps_columbidae", "ja": "キンバト", "sci": "Chalcophaps indica", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "ltreronsieboldii", "parent": "g_treron_columbidae", "ja": "アオバト", "sci": "Treron sieboldii", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "ltreronsieboldii", "parent": "g_treron_columbidae", "ja": "アオバト", "sci": "Treron sieboldii", "jaStatus": "standard", "aliases": [], "fact": "緑色のハト。夏に海岸の岩場で海水を飲む群れが見られる。", "tier": 4, "main": {"tier": 3, "order": 1236}}
 {"id": "ltreronformosae", "parent": "g_treron_columbidae", "ja": "ズアカアオバト", "sci": "Treron formosae", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lcolumbaoenas", "parent": "g_columba_columbidae", "ja": "ヒメモリバト", "sci": "Columba oenas", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lpsittaculakrameri", "parent": "g_psittacula_psittaculidae", "ja": "ホンセイインコ", "sci": "Psittacula krameri", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lpsittaculaeupatria", "parent": "g_psittacula_psittaculidae", "ja": "オオホンセイインコ", "sci": "Psittacula eupatria", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lpsittaculaalexandri", "parent": "g_psittacula_psittaculidae", "ja": "ダルマインコ", "sci": "Psittacula alexandri", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lhierococcyxhyperythrus", "parent": "g_hierococcyx_cuculidae", "ja": "ジュウイチ", "sci": "Hierococcyx hyperythrus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lhierococcyxhyperythrus", "parent": "g_hierococcyx_cuculidae", "ja": "ジュウイチ", "sci": "Hierococcyx hyperythrus", "jaStatus": "standard", "aliases": [], "fact": "「ジュウイチ」と聞こえる声で鳴くカッコウの仲間。オオルリなどに托卵する。", "tier": 4, "main": {"tier": 4, "order": 1201}}
 {"id": "lcuculusmicropterus", "parent": "g_cuculus_cuculidae", "ja": "セグロカッコウ", "sci": "Cuculus micropterus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lcuculusoptatus", "parent": "g_cuculus_cuculidae", "ja": "ツツドリ", "sci": "Cuculus optatus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lclamatorcoromandus", "parent": "g_clamator_cuculidae", "ja": "カンムリカッコウ", "sci": "Clamator coromandus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lsurniculuslugubris", "parent": "g_surniculus_cuculidae", "ja": "オウチュウカッコウ", "sci": "Surniculus lugubris", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lbuboscandiacus", "parent": "g_bubo_strigidae", "ja": "シロフクロウ", "sci": "Bubo scandiacus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lketupablakistoni", "parent": "g_ketupa_strigidae", "ja": "シマフクロウ", "sci": "Ketupa blakistoni", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lbuboscandiacus", "parent": "g_bubo_strigidae", "ja": "シロフクロウ", "sci": "Bubo scandiacus", "jaStatus": "standard", "aliases": [], "fact": "北極圏のツンドラにすむ白いフクロウ。", "tier": 4, "main": {"tier": 2, "order": 1173}}
+{"id": "lketupablakistoni", "parent": "g_ketupa_strigidae", "ja": "シマフクロウ", "sci": "Ketupa blakistoni", "jaStatus": "standard", "aliases": [], "fact": "北海道にすむ大型のフクロウ。川で魚を捕らえて食べる。", "tier": 4, "main": {"tier": 2, "order": 1203}}
 {"id": "lasiootus", "parent": "g_asio_strigidae", "ja": "トラフズク", "sci": "Asio otus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lotuselegans", "parent": "g_otus_strigidae", "ja": "リュウキュウコノハズク", "sci": "Otus elegans", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "laegoliusfunereus", "parent": "g_aegolius_strigidae", "ja": "キンメフクロウ", "sci": "Aegolius funereus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lninoxjaponica", "parent": "g_ninox_strigidae", "ja": "アオバズク", "sci": "Ninox japonica", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lninoxjaponica", "parent": "g_ninox_strigidae", "ja": "アオバズク", "sci": "Ninox japonica", "jaStatus": "standard", "aliases": [], "fact": "青葉の季節に渡来するフクロウの仲間。「ホッホッ」と鳴く。", "tier": 4, "main": {"tier": 3, "order": 1213}}
 {"id": "lhirundapuscaudacutus", "parent": "g_hirundapus_apodidae", "ja": "ハリオアマツバメ", "sci": "Hirundapus caudacutus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lapusnipalensis", "parent": "g_apus_apodidae", "ja": "ヒメアマツバメ", "sci": "Apus nipalensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lmegacerylelugubris", "parent": "g_megaceryle_alcedinidae", "ja": "ヤマセミ", "sci": "Megaceryle lugubris", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lmegacerylelugubris", "parent": "g_megaceryle_alcedinidae", "ja": "ヤマセミ", "sci": "Megaceryle lugubris", "jaStatus": "standard", "aliases": [], "fact": "白と黒のまだら模様で冠羽のある大型のカワセミの仲間。渓流にすむ。", "tier": 4, "main": {"tier": 3, "order": 1209}}
 {"id": "lhalcyonpileata", "parent": "g_halcyon_alcedinidae", "ja": "ヤマショウビン", "sci": "Halcyon pileata", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lhalcyoncoromanda", "parent": "g_halcyon_alcedinidae", "ja": "アカショウビン", "sci": "Halcyon coromanda", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lhalcyoncoromanda", "parent": "g_halcyon_alcedinidae", "ja": "アカショウビン", "sci": "Halcyon coromanda", "jaStatus": "standard", "aliases": [], "fact": "全身が赤っぽいカワセミの仲間。「キョロロロ」と鳴く夏鳥。", "tier": 4, "main": {"tier": 3, "order": 1198}}
 {"id": "ltodiramphusmiyakoensis", "parent": "g_todiramphus_alcedinidae", "ja": "ミヤコショウビン", "sci": "Todiramphus miyakoensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "ltodiramphuschloris", "parent": "g_todiramphus_alcedinidae", "ja": "ナンヨウショウビン", "sci": "Todiramphus chloris", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lmeropsornatus", "parent": "g_merops_meropidae", "ja": "ハチクイ", "sci": "Merops ornatus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "ljynxtorquilla", "parent": "g_jynx_picidae", "ja": "アリスイ", "sci": "Jynx torquilla", "jaStatus": "standard", "aliases": [], "fact": "キツツキの仲間だが木に穴を掘らず、長い舌でアリを食べる鳥。首をくねらせる動きで知られる。", "tier": 4, "main": {"tier": 3, "order": 1026}}
-{"id": "lpicusawokera", "parent": "g_picus_picidae", "ja": "アオゲラ", "sci": "Picus awokera", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lpicusawokera", "parent": "g_picus_picidae", "ja": "アオゲラ", "sci": "Picus awokera", "jaStatus": "standard", "aliases": [], "fact": "日本固有種の緑色のキツツキ。", "tier": 4, "main": {"tier": 3, "order": 1224}}
 {"id": "lpicuscanus", "parent": "g_picus_picidae", "ja": "ヤマゲラ", "sci": "Picus canus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "ldendrocoposnoguchii", "parent": "g_dendrocopos_picidae", "ja": "ノグチゲラ", "sci": "Dendrocopos noguchii", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "ldryocopusmartius", "parent": "g_dryocopus_picidae", "ja": "クマゲラ", "sci": "Dryocopus martius", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "ldryocopusmartius", "parent": "g_dryocopus_picidae", "ja": "クマゲラ", "sci": "Dryocopus martius", "jaStatus": "standard", "aliases": [], "fact": "日本でいちばん大きいキツツキ。北海道と東北地方の森にすむ。", "tier": 4, "main": {"tier": 3, "order": 1189}}
 {"id": "ldryocopusjavensis", "parent": "g_dryocopus_picidae", "ja": "キタタキ", "sci": "Dryocopus javensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "ldendrocoposleucotos", "parent": "g_dendrocopos_picidae", "ja": "オオアカゲラ", "sci": "Dendrocopos leucotos", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "ldryobatesminor", "parent": "g_dryobates_picidae", "ja": "コアカゲラ", "sci": "Dryobates minor", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -17565,18 +17565,18 @@
 {"id": "lmelanocoryphabimaculata", "parent": "g_melanocorypha_alaudidae", "ja": "クビワコウテンシ", "sci": "Melanocorypha bimaculata", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lcalandrellabrachydactyla", "parent": "g_calandrella_alaudidae", "ja": "ヒメコウテンシ", "sci": "Calandrella brachydactyla", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lalaudalacheleensis", "parent": "g_alaudala_alaudidae", "ja": "コヒバリ", "sci": "Alaudala cheleensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lalaudaarvensis", "parent": "g_alauda_alaudidae", "ja": "ヒバリ", "sci": "Alauda arvensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lalaudaarvensis", "parent": "g_alauda_alaudidae", "ja": "ヒバリ", "sci": "Alauda arvensis", "jaStatus": "standard", "aliases": [], "fact": "畑や草地の上空で、さえずりながら高く舞い上がる。", "tier": 4, "main": {"tier": 1, "order": 1164}}
 {"id": "leremophilaalpestris", "parent": "g_eremophila_alaudidae", "ja": "ハマヒバリ", "sci": "Eremophila alpestris", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lripariariparia", "parent": "g_riparia_hirundinidae", "ja": "ショウドウツバメ", "sci": "Riparia riparia", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lhirundotahitica", "parent": "g_hirundo_hirundinidae", "ja": "リュウキュウツバメ", "sci": "Hirundo tahitica", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lcecropisdaurica", "parent": "g_cecropis_hirundinidae", "ja": "コシアカツバメ", "sci": "Cecropis daurica", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "ldelichondasypus", "parent": "g_delichon_hirundinidae", "ja": "イワツバメ", "sci": "Delichon dasypus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "ldelichondasypus", "parent": "g_delichon_hirundinidae", "ja": "イワツバメ", "sci": "Delichon dasypus", "jaStatus": "standard", "aliases": [], "fact": "腰が白いツバメの仲間。橋の下や建物に集団で泥の巣を作る。", "tier": 4, "main": {"tier": 3, "order": 1188}}
 {"id": "ldendronanthusindicus", "parent": "g_dendronanthus_motacillidae", "ja": "イワミセキレイ", "sci": "Dendronanthus indicus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lmotacillaflava", "parent": "g_motacilla_motacillidae", "ja": "ニシツメナガセキレイ", "sci": "Motacilla flava", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lmotacillacitreola", "parent": "g_motacilla_motacillidae", "ja": "キガシラセキレイ", "sci": "Motacilla citreola", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lmotacillacinerea", "parent": "g_motacilla_motacillidae", "ja": "キセキレイ", "sci": "Motacilla cinerea", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lmotacillaalba", "parent": "g_motacilla_motacillidae", "ja": "ハクセキレイ", "sci": "Motacilla alba", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lmotacillagrandis", "parent": "g_motacilla_motacillidae", "ja": "セグロセキレイ", "sci": "Motacilla grandis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lmotacillacinerea", "parent": "g_motacilla_motacillidae", "ja": "キセキレイ", "sci": "Motacilla cinerea", "jaStatus": "standard", "aliases": [], "fact": "腹が黄色いセキレイ。川べりでよく見られる。", "tier": 4, "main": {"tier": 3, "order": 1211}}
+{"id": "lmotacillaalba", "parent": "g_motacilla_motacillidae", "ja": "ハクセキレイ", "sci": "Motacilla alba", "jaStatus": "standard", "aliases": [], "fact": "街中でもよく見る白黒のセキレイ。長い尾を上下に振る。", "tier": 4, "main": {"tier": 1, "order": 1210}}
+{"id": "lmotacillagrandis", "parent": "g_motacilla_motacillidae", "ja": "セグロセキレイ", "sci": "Motacilla grandis", "jaStatus": "standard", "aliases": [], "fact": "ほぼ日本だけで繁殖するセキレイ。ハクセキレイより黒い部分が多い。", "tier": 4, "main": {"tier": 3, "order": 1212}}
 {"id": "lanthusrichardi", "parent": "g_anthus_motacillidae", "ja": "マミジロタヒバリ", "sci": "Anthus richardi", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lanthusgodlewskii", "parent": "g_anthus_motacillidae", "ja": "コマミジロタヒバリ", "sci": "Anthus godlewskii", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lanthustrivialis", "parent": "g_anthus_motacillidae", "ja": "ヨーロッパビンズイ", "sci": "Anthus trivialis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -17589,22 +17589,22 @@
 {"id": "lpericrocotusdivaricatus", "parent": "g_pericrocotus_campephagidae", "ja": "サンショウクイ", "sci": "Pericrocotus divaricatus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lpycnonotussinensis", "parent": "g_pycnonotus_pycnonotidae", "ja": "シロガシラ", "sci": "Pycnonotus sinensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "llaniustigrinus", "parent": "g_lanius_laniidae", "ja": "チゴモズ", "sci": "Lanius tigrinus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "llaniuscristatus", "parent": "g_lanius_laniidae", "ja": "アカモズ", "sci": "Lanius cristatus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "llaniuscristatus", "parent": "g_lanius_laniidae", "ja": "アカモズ", "sci": "Lanius cristatus", "jaStatus": "standard", "aliases": [], "fact": "背中が赤茶色のモズの仲間。日本では数が減っている夏鳥。", "tier": 4, "main": {"tier": 4, "order": 1204}}
 {"id": "llaniusschach", "parent": "g_lanius_laniidae", "ja": "タカサゴモズ", "sci": "Lanius schach", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "llaniusborealis", "parent": "g_lanius_laniidae", "ja": "オオモズ", "sci": "Lanius borealis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "llaniussphenocercus", "parent": "g_lanius_laniidae", "ja": "オオカラモズ", "sci": "Lanius sphenocercus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lbombycillagarrulus", "parent": "g_bombycilla_bombycillidae", "ja": "キレンジャク", "sci": "Bombycilla garrulus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lbombycillajaponica", "parent": "g_bombycilla_bombycillidae", "ja": "ヒレンジャク", "sci": "Bombycilla japonica", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lcincluspallasii", "parent": "g_cinclus_cinclidae", "ja": "カワガラス", "sci": "Cinclus pallasii", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lbombycillagarrulus", "parent": "g_bombycilla_bombycillidae", "ja": "キレンジャク", "sci": "Bombycilla garrulus", "jaStatus": "standard", "aliases": [], "fact": "尾の先が黄色い。冬に群れで渡来し、木の実を食べる。", "tier": 4, "main": {"tier": 3, "order": 1170}}
+{"id": "lbombycillajaponica", "parent": "g_bombycilla_bombycillidae", "ja": "ヒレンジャク", "sci": "Bombycilla japonica", "jaStatus": "standard", "aliases": [], "fact": "尾の先が赤い。冬にキレンジャクと混じった群れで渡来することがある。", "tier": 4, "main": {"tier": 3, "order": 1171}}
+{"id": "lcincluspallasii", "parent": "g_cinclus_cinclidae", "ja": "カワガラス", "sci": "Cinclus pallasii", "jaStatus": "standard", "aliases": [], "fact": "渓流で水に潜り、川底の水生昆虫を捕らえる。", "tier": 4, "main": {"tier": 3, "order": 1181}}
 {"id": "lprunellacollaris", "parent": "g_prunella_prunellidae", "ja": "イワヒバリ", "sci": "Prunella collaris", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lprunellamontanella", "parent": "g_prunella_prunellidae", "ja": "ヤマヒバリ", "sci": "Prunella montanella", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lprunellarubida", "parent": "g_prunella_prunellidae", "ja": "カヤクグリ", "sci": "Prunella rubida", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lerithacusakahige", "parent": "g_erithacus_muscicapidae", "ja": "コマドリ", "sci": "Erithacus akahige", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4, "sciSynonyms": ["Larvivora akahige"]}
+{"id": "lerithacusakahige", "parent": "g_larvivora_muscicapidae", "ja": "コマドリ", "sci": "Larvivora akahige", "jaStatus": "standard", "aliases": [], "fact": "「ヒンカラカラ」と馬のいななきのような声でさえずる。日本三鳴鳥の一つ。", "tier": 4, "sciSynonyms": ["Erithacus akahige"], "main": {"tier": 3, "order": 1193}}
 {"id": "lerithacuskomadori", "parent": "g_erithacus_muscicapidae", "ja": "アカヒゲ", "sci": "Erithacus komadori", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4, "sciSynonyms": ["Larvivora komadori"]}
 {"id": "llusciniasibilans", "parent": "g_luscinia_muscicapidae", "ja": "シマゴマ", "sci": "Luscinia sibilans", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4, "sciSynonyms": ["Larvivora sibilans"]}
 {"id": "llusciniacalliope", "parent": "g_luscinia_muscicapidae", "ja": "ノゴマ", "sci": "Luscinia calliope", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4, "sciSynonyms": ["Calliope calliope"]}
 {"id": "llusciniasvecica", "parent": "g_luscinia_muscicapidae", "ja": "オガワコマドリ", "sci": "Luscinia svecica", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "llusciniacyane", "parent": "g_luscinia_muscicapidae", "ja": "コルリ", "sci": "Luscinia cyane", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4, "sciSynonyms": ["Larvivora cyane"]}
+{"id": "llusciniacyane", "parent": "g_larvivora_muscicapidae", "ja": "コルリ", "sci": "Larvivora cyane", "jaStatus": "standard", "aliases": [], "fact": "雄は背中が青く、腹が白い。", "tier": 4, "sciSynonyms": ["Luscinia cyane"], "main": {"tier": 4, "order": 1208}}
 {"id": "lphoenicurusochruros", "parent": "g_phoenicurus_muscicapidae", "ja": "クロジョウビタキ", "sci": "Phoenicurus ochruros", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lsaxicolastejnegeri", "parent": "g_saxicola_muscicapidae", "ja": "ノビタキ", "sci": "Saxicola stejnegeri", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lsaxicolaferreus", "parent": "g_saxicola_muscicapidae", "ja": "ヤマザキヒタキ", "sci": "Saxicola ferreus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -17619,7 +17619,7 @@
 {"id": "lturduscardis", "parent": "g_turdus_turdidae", "ja": "クロツグミ", "sci": "Turdus cardis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lturduschrysolaus", "parent": "g_turdus_turdidae", "ja": "アカハラ", "sci": "Turdus chrysolaus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lturduscelaenops", "parent": "g_turdus_turdidae", "ja": "アカコッコ", "sci": "Turdus celaenops", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lturduspallidus", "parent": "g_turdus_turdidae", "ja": "シロハラ", "sci": "Turdus pallidus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lturduspallidus", "parent": "g_turdus_turdidae", "ja": "シロハラ", "sci": "Turdus pallidus", "jaStatus": "standard", "aliases": [], "fact": "冬に林の地面で、落ち葉をかき分けて餌を探すツグミの仲間。", "tier": 4, "main": {"tier": 4, "order": 1237}}
 {"id": "lturdusobscurus", "parent": "g_turdus_turdidae", "ja": "マミチャジナイ", "sci": "Turdus obscurus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lturdusatrogularis", "parent": "g_turdus_turdidae", "ja": "ノドグロツグミ", "sci": "Turdus atrogularis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lturdusnaumanni", "parent": "g_turdus_turdidae", "ja": "ハチジョウツグミ", "sci": "Turdus naumanni", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -17632,7 +17632,7 @@
 {"id": "lturdusphilomelos", "parent": "g_turdus_turdidae", "ja": "ウタツグミ", "sci": "Turdus philomelos", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lturdusviscivorus", "parent": "g_turdus_turdidae", "ja": "ヤドリギツグミ", "sci": "Turdus viscivorus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lpanurusbiarmicus", "parent": "g_panurus_panuridae", "ja": "ヒゲガラ", "sci": "Panurus biarmicus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lgarrulaxcanorus", "parent": "g_garrulax_leiothrichidae", "ja": "ガビチョウ", "sci": "Garrulax canorus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lgarrulaxcanorus", "parent": "g_garrulax_leiothrichidae", "ja": "ガビチョウ", "sci": "Garrulax canorus", "jaStatus": "standard", "aliases": [], "fact": "中国原産。飼い鳥が野生化し、特定外来生物に指定されている。目の周りに白い模様がある。", "tier": 4, "main": {"tier": 3, "order": 1196}}
 {"id": "lpterorhinusperspicillatus", "parent": "g_pterorhinus_leiothrichidae", "ja": "カオグロガビチョウ", "sci": "Pterorhinus perspicillatus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lleiothrixlutea", "parent": "g_leiothrix_leiothrichidae", "ja": "ソウシチョウ", "sci": "Leiothrix lutea", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lurosphenasquameiceps", "parent": "g_urosphena_cettiidae", "ja": "ヤブサメ", "sci": "Urosphena squameiceps", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -17643,7 +17643,7 @@
 {"id": "llocustellapleskei", "parent": "g_locustella_locustellidae", "ja": "ウチヤマセンニュウ", "sci": "Locustella pleskei", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "llocustellalanceolata", "parent": "g_locustella_locustellidae", "ja": "マキノセンニュウ", "sci": "Locustella lanceolata", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lacrocephalusbistrigiceps", "parent": "g_acrocephalus_acrocephalidae", "ja": "コヨシキリ", "sci": "Acrocephalus bistrigiceps", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lacrocephalusorientalis", "parent": "g_acrocephalus_acrocephalidae", "ja": "オオヨシキリ", "sci": "Acrocephalus orientalis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lacrocephalusorientalis", "parent": "g_acrocephalus_acrocephalidae", "ja": "オオヨシキリ", "sci": "Acrocephalus orientalis", "jaStatus": "standard", "aliases": [], "fact": "ヨシ原で「ギョギョシ」と大きな声でさえずる夏鳥。", "tier": 4, "main": {"tier": 3, "order": 1162}}
 {"id": "lidunaaedon", "parent": "g_iduna_acrocephalidae", "ja": "ハシブトオオヨシキリ", "sci": "Iduna aedon", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4, "sciSynonyms": ["Arundinax aedon"]}
 {"id": "lphylloscopustrochilus", "parent": "g_phylloscopus_phylloscopidae", "ja": "キタヤナギムシクイ", "sci": "Phylloscopus trochilus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lphylloscopussibilatrix", "parent": "g_phylloscopus_phylloscopidae", "ja": "モリムシクイ", "sci": "Phylloscopus sibilatrix", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -17653,7 +17653,7 @@
 {"id": "lphylloscopusproregulus", "parent": "g_phylloscopus_phylloscopidae", "ja": "カラフトムシクイ", "sci": "Phylloscopus proregulus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lphylloscopusborealis", "parent": "g_phylloscopus_phylloscopidae", "ja": "コムシクイ", "sci": "Phylloscopus borealis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lphylloscopusborealoides", "parent": "g_phylloscopus_phylloscopidae", "ja": "エゾムシクイ", "sci": "Phylloscopus borealoides", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lphylloscopuscoronatus", "parent": "g_phylloscopus_phylloscopidae", "ja": "センダイムシクイ", "sci": "Phylloscopus coronatus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lphylloscopuscoronatus", "parent": "g_phylloscopus_phylloscopidae", "ja": "センダイムシクイ", "sci": "Phylloscopus coronatus", "jaStatus": "standard", "aliases": [], "fact": "さえずりは「焼酎一杯ぐいー」と聞きなしされる。", "tier": 4, "main": {"tier": 4, "order": 1222}}
 {"id": "lphylloscopusijimae", "parent": "g_phylloscopus_phylloscopidae", "ja": "イイジマムシクイ", "sci": "Phylloscopus ijimae", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lregulusregulus", "parent": "g_regulus_regulidae", "ja": "キクイタダキ", "sci": "Regulus regulus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lcisticolajuncidis", "parent": "g_cisticola_cisticolidae", "ja": "セッカ", "sci": "Cisticola juncidis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -17670,20 +17670,20 @@
 {"id": "lterpsiphoneatrocaudata", "parent": "g_terpsiphone_monarchidae", "ja": "サンコウチョウ", "sci": "Terpsiphone atrocaudata", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lremizconsobrinus", "parent": "g_remiz_remizidae", "ja": "ツリスガラ", "sci": "Remiz consobrinus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lpoecilepalustris", "parent": "g_poecile_paridae", "ja": "ハシブトガラ", "sci": "Poecile palustris", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lpoecilemontanus", "parent": "g_poecile_paridae", "ja": "コガラ", "sci": "Poecile montanus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lperiparusater", "parent": "g_periparus_paridae", "ja": "ヒガラ", "sci": "Periparus ater", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lpoecilemontanus", "parent": "g_poecile_paridae", "ja": "コガラ", "sci": "Poecile montanus", "jaStatus": "standard", "aliases": [], "fact": "黒い帽子をかぶったような頭のカラの仲間。", "tier": 4, "main": {"tier": 4, "order": 1226}}
+{"id": "lperiparusater", "parent": "g_periparus_paridae", "ja": "ヒガラ", "sci": "Periparus ater", "jaStatus": "standard", "aliases": [], "fact": "日本のカラ類でいちばん小さい。針葉樹の林を好む。", "tier": 4, "main": {"tier": 4, "order": 1219}}
 {"id": "lcyanistescyanus", "parent": "g_cyanistes_paridae", "ja": "ルリガラ", "sci": "Cyanistes cyanus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lsittaeuropaea", "parent": "g_sitta_sittidae", "ja": "ゴジュウカラ", "sci": "Sitta europaea", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lsittaeuropaea", "parent": "g_sitta_sittidae", "ja": "ゴジュウカラ", "sci": "Sitta europaea", "jaStatus": "standard", "aliases": [], "fact": "木の幹を、頭を下に向けて降りることができる。", "tier": 4, "main": {"tier": 3, "order": 1228}}
 {"id": "lcerthiafamiliaris", "parent": "g_certhia_certhiidae", "ja": "キバシリ", "sci": "Certhia familiaris", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lzosteropserythropleurus", "parent": "g_zosterops_zosteropidae", "ja": "チョウセンメジロ", "sci": "Zosterops erythropleurus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lapalopteronfamiliare", "parent": "g_apalopteron_zosteropidae", "ja": "メグロ", "sci": "Apalopteron familiare", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lemberizacitrinella", "parent": "g_emberiza_emberizidae", "ja": "キアオジ", "sci": "Emberiza citrinella", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lemberizaleucocephalos", "parent": "g_emberiza_emberizidae", "ja": "シラガホオジロ", "sci": "Emberiza leucocephalos", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lemberizacioides", "parent": "g_emberiza_emberizidae", "ja": "ホオジロ", "sci": "Emberiza cioides", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lemberizacioides", "parent": "g_emberiza_emberizidae", "ja": "ホオジロ", "sci": "Emberiza cioides", "jaStatus": "standard", "aliases": [], "fact": "さえずりは「一筆啓上仕り候」と聞きなしされる。", "tier": 4, "main": {"tier": 2, "order": 1191}}
 {"id": "lemberizahortulana", "parent": "g_emberiza_emberizidae", "ja": "ズアオホオジロ", "sci": "Emberiza hortulana", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lemberizayessoensis", "parent": "g_emberiza_emberizidae", "ja": "コジュリン", "sci": "Emberiza yessoensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lemberizatristrami", "parent": "g_emberiza_emberizidae", "ja": "シロハラホオジロ", "sci": "Emberiza tristrami", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lemberizafucata", "parent": "g_emberiza_emberizidae", "ja": "ホオアカ", "sci": "Emberiza fucata", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lemberizafucata", "parent": "g_emberiza_emberizidae", "ja": "ホオアカ", "sci": "Emberiza fucata", "jaStatus": "standard", "aliases": [], "fact": "頬が赤茶色のホオジロの仲間。草原にすむ。", "tier": 4, "main": {"tier": 4, "order": 1192}}
 {"id": "lemberizapusilla", "parent": "g_emberiza_emberizidae", "ja": "コホオアカ", "sci": "Emberiza pusilla", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lemberizachrysophrys", "parent": "g_emberiza_emberizidae", "ja": "キマユホオジロ", "sci": "Emberiza chrysophrys", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lemberizarustica", "parent": "g_emberiza_emberizidae", "ja": "カシラダカ", "sci": "Emberiza rustica", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -17706,17 +17706,17 @@
 {"id": "lemberizabruniceps", "parent": "g_emberiza_emberizidae", "ja": "チャキンチョウ", "sci": "Emberiza bruniceps", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lpasserculussandwichensis", "parent": "g_passerculus_passerellidae", "ja": "サバンナシトド", "sci": "Passerculus sandwichensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lfringillacoelebs", "parent": "g_fringilla_fringillidae", "ja": "ズアオアトリ", "sci": "Fringilla coelebs", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lfringillamontifringilla", "parent": "g_fringilla_fringillidae", "ja": "アトリ", "sci": "Fringilla montifringilla", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lchlorissinica", "parent": "g_chloris_fringillidae", "ja": "カワラヒワ", "sci": "Chloris sinica", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lfringillamontifringilla", "parent": "g_fringilla_fringillidae", "ja": "アトリ", "sci": "Fringilla montifringilla", "jaStatus": "standard", "aliases": [], "fact": "胸がオレンジ色のアトリ科の鳥。冬に大きな群れで渡来することがある。", "tier": 4, "main": {"tier": 4, "order": 1194}}
+{"id": "lchlorissinica", "parent": "g_chloris_fringillidae", "ja": "カワラヒワ", "sci": "Chloris sinica", "jaStatus": "standard", "aliases": [], "fact": "翼に黄色い帯がある。「キリリコロロ」と鳴く。", "tier": 4, "main": {"tier": 2, "order": 1179}}
 {"id": "lspinusspinus", "parent": "g_spinus_fringillidae", "ja": "マヒワ", "sci": "Spinus spinus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lacanthisflammea", "parent": "g_acanthis_fringillidae", "ja": "ベニヒワ", "sci": "Acanthis flammea", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lleucostictearctoa", "parent": "g_leucosticte_fringillidae", "ja": "ハギマシコ", "sci": "Leucosticte arctoa", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lcarpodacuserythrinus", "parent": "g_carpodacus_fringillidae", "ja": "アカマシコ", "sci": "Carpodacus erythrinus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lcarpodacusroseus", "parent": "g_carpodacus_fringillidae", "ja": "オオマシコ", "sci": "Carpodacus roseus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lpinicolaenucleator", "parent": "g_pinicola_fringillidae", "ja": "ギンザンマシコ", "sci": "Pinicola enucleator", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lloxiacurvirostra", "parent": "g_loxia_fringillidae", "ja": "イスカ", "sci": "Loxia curvirostra", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lloxiacurvirostra", "parent": "g_loxia_fringillidae", "ja": "イスカ", "sci": "Loxia curvirostra", "jaStatus": "standard", "aliases": [], "fact": "上下のくちばしの先が食い違っていて、松かさから種を取り出す。", "tier": 4, "main": {"tier": 3, "order": 1207}}
 {"id": "lloxialeucoptera", "parent": "g_loxia_fringillidae", "ja": "ナキイスカ", "sci": "Loxia leucoptera", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lcarpodacussibiricus", "parent": "g_carpodacus_fringillidae", "ja": "ベニマシコ", "sci": "Carpodacus sibiricus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lcarpodacussibiricus", "parent": "g_carpodacus_fringillidae", "ja": "ベニマシコ", "sci": "Carpodacus sibiricus", "jaStatus": "standard", "aliases": [], "fact": "雄は体が赤い、尾の長いアトリの仲間。", "tier": 4, "main": {"tier": 4, "order": 1178}}
 {"id": "lcarpodacusferreorostris", "parent": "g_carpodacus_fringillidae", "ja": "オガサワラマシコ", "sci": "Carpodacus ferreorostris", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lpyrrhulapyrrhula", "parent": "g_pyrrhula_fringillidae", "ja": "ウソ", "sci": "Pyrrhula pyrrhula", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "leophonamigratoria", "parent": "g_eophona_fringillidae", "ja": "コイカル", "sci": "Eophona migratoria", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -17728,17 +17728,17 @@
 {"id": "llonchurapunctulata", "parent": "g_lonchura_estrildidae", "ja": "シマキンパラ", "sci": "Lonchura punctulata", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "llonchuramalacca", "parent": "g_lonchura_estrildidae", "ja": "ギンパラ", "sci": "Lonchura malacca", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "llonchuramaja", "parent": "g_lonchura_estrildidae", "ja": "ヘキチョウ", "sci": "Lonchura maja", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "llonchuraoryzivora", "parent": "g_lonchura_estrildidae", "ja": "ブンチョウ", "sci": "Lonchura oryzivora", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4, "sciSynonyms": ["Padda oryzivora"]}
+{"id": "llonchuraoryzivora", "parent": "g_padda_estrildidae", "ja": "ブンチョウ", "sci": "Padda oryzivora", "jaStatus": "standard", "aliases": [], "fact": "インドネシア原産。飼い鳥としてなじみ深い。", "tier": 4, "sciSynonyms": ["Lonchura oryzivora"], "main": {"tier": 2, "order": 1206}}
 {"id": "llonchurastriata", "parent": "g_lonchura_estrildidae", "ja": "コシジロキンパラ", "sci": "Lonchura striata", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lpasserdomesticus", "parent": "g_passer_passeridae", "ja": "イエスズメ", "sci": "Passer domesticus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lpassercinnamomeus", "parent": "g_passer_passeridae", "ja": "ニュウナイスズメ", "sci": "Passer cinnamomeus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lpassercinnamomeus", "parent": "g_passer_passeridae", "ja": "ニュウナイスズメ", "sci": "Passer cinnamomeus", "jaStatus": "standard", "aliases": [], "fact": "スズメに似るが、頬に黒い斑がない。", "tier": 4, "main": {"tier": 4, "order": 1217}}
 {"id": "lviduaparadisaea", "parent": "g_vidua_viduidae", "ja": "ホウオウジャク", "sci": "Vidua paradisaea", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lploceusintermedius", "parent": "g_ploceus_ploceidae", "ja": "メンハタオリドリ", "sci": "Ploceus intermedius", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lspodiopsarsericeus", "parent": "g_spodiopsar_sturnidae", "ja": "ギンムクドリ", "sci": "Spodiopsar sericeus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lagropsarsturninus", "parent": "g_agropsar_sturnidae", "ja": "シベリアムクドリ", "sci": "Agropsar sturninus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lagropsarphilippensis", "parent": "g_agropsar_sturnidae", "ja": "コムクドリ", "sci": "Agropsar philippensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lsturniasinensis", "parent": "g_sturnia_sturnidae", "ja": "カラムクドリ", "sci": "Sturnia sinensis", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lsturnusvulgaris", "parent": "g_sturnus_sturnidae", "ja": "ホシムクドリ", "sci": "Sturnus vulgaris", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lsturnusvulgaris", "parent": "g_sturnus_sturnidae", "ja": "ホシムクドリ", "sci": "Sturnus vulgaris", "jaStatus": "standard", "aliases": [], "fact": "冬羽に白い星のような斑点がある。北アメリカでは持ち込まれて大きく増えた。", "tier": 4, "main": {"tier": 3, "order": 1233}}
 {"id": "lacridotherescristatellus", "parent": "g_acridotheres_sturnidae", "ja": "ハッカチョウ", "sci": "Acridotheres cristatellus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lacridotheresjavanicus", "parent": "g_acridotheres_sturnidae", "ja": "ジャワハッカ", "sci": "Acridotheres javanicus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lpastorroseus", "parent": "g_pastor_sturnidae", "ja": "バライロムクドリ", "sci": "Pastor roseus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -17750,11 +17750,11 @@
 {"id": "ldicrurusleucophaeus", "parent": "g_dicrurus_dicruridae", "ja": "ハイイロオウチュウ", "sci": "Dicrurus leucophaeus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lartamusleucorynchus", "parent": "g_artamus_artamidae", "ja": "モリツバメ", "sci": "Artamus leucorynchus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lgarrulusglandarius", "parent": "g_garrulus_corvidae", "ja": "カケス", "sci": "Garrulus glandarius", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lcyanopicacyanus", "parent": "g_cyanopica_corvidae", "ja": "オナガ", "sci": "Cyanopica cyanus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lpicaserica", "parent": "g_pica_corvidae", "ja": "カササギ", "sci": "Pica serica", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
-{"id": "lnucifragacaryocatactes", "parent": "g_nucifraga_corvidae", "ja": "ホシガラス", "sci": "Nucifraga caryocatactes", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lcyanopicacyanus", "parent": "g_cyanopica_corvidae", "ja": "オナガ", "sci": "Cyanopica cyanus", "jaStatus": "standard", "aliases": [], "fact": "水色の翼と長い尾をもつカラスの仲間。", "tier": 4, "main": {"tier": 2, "order": 1185}}
+{"id": "lpicaserica", "parent": "g_pica_corvidae", "ja": "カササギ", "sci": "Pica serica", "jaStatus": "standard", "aliases": [], "fact": "白黒で尾の長いカラスの仲間。日本では佐賀平野などにすみ、「カチガラス」とも呼ばれる。", "tier": 4, "main": {"tier": 2, "order": 1223}}
+{"id": "lnucifragacaryocatactes", "parent": "g_nucifraga_corvidae", "ja": "ホシガラス", "sci": "Nucifraga caryocatactes", "jaStatus": "standard", "aliases": [], "fact": "白い斑点が散らばるカラスの仲間。高山でハイマツの種を蓄える。", "tier": 4, "main": {"tier": 3, "order": 1214}}
 {"id": "lcoloeusdauuricus", "parent": "g_coloeus_corvidae", "ja": "コクマルガラス", "sci": "Coloeus dauuricus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4, "sciSynonyms": ["Corvus dauuricus"]}
-{"id": "lcorvusfrugilegus", "parent": "corvus", "ja": "ミヤマガラス", "sci": "Corvus frugilegus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
+{"id": "lcorvusfrugilegus", "parent": "corvus", "ja": "ミヤマガラス", "sci": "Corvus frugilegus", "jaStatus": "standard", "aliases": [], "fact": "冬に群れで渡来するカラス。成鳥はくちばしの付け根の皮膚が白っぽい。", "tier": 4, "main": {"tier": 3, "order": 1184}}
 {"id": "lcorvuscorax", "parent": "corvus", "ja": "ワタリガラス", "sci": "Corvus corax", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
 {"id": "lcoloeusmonedula", "parent": "g_coloeus_corvidae", "ja": "ニシコクマルガラス", "sci": "Coloeus monedula", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4, "sciSynonyms": ["Corvus monedula"]}
 {"id": "lerinaceuseuropaeus", "parent": "g_erinaceus_erinaceidae", "ja": "ナミハリネズミ", "sci": "Erinaceus europaeus", "jaStatus": "standard", "aliases": [], "fact": "", "tier": 4}
@@ -20176,7 +20176,7 @@
 {"id": "kaba", "parent": "g_hippopotamus_whippomorpha", "ja": "カバ", "sci": "Hippopotamus amphibius", "jaStatus": "standard", "aliases": [], "fact": "クジラに最も近い現生の陸上動物。皮膚から赤い色素を含む液を出す。", "tier": 1, "gbif": 2441247, "main": {"order": 174}}
 {"id": "makkoukujira", "parent": "g_physeter_odontoceti", "ja": "マッコウクジラ", "sci": "Physeter macrocephalus", "jaStatus": "standard", "aliases": [], "fact": "最大のハクジラ。深海に潜ってダイオウイカなどを食べる。", "tier": 1, "gbif": 8123917, "groups": ["クジラ"], "main": {"order": 175}}
 {"id": "savannashimauma", "parent": "equus", "ja": "サバンナシマウマ", "sci": "Equus quagga", "jaStatus": "common", "aliases": [], "fact": "縞模様は個体ごとに違う。吸血するハエを寄せつけにくくする効果があるとされる。", "tier": 1, "gbif": 2440892, "groups": ["シマウマ", "ウマ"], "main": {"order": 176}}
-{"id": "uzura", "parent": "g_coturnix_galliformes", "ja": "ウズラ", "sci": "Coturnix japonica", "jaStatus": "standard", "aliases": [], "fact": "日本で家禽化された鳥。うずら卵の殻の模様は個体ごとに違う。", "tier": 2, "gbif": 2474162, "main": {"order": 181}}
+{"id": "uzura", "parent": "g_coturnix_galliformes", "ja": "ウズラ", "sci": "Coturnix japonica", "jaStatus": "standard", "aliases": [], "fact": "日本で家禽化された鳥。うずら卵の殻の模様は個体ごとに違う。", "tier": 2, "gbif": 2474162, "main": {"order": 181, "tier": 1}}
 {"id": "oohakuchou", "parent": "g_cygnus_anatidae", "ja": "オオハクチョウ", "sci": "Cygnus cygnus", "jaStatus": "standard", "aliases": [], "fact": "シベリアから冬に日本へ渡ってくる。", "tier": 1, "gbif": 2498347, "groups": ["ハクチョウ"], "main": {"order": 182}}
 {"id": "kijibato", "parent": "g_streptopelia_columbidae", "ja": "キジバト", "sci": "Streptopelia orientalis", "jaStatus": "standard", "aliases": ["ヤマバト"], "fact": "ハトは素嚢から「ピジョンミルク」を出してひなに与える。", "tier": 2, "gbif": 2495681, "groups": ["ハト"], "main": {"order": 183}}
 {"id": "tancho", "parent": "g_grus_gruidae", "ja": "タンチョウ", "sci": "Grus japonensis", "jaStatus": "standard", "aliases": ["タンチョウヅル"], "fact": "頭頂の赤い部分は羽毛ではなく皮膚。北海道東部で繁殖する。", "tier": 1, "gbif": 2474944, "groups": ["ツル"], "main": {"order": 184}}
@@ -20303,8 +20303,8 @@
 {"id": "africasuigyu", "parent": "g_syncerus_bovidae", "ja": "アフリカスイギュウ", "sci": "Syncerus caffer", "jaStatus": "common", "aliases": [], "fact": "大きな群れで暮らすウシ科の動物。", "tier": 3, "gbif": 2441034, "main": {"order": 332}}
 {"id": "shirosai", "parent": "g_ceratotherium_perissodactyla", "ja": "シロサイ", "sci": "Ceratotherium simum", "jaStatus": "common", "aliases": [], "fact": "幅の広い口で草を食べる。", "tier": 1, "gbif": 2440880, "main": {"order": 333}}
 {"id": "mareebaku", "parent": "g_tapirus_perissodactyla", "ja": "マレーバク", "sci": "Tapirus indicus", "jaStatus": "common", "aliases": [], "fact": "白黒の体色。サイやウマと同じ奇蹄目。", "verify": {"sci": "Acrocodia 属に分ける扱いもある"}, "tier": 2, "gbif": 7818962, "sciSynonyms": ["Acrocodia indica"], "main": {"order": 334}}
-{"id": "raichou", "parent": "g_lagopus_galliformes", "ja": "ライチョウ", "sci": "Lagopus muta", "jaStatus": "standard", "aliases": [], "fact": "日本アルプスなどの高山にすむ。冬は白い羽に生え変わる。", "tier": 2, "gbif": 5227679, "main": {"order": 343}}
-{"id": "yamadori", "parent": "g_syrmaticus_galliformes", "ja": "ヤマドリ", "sci": "Syrmaticus soemmerringii", "jaStatus": "standard", "aliases": [], "fact": "日本固有種。雄は長い尾をもつ。", "tier": 3, "gbif": 2473484, "main": {"order": 344}}
+{"id": "raichou", "parent": "g_lagopus_galliformes", "ja": "ライチョウ", "sci": "Lagopus muta", "jaStatus": "standard", "aliases": [], "fact": "日本アルプスなどの高山にすむ。冬は白い羽に生え変わる。", "tier": 2, "gbif": 5227679, "main": {"order": 343, "tier": 1}}
+{"id": "yamadori", "parent": "g_syrmaticus_galliformes", "ja": "ヤマドリ", "sci": "Syrmaticus soemmerringii", "jaStatus": "standard", "aliases": [], "fact": "日本固有種。雄は長い尾をもつ。", "tier": 3, "gbif": 2473484, "main": {"order": 344, "tier": 4}}
 {"id": "kujaku", "parent": "g_pavo_galliformes", "ja": "インドクジャク", "sci": "Pavo cristatus", "jaStatus": "standard", "aliases": ["クジャク"], "fact": "雄の飾り羽は尾ではなく背中の羽。", "tier": 1, "gbif": 9451184, "main": {"order": 345}}
 {"id": "oshidori", "parent": "g_aix_anseriformes", "ja": "オシドリ", "sci": "Aix galericulata", "jaStatus": "standard", "aliases": [], "fact": "雄は銀杏羽と呼ばれる飾り羽をもつ。", "tier": 2, "gbif": 2498388, "main": {"order": 346}}
 {"id": "karugamo", "parent": "g_anas_anatidae", "ja": "カルガモ", "sci": "Anas zonorhyncha", "jaStatus": "standard", "aliases": [], "fact": "雌雄が似た色のカモ。日本で一年中見られる。", "tier": 2, "gbif": 2498061, "main": {"order": 347}}
@@ -20458,13 +20458,13 @@
 {"id": "himejindouika", "parent": "loliolus", "ja": "ヒメジンドウイカ", "sci": "Loliolus sumatrensis", "jaStatus": "standard", "aliases": [], "fact": "ジンドウイカに似た小型のイカ。", "tier": 4, "main": {"order": 535}}
 {"id": "yotaka", "parent": "g_caprimulgus_caprimulgidae", "ja": "ヨタカ", "sci": "Caprimulgus jotaka", "jaStatus": "standard", "aliases": [], "fact": "夜に飛びながら虫を捕らえる。昼は枝の上で木の皮のような姿でじっとしている。", "tier": 4, "main": {"order": 536}}
 {"id": "amatsubame", "parent": "g_apus_apodidae", "ja": "アマツバメ", "sci": "Apus pacificus", "jaStatus": "standard", "aliases": [], "fact": "ほとんど地上に降りず、飛びながら暮らす。ツバメとは別の目。", "tier": 4, "main": {"order": 537}}
-{"id": "nogan", "parent": "g_otis_neoaves", "ja": "ノガン", "sci": "Otis tarda", "jaStatus": "standard", "aliases": [], "fact": "草原にすむ大型の鳥。飛べる鳥の中では最も重い部類。", "tier": 4, "main": {"order": 538}}
-{"id": "hototogisu", "parent": "g_cuculus_cuculidae", "ja": "ホトトギス", "sci": "Cuculus poliocephalus", "jaStatus": "standard", "aliases": [], "fact": "ウグイスの巣に托卵する。「特許許可局」と聞きなされる声で鳴く。", "tier": 3, "main": {"order": 539}}
-{"id": "sakei", "parent": "g_syrrhaptes_columbimorphae", "ja": "サケイ", "sci": "Syrrhaptes paradoxus", "jaStatus": "standard", "aliases": [], "fact": "中央アジアの乾燥地にすむ。日本にはまれに渡来する。", "tier": 4, "main": {"order": 540}}
+{"id": "nogan", "parent": "g_otis_neoaves", "ja": "ノガン", "sci": "Otis tarda", "jaStatus": "standard", "aliases": [], "fact": "草原にすむ大型の鳥。飛べる鳥の中では最も重い部類。", "tier": 4, "main": {"order": 538, "tier": 2}}
+{"id": "hototogisu", "parent": "g_cuculus_cuculidae", "ja": "ホトトギス", "sci": "Cuculus poliocephalus", "jaStatus": "standard", "aliases": [], "fact": "ウグイスの巣に托卵する。「特許許可局」と聞きなされる声で鳴く。", "tier": 3, "main": {"order": 539, "tier": 2}}
+{"id": "sakei", "parent": "g_syrrhaptes_columbimorphae", "ja": "サケイ", "sci": "Syrrhaptes paradoxus", "jaStatus": "standard", "aliases": [], "fact": "中央アジアの乾燥地にすむ。日本にはまれに渡来する。", "tier": 4}
 {"id": "ban", "parent": "g_gallinula_gruiformes", "ja": "バン", "sci": "Gallinula chloropus", "jaStatus": "standard", "aliases": [], "fact": "赤い額をもつクイナの仲間。水辺の草むらで暮らす。", "tier": 3, "main": {"order": 541}}
 {"id": "kaitsuburi", "parent": "g_tachybaptus_mirandornithes", "ja": "カイツブリ", "sci": "Tachybaptus ruficollis", "jaStatus": "standard", "aliases": [], "fact": "池や湖で潜って魚を捕らえる小型の水鳥。", "tier": 3, "main": {"order": 542}}
 {"id": "kochidori", "parent": "g_charadrius_charadriidae", "ja": "コチドリ", "sci": "Charadrius dubius", "jaStatus": "standard", "aliases": [], "fact": "河原や埋め立て地の地面に卵を産む。目のまわりが黄色い。", "tier": 4, "main": {"order": 543}}
-{"id": "akaonettaichou", "parent": "g_phaethon_phaethontidae", "ja": "アカオネッタイチョウ", "sci": "Phaethon rubricauda", "jaStatus": "standard", "aliases": [], "fact": "赤くて長い中央の尾羽をもつ海鳥。", "tier": 4, "main": {"order": 544}}
+{"id": "akaonettaichou", "parent": "g_phaethon_phaethontidae", "ja": "アカオネッタイチョウ", "sci": "Phaethon rubricauda", "jaStatus": "standard", "aliases": [], "fact": "赤くて長い中央の尾羽をもつ海鳥。", "tier": 4}
 {"id": "abi", "parent": "g_gavia_gaviidae", "ja": "アビ", "sci": "Gavia stellata", "jaStatus": "standard", "aliases": [], "fact": "冬に日本の沿岸に来る潜水の得意な水鳥。", "tier": 4, "main": {"order": 545}}
 {"id": "oomizunagidori", "parent": "g_calonectris_procellariiformes", "ja": "オオミズナギドリ", "sci": "Calonectris leucomelas", "jaStatus": "standard", "aliases": [], "fact": "日本近海の島で繁殖し、外洋で魚を捕らえる。", "tier": 4, "main": {"order": 546}}
 {"id": "kawau", "parent": "g_phalacrocorax_phalacrocoracidae", "ja": "カワウ", "sci": "Phalacrocorax carbo", "jaStatus": "standard", "aliases": [], "fact": "潜って魚を捕らえる黒い水鳥。鵜飼いにはウミウが使われる。", "tier": 3, "main": {"order": 547}}
@@ -20494,9 +20494,9 @@
 {"id": "tsutsuoofelia", "parent": "g_armandia_opheliidae", "ja": "ツツオオフェリア", "sci": "Armandia lanceolata", "jaStatus": "standard", "aliases": [], "fact": "砂の中にすむ小型の多毛類。", "tier": 4, "main": {"order": 603}}
 {"id": "tsubasagokai", "parent": "g_chaetopterus_chaetopteridae", "ja": "ツバサゴカイ", "sci": "Chaetopterus cautus", "jaStatus": "standard", "aliases": [], "fact": "U字形の管の中にすみ、翼のような突起で水流を起こす。", "tier": 4, "main": {"order": 604}}
 {"id": "eramimizu", "parent": "g_branchiura_clitellata", "ja": "エラミミズ", "sci": "Branchiura sowerbyi", "jaStatus": "standard", "aliases": [], "fact": "体の後ろにえらをもつ水中のミミズ。", "tier": 4, "main": {"order": 605}}
-{"id": "kakapo", "parent": "g_strigops_strigopidae", "ja": "カカポ", "sci": "Strigops habroptilus", "jaStatus": "standard", "aliases": ["フクロウオウム"], "fact": "ニュージーランドにすむ飛べないインコ。夜行性で、世界で最も重いインコ。", "tier": 3, "sciSynonyms": ["Strigops habroptila"], "main": {"order": 606}}
+{"id": "kakapo", "parent": "g_strigops_strigopidae", "ja": "カカポ", "sci": "Strigops habroptilus", "jaStatus": "standard", "aliases": ["フクロウオウム"], "fact": "ニュージーランドにすむ飛べないインコ。夜行性で、世界で最も重いインコ。", "tier": 3, "sciSynonyms": ["Strigops habroptila"], "main": {"order": 606, "tier": 2}}
 {"id": "youmu", "parent": "g_psittacus_psittaciformes", "ja": "ヨウム", "sci": "Psittacus erithacus", "jaStatus": "standard", "aliases": [], "fact": "アフリカにすむ灰色のインコ。人の言葉をよくまねる。", "tier": 2, "main": {"order": 607}}
-{"id": "etopirika", "parent": "g_fratercula_alcidae", "ja": "エトピリカ", "sci": "Fratercula cirrhata", "jaStatus": "standard", "aliases": [], "fact": "大きなオレンジ色のくちばしと黄色い飾り羽をもつ海鳥。北海道東部でわずかに繁殖する。", "tier": 3, "main": {"order": 611}}
+{"id": "etopirika", "parent": "g_fratercula_alcidae", "ja": "エトピリカ", "sci": "Fratercula cirrhata", "jaStatus": "standard", "aliases": [], "fact": "大きなオレンジ色のくちばしと黄色い飾り羽をもつ海鳥。北海道東部でわずかに繁殖する。", "tier": 3, "main": {"order": 611, "tier": 2}}
 {"id": "torafukarappa", "parent": "g_calappa_calappidae", "ja": "トラフカラッパ", "sci": "Calappa lophos", "jaStatus": "standard", "aliases": [], "fact": "砂にもぐるカニ。はさみの突起で巻貝の殻を割って食べる。", "tier": 3, "main": {"order": 612}}
 {"id": "meganekarappa", "parent": "g_calappa_calappidae", "ja": "メガネカラッパ", "sci": "Calappa philargius", "jaStatus": "standard", "aliases": [], "fact": "甲羅に眼鏡のような模様があるカラッパ。", "tier": 4, "main": {"order": 613}}
 {"id": "mizukamakiri", "parent": "g_ranatra_nepidae", "ja": "ミズカマキリ", "sci": "Ranatra chinensis", "jaStatus": "standard", "aliases": [], "fact": "細長い体と鎌のような前脚をもつ水生のカメムシ。前脚で小魚や昆虫を捕らえて体液を吸う。", "tier": 2, "main": {"order": 628}}
@@ -20516,16 +20516,16 @@
 {"id": "mizusumashi", "parent": "g_gyrinus_gyrinidae", "ja": "ミズスマシ", "sci": "Gyrinus japonicus", "jaStatus": "standard", "aliases": [], "fact": "水面をくるくる回るように泳ぐ甲虫。複眼が水面の上と下を見る2つに分かれている。", "verify": {"sci": "Catalogue of Life では未確認（GBIF のみ）"}, "tier": 3, "main": {"order": 642}}
 {"id": "joubitaki", "parent": "g_phoenicurus_muscicapidae", "ja": "ジョウビタキ", "sci": "Phoenicurus auroreus", "jaStatus": "standard", "aliases": [], "fact": "冬に大陸から渡ってくる。雄は胸がオレンジ色で、翼に白い斑がある。日本で繁殖する例も見つかっている。", "tier": 2, "main": {"order": 643}}
 {"id": "kibitaki", "parent": "g_ficedula_muscicapidae", "ja": "キビタキ", "sci": "Ficedula narcissina", "jaStatus": "standard", "aliases": [], "fact": "夏に林で繁殖する。雄は眉と腰が黄色く、のどが橙色。", "tier": 3, "main": {"order": 644}}
-{"id": "mozu", "parent": "g_lanius_laniidae", "ja": "モズ", "sci": "Lanius bucephalus", "jaStatus": "standard", "aliases": [], "fact": "捕らえた虫やカエルなどを枝に刺しておく「はやにえ」で知られる。秋に鋭い声で高鳴きする。", "tier": 2, "main": {"order": 645}}
+{"id": "mozu", "parent": "g_lanius_laniidae", "ja": "モズ", "sci": "Lanius bucephalus", "jaStatus": "standard", "aliases": [], "fact": "捕らえた虫やカエルなどを枝に刺しておく「はやにえ」で知られる。秋に鋭い声で高鳴きする。", "tier": 2, "main": {"order": 645, "tier": 1}}
 {"id": "yairochou", "parent": "g_pitta_pittidae", "ja": "ヤイロチョウ", "sci": "Pitta nympha", "jaStatus": "standard", "aliases": [], "fact": "夏に渡ってきて、西日本などの暗い森で繁殖する。名のとおり羽が多くの色で彩られる。数が少なく絶滅危惧種。", "tier": 3, "main": {"order": 646}}
 {"id": "ogamaguchiyotaka", "parent": "g_podargus_podargidae", "ja": "オーストラリアガマグチヨタカ", "sci": "Podargus strigoides", "jaStatus": "standard", "aliases": [], "fact": "オーストラリアにすむ夜行性の鳥。幅の広い口をもち、昼は枝の上で折れた枝のような姿でじっとしている。ヨタカとは別の目（ガマグチヨタカ目）に分けられる。", "tier": 3, "main": {"order": 647}}
 {"id": "konohazuku", "parent": "g_otus_strigidae", "ja": "コノハズク", "sci": "Otus sunia", "jaStatus": "standard", "aliases": [], "fact": "夏に渡ってくる小型のフクロウ。「ブッ・ポウ・ソウ」と鳴き、「声のブッポウソウ」と呼ばれた。", "tier": 3, "main": {"order": 648}}
 {"id": "kogera", "parent": "g_yungipicus_piciformes", "ja": "コゲラ", "sci": "Yungipicus kizuki", "jaStatus": "standard", "aliases": [], "fact": "スズメほどの大きさの小さなキツツキ。都市の公園でも見られる。", "tier": 2, "sciSynonyms": ["Dendrocopos kizuki"], "main": {"order": 649}}
 {"id": "chougenbou", "parent": "g_falco_falconidae", "ja": "チョウゲンボウ", "sci": "Falco tinnunculus", "jaStatus": "standard", "aliases": [], "fact": "小型のハヤブサの仲間。空中で羽ばたいて止まり（停空飛翔）、地上のネズミなどを探す。", "tier": 3, "main": {"order": 650}}
-{"id": "okameinko", "parent": "g_nymphicus_cacatuidae", "ja": "オカメインコ", "sci": "Nymphicus hollandicus", "jaStatus": "standard", "aliases": [], "fact": "オーストラリア原産。冠羽と頬の橙色の斑が目立つ。オウム科の仲間で、ペットとして飼われる。", "tier": 2, "main": {"order": 651}}
+{"id": "okameinko", "parent": "g_nymphicus_cacatuidae", "ja": "オカメインコ", "sci": "Nymphicus hollandicus", "jaStatus": "standard", "aliases": [], "fact": "オーストラリア原産。冠羽と頬の橙色の斑が目立つ。オウム科の仲間で、ペットとして飼われる。", "tier": 2, "main": {"order": 651, "tier": 1}}
 {"id": "aoashikatsuodori", "parent": "g_sula_sulidae", "ja": "アオアシカツオドリ", "sci": "Sula nebouxii", "jaStatus": "standard", "aliases": [], "fact": "鮮やかな青い足をもつ海鳥。雄は求愛のとき足を交互に持ち上げて見せる。ガラパゴス諸島などにすむ。", "tier": 3, "main": {"order": 652}}
 {"id": "yamagara", "parent": "g_sittiparus_paridae", "ja": "ヤマガラ", "sci": "Sittiparus varius", "jaStatus": "standard", "aliases": [], "fact": "木の実を蓄える習性がある。人によく慣れ、昔はおみくじを引く芸に使われた。", "tier": 2, "sciSynonyms": ["Poecile varius"], "main": {"order": 653}}
-{"id": "enaga", "parent": "g_aegithalos_passeriformes", "ja": "エナガ", "sci": "Aegithalos caudatus", "jaStatus": "standard", "aliases": ["シマエナガ"], "fact": "長い尾をもつ小さな鳥。冬は群れで動く。北海道の亜種シマエナガは顔が真っ白。", "tier": 2, "subspeciesAliases": ["シマエナガ"], "main": {"order": 654}}
+{"id": "enaga", "parent": "g_aegithalos_passeriformes", "ja": "エナガ", "sci": "Aegithalos caudatus", "jaStatus": "standard", "aliases": ["シマエナガ"], "fact": "長い尾をもつ小さな鳥。冬は群れで動く。北海道の亜種シマエナガは顔が真っ白。", "tier": 2, "subspeciesAliases": ["シマエナガ"], "main": {"order": 654, "tier": 1}}
 {"id": "misosazai", "parent": "g_troglodytes_troglodytidae", "ja": "ミソサザイ", "sci": "Troglodytes troglodytes", "jaStatus": "standard", "aliases": [], "fact": "尾をぴんと立てる小さな茶色の鳥。体の割に大きな声で複雑にさえずる。", "tier": 3, "main": {"order": 655}}
 {"id": "rurikakesu", "parent": "g_garrulus_corvidae", "ja": "ルリカケス", "sci": "Garrulus lidthi", "jaStatus": "standard", "aliases": [], "fact": "奄美群島の一部にだけすむカラス科の鳥。瑠璃色と赤茶色の羽をもつ。鹿児島県の県鳥。", "tier": 3, "main": {"order": 656}}
 {"id": "ooruri", "parent": "g_cyanoptila_muscicapidae", "ja": "オオルリ", "sci": "Cyanoptila cyanomelana", "jaStatus": "standard", "aliases": [], "fact": "夏に渡ってきて渓流沿いの林で繁殖する。雄は背中が深い青色で、美しい声でさえずる。", "tier": 2, "main": {"order": 657}}

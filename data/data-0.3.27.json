@@ -3456,14 +3456,6 @@
    "desc": "足の指に木の葉のような弁足をもつ潜水の得意な水鳥。フラミンゴ目に近縁。世界に約23種。姉妹群のフラミンゴ目と違い、水に潜って魚などを捕らえ、陸ではほとんど歩けない。"
   },
   {
-   "id": "t_phaethontiformes",
-   "parent": "neoaves",
-   "ja": "ネッタイチョウ目",
-   "sci": "Phaethontiformes",
-   "rank": "目",
-   "desc": "熱帯の海にすむ白い海鳥。中央の尾羽が細長く伸びる。世界に3種。見た目は海鳥のAequornithesに似るが別の系統で、遺伝子の解析ではジャノメドリ・カグー（Eurypygiformes）に近いとされる。"
-  },
-  {
    "id": "t_ciconiiformes",
    "parent": "aequornithes",
    "ja": "コウノトリ目",
@@ -3510,14 +3502,6 @@
    "sci": "Caprimulgiformes",
    "rank": "目",
    "desc": "ヨタカ類。夜や夕方に飛びながら虫を捕らえる。口が大きく、枝や地面の色にまぎれる羽色をもつ。世界に約97種。近縁のアマツバメ目と違い夜に活動し、近縁のタチヨタカ・ガマグチヨタカとは遺伝子の解析で分かれる。"
-  },
-  {
-   "id": "o_pterocliformes",
-   "parent": "columbimorphae",
-   "ja": "サケイ目",
-   "sci": "Pterocliformes",
-   "rank": "目",
-   "desc": "サケイ類。アフリカからアジアの乾燥地にすむ。腹の羽に水をしみこませて、ひなに運ぶ。世界に約16種。近縁のハト目と違い、木に止まらず地上だけで暮らし、ひなは生まれてすぐ歩き出す。"
   },
   {
    "id": "o_accipitriformes",
@@ -6729,14 +6713,6 @@
    "desc": ""
   },
   {
-   "id": "f_phaethontidae",
-   "parent": "t_phaethontiformes",
-   "ja": "ネッタイチョウ科",
-   "sci": "Phaethontidae",
-   "rank": "科",
-   "desc": ""
-  },
-  {
    "id": "f_sulidae",
    "parent": "suliformes",
    "ja": "カツオドリ科",
@@ -7213,14 +7189,6 @@
    "parent": "o_caprimulgiformes",
    "ja": "ヨタカ科",
    "sci": "Caprimulgidae",
-   "rank": "科",
-   "desc": ""
-  },
-  {
-   "id": "f_pteroclidae",
-   "parent": "o_pterocliformes",
-   "ja": "サケイ科",
-   "sci": "Pteroclidae",
    "rank": "科",
    "desc": ""
   },
@@ -9526,6 +9494,126 @@
    "parent": "t_ensifera",
    "ja": "コロギス科",
    "sci": "Gryllacrididae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_fringillidae",
+   "parent": "passeriformes",
+   "ja": "アトリ科",
+   "sci": "Fringillidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_estrildidae",
+   "parent": "passeriformes",
+   "ja": "カエデチョウ科",
+   "sci": "Estrildidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_cinclidae",
+   "parent": "passeriformes",
+   "ja": "カワガラス科",
+   "sci": "Cinclidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_sittidae",
+   "parent": "passeriformes",
+   "ja": "ゴジュウカラ科",
+   "sci": "Sittidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_motacillidae",
+   "parent": "passeriformes",
+   "ja": "セキレイ科",
+   "sci": "Motacillidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_leiothrichidae",
+   "parent": "passeriformes",
+   "ja": "ソウシチョウ科",
+   "sci": "Leiothrichidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_turdidae",
+   "parent": "passeriformes",
+   "ja": "ツグミ科",
+   "sci": "Turdidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_alaudidae",
+   "parent": "passeriformes",
+   "ja": "ヒバリ科",
+   "sci": "Alaudidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_emberizidae",
+   "parent": "passeriformes",
+   "ja": "ホオジロ科",
+   "sci": "Emberizidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_phylloscopidae",
+   "parent": "passeriformes",
+   "ja": "ムシクイ科",
+   "sci": "Phylloscopidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_acrocephalidae",
+   "parent": "passeriformes",
+   "ja": "ヨシキリ科",
+   "sci": "Acrocephalidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_bombycillidae",
+   "parent": "passeriformes",
+   "ja": "レンジャク科",
+   "sci": "Bombycillidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_pandionidae",
+   "parent": "o_accipitriformes",
+   "ja": "ミサゴ科",
+   "sci": "Pandionidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_scolopacidae",
+   "parent": "charadriiformes",
+   "ja": "シギ科",
+   "sci": "Scolopacidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_pelecanidae",
+   "parent": "pelecaniformes",
+   "ja": "ペリカン科",
+   "sci": "Pelecanidae",
    "rank": "科",
    "desc": ""
   }
@@ -12154,7 +12242,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "日本で家禽化された鳥。うずら卵の殻の模様は個体ごとに違う。",
-   "tier": 2,
+   "tier": 1,
    "gbif": 2474162
   },
   {
@@ -14316,7 +14404,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "日本アルプスなどの高山にすむ。冬は白い羽に生え変わる。",
-   "tier": 2,
+   "tier": 1,
    "gbif": 5227679
   },
   {
@@ -14327,7 +14415,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "日本固有種。雄は長い尾をもつ。",
-   "tier": 3,
+   "tier": 4,
    "gbif": 2473484
   },
   {
@@ -16508,7 +16596,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "草原にすむ大型の鳥。飛べる鳥の中では最も重い部類。",
-   "tier": 4
+   "tier": 2
   },
   {
    "id": "hototogisu",
@@ -16518,17 +16606,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "ウグイスの巣に托卵する。「特許許可局」と聞きなされる声で鳴く。",
-   "tier": 3
-  },
-  {
-   "id": "sakei",
-   "parent": "f_pteroclidae",
-   "ja": "サケイ",
-   "sci": "Syrrhaptes paradoxus",
-   "jaStatus": "standard",
-   "aliases": [],
-   "fact": "中央アジアの乾燥地にすむ。日本にはまれに渡来する。",
-   "tier": 4
+   "tier": 2
   },
   {
    "id": "ban",
@@ -16558,16 +16636,6 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "河原や埋め立て地の地面に卵を産む。目のまわりが黄色い。",
-   "tier": 4
-  },
-  {
-   "id": "akaonettaichou",
-   "parent": "f_phaethontidae",
-   "ja": "アカオネッタイチョウ",
-   "sci": "Phaethon rubricauda",
-   "jaStatus": "standard",
-   "aliases": [],
-   "fact": "赤くて長い中央の尾羽をもつ海鳥。",
    "tier": 4
   },
   {
@@ -17204,7 +17272,7 @@
     "フクロウオウム"
    ],
    "fact": "ニュージーランドにすむ飛べないインコ。夜行性で、世界で最も重いインコ。",
-   "tier": 3,
+   "tier": 2,
    "sciSynonyms": [
     "Strigops habroptila"
    ]
@@ -17264,7 +17332,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "大きなオレンジ色のくちばしと黄色い飾り羽をもつ海鳥。北海道東部でわずかに繁殖する。",
-   "tier": 3
+   "tier": 2
   },
   {
    "id": "torafukarappa",
@@ -17616,7 +17684,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "捕らえた虫やカエルなどを枝に刺しておく「はやにえ」で知られる。秋に鋭い声で高鳴きする。",
-   "tier": 2
+   "tier": 1
   },
   {
    "id": "yairochou",
@@ -17679,7 +17747,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "オーストラリア原産。冠羽と頬の橙色の斑が目立つ。オウム科の仲間で、ペットとして飼われる。",
-   "tier": 2
+   "tier": 1
   },
   {
    "id": "aoashikatsuodori",
@@ -17714,7 +17782,7 @@
     "シマエナガ"
    ],
    "fact": "長い尾をもつ小さな鳥。冬は群れで動く。北海道の亜種シマエナガは顔が真っ白。",
-   "tier": 2,
+   "tier": 1,
    "subspeciesAliases": [
     "シマエナガ"
    ]
@@ -23049,6 +23117,788 @@
    "verify": {
     "ja": "ヒメギスは日本などにすむ亜種 E. e. subtropica の和名（CoL・Wikidata・iNaturalist）。種としてはこの名で収録した"
    },
+   "tier": 3
+  },
+  {
+   "id": "lacrocephalusorientalis",
+   "parent": "f_acrocephalidae",
+   "ja": "オオヨシキリ",
+   "sci": "Acrocephalus orientalis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ヨシ原で「ギョギョシ」と大きな声でさえずる夏鳥。",
+   "tier": 3
+  },
+  {
+   "id": "lactitishypoleucos",
+   "parent": "f_scolopacidae",
+   "ja": "イソシギ",
+   "sci": "Actitis hypoleucos",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "川や海辺の水ぎわを、尾を上下に振りながら歩く。",
+   "tier": 4
+  },
+  {
+   "id": "lalaudaarvensis",
+   "parent": "f_alaudidae",
+   "ja": "ヒバリ",
+   "sci": "Alauda arvensis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "畑や草地の上空で、さえずりながら高く舞い上がる。",
+   "tier": 1
+  },
+  {
+   "id": "lantigonevipio",
+   "parent": "f_gruidae",
+   "ja": "マナヅル",
+   "sci": "Antigone vipio",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "目の周りが赤いツル。鹿児島県出水市でナベヅルとともに越冬する。",
+   "tier": 3
+  },
+  {
+   "id": "lardeaalba",
+   "parent": "f_ardeidae",
+   "ja": "ダイサギ",
+   "sci": "Ardea alba",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "日本のシラサギの中でいちばん大きい。",
+   "tier": 2
+  },
+  {
+   "id": "lardeaintermedia",
+   "parent": "f_ardeidae",
+   "ja": "チュウサギ",
+   "sci": "Ardea intermedia",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ダイサギとコサギの中間の大きさのシラサギ。水田でよく見られる夏鳥。",
+   "tier": 3
+  },
+  {
+   "id": "laythyafuligula",
+   "parent": "f_anatidae",
+   "ja": "キンクロハジロ",
+   "sci": "Aythya fuligula",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "金色の目と白い脇腹をもつ、潜って餌をとるカモ。冬に池や湖に渡来する。",
+   "tier": 3
+  },
+  {
+   "id": "lbambusicolathoracicus",
+   "parent": "f_phasianidae",
+   "ja": "コジュケイ",
+   "sci": "Bambusicola thoracicus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "中国原産で、狩猟鳥として日本に放された。「チョットコイ」と聞こえる声で鳴く。",
+   "tier": 3
+  },
+  {
+   "id": "lbombycillagarrulus",
+   "parent": "f_bombycillidae",
+   "ja": "キレンジャク",
+   "sci": "Bombycilla garrulus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "尾の先が黄色い。冬に群れで渡来し、木の実を食べる。",
+   "tier": 3
+  },
+  {
+   "id": "lbombycillajaponica",
+   "parent": "f_bombycillidae",
+   "ja": "ヒレンジャク",
+   "sci": "Bombycilla japonica",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "尾の先が赤い。冬にキレンジャクと混じった群れで渡来することがある。",
+   "tier": 3
+  },
+  {
+   "id": "lbotaurussinensis",
+   "parent": "f_ardeidae",
+   "ja": "ヨシゴイ",
+   "sci": "Botaurus sinensis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ヨシ原にすむ小型のサギの仲間。危険を感じると首を上に伸ばしてじっとし、ヨシに紛れる。",
+   "tier": 4,
+   "sciSynonyms": [
+    "Ixobrychus sinensis"
+   ]
+  },
+  {
+   "id": "lbuboscandiacus",
+   "parent": "f_strigidae",
+   "ja": "シロフクロウ",
+   "sci": "Bubo scandiacus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "北極圏のツンドラにすむ白いフクロウ。",
+   "tier": 2
+  },
+  {
+   "id": "lbutasturindicus",
+   "parent": "accipitridae",
+   "ja": "サシバ",
+   "sci": "Butastur indicus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "秋に大きな群れで南へ渡るタカ。カエルや昆虫をよく食べる。",
+   "tier": 3
+  },
+  {
+   "id": "lbuteojaponicus",
+   "parent": "accipitridae",
+   "ja": "ノスリ",
+   "sci": "Buteo japonicus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ネズミなどを捕らえる中型のタカ。日本で一年中見られる。",
+   "tier": 3
+  },
+  {
+   "id": "lbutoridesstriata",
+   "parent": "f_ardeidae",
+   "ja": "ササゴイ",
+   "sci": "Butorides striata",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "羽や虫を水面に落として魚をおびき寄せることがある。",
+   "tier": 4
+  },
+  {
+   "id": "lcalidrisalba",
+   "parent": "f_scolopacidae",
+   "ja": "ミユビシギ",
+   "sci": "Calidris alba",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "後ろ指がない。砂浜の波打ち際を、波を追うように走り回る。",
+   "tier": 4
+  },
+  {
+   "id": "lcarpodacussibiricus",
+   "parent": "f_fringillidae",
+   "ja": "ベニマシコ",
+   "sci": "Carpodacus sibiricus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "雄は体が赤い、尾の長いアトリの仲間。",
+   "tier": 4
+  },
+  {
+   "id": "lchlorissinica",
+   "parent": "f_fringillidae",
+   "ja": "カワラヒワ",
+   "sci": "Chloris sinica",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "翼に黄色い帯がある。「キリリコロロ」と鳴く。",
+   "tier": 2
+  },
+  {
+   "id": "lchroicocephalusridibundus",
+   "parent": "f_laridae",
+   "ja": "ユリカモメ",
+   "sci": "Chroicocephalus ridibundus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "赤いくちばしと足をもつカモメの仲間。冬鳥で、東京都の鳥。",
+   "tier": 2
+  },
+  {
+   "id": "lcincluspallasii",
+   "parent": "f_cinclidae",
+   "ja": "カワガラス",
+   "sci": "Cinclus pallasii",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "渓流で水に潜り、川底の水生昆虫を捕らえる。",
+   "tier": 3
+  },
+  {
+   "id": "lcircusspilonotus",
+   "parent": "accipitridae",
+   "ja": "チュウヒ",
+   "sci": "Circus spilonotus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ヨシ原の上を低く飛んで獲物を探すタカ。",
+   "tier": 4
+  },
+  {
+   "id": "lcolumbajanthina",
+   "parent": "columbidae",
+   "ja": "カラスバト",
+   "sci": "Columba janthina",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "島の森にすむ黒っぽい大型のハト。",
+   "tier": 4
+  },
+  {
+   "id": "lcorvusfrugilegus",
+   "parent": "corvus",
+   "ja": "ミヤマガラス",
+   "sci": "Corvus frugilegus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "冬に群れで渡来するカラス。成鳥はくちばしの付け根の皮膚が白っぽい。",
+   "tier": 3
+  },
+  {
+   "id": "lcyanopicacyanus",
+   "parent": "f_corvidae",
+   "ja": "オナガ",
+   "sci": "Cyanopica cyanus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "水色の翼と長い尾をもつカラスの仲間。",
+   "tier": 2
+  },
+  {
+   "id": "lcygnusatratus",
+   "parent": "f_anatidae",
+   "ja": "コクチョウ",
+   "sci": "Cygnus atratus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "オーストラリア原産の黒いハクチョウ。日本では公園で飼われ、野生化したものもいる。",
+   "tier": 2
+  },
+  {
+   "id": "lcygnusolor",
+   "parent": "f_anatidae",
+   "ja": "コブハクチョウ",
+   "sci": "Cygnus olor",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "くちばしの付け根に黒いこぶがある。ヨーロッパ原産で、日本では公園で飼われ、野生化したものもいる。",
+   "tier": 2
+  },
+  {
+   "id": "ldelichondasypus",
+   "parent": "f_hirundinidae",
+   "ja": "イワツバメ",
+   "sci": "Delichon dasypus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "腰が白いツバメの仲間。橋の下や建物に集団で泥の巣を作る。",
+   "tier": 3
+  },
+  {
+   "id": "ldryocopusmartius",
+   "parent": "f_picidae",
+   "ja": "クマゲラ",
+   "sci": "Dryocopus martius",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "日本でいちばん大きいキツツキ。北海道と東北地方の森にすむ。",
+   "tier": 3
+  },
+  {
+   "id": "legrettagarzetta",
+   "parent": "f_ardeidae",
+   "ja": "コサギ",
+   "sci": "Egretta garzetta",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "足の指が黄色いシラサギ。足で水底をかき回して獲物を追い出す。",
+   "tier": 2
+  },
+  {
+   "id": "lemberizacioides",
+   "parent": "f_emberizidae",
+   "ja": "ホオジロ",
+   "sci": "Emberiza cioides",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "さえずりは「一筆啓上仕り候」と聞きなしされる。",
+   "tier": 2
+  },
+  {
+   "id": "lemberizafucata",
+   "parent": "f_emberizidae",
+   "ja": "ホオアカ",
+   "sci": "Emberiza fucata",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "頬が赤茶色のホオジロの仲間。草原にすむ。",
+   "tier": 4
+  },
+  {
+   "id": "lerithacusakahige",
+   "parent": "muscicapidae",
+   "ja": "コマドリ",
+   "sci": "Larvivora akahige",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "「ヒンカラカラ」と馬のいななきのような声でさえずる。日本三鳴鳥の一つ。",
+   "tier": 3,
+   "sciSynonyms": [
+    "Erithacus akahige"
+   ]
+  },
+  {
+   "id": "lfringillamontifringilla",
+   "parent": "f_fringillidae",
+   "ja": "アトリ",
+   "sci": "Fringilla montifringilla",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "胸がオレンジ色のアトリ科の鳥。冬に大きな群れで渡来することがある。",
+   "tier": 4
+  },
+  {
+   "id": "lgallinagogallinago",
+   "parent": "f_scolopacidae",
+   "ja": "タシギ",
+   "sci": "Gallinago gallinago",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "長いくちばしを泥に差し込んで餌を探す。水田や湿地で見られる。",
+   "tier": 3
+  },
+  {
+   "id": "lgarrulaxcanorus",
+   "parent": "f_leiothrichidae",
+   "ja": "ガビチョウ",
+   "sci": "Garrulax canorus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "中国原産。飼い鳥が野生化し、特定外来生物に指定されている。目の周りに白い模様がある。",
+   "tier": 3
+  },
+  {
+   "id": "lgrusmonacha",
+   "parent": "f_gruidae",
+   "ja": "ナベヅル",
+   "sci": "Grus monacha",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "黒っぽい体のツル。鹿児島県出水市に毎年冬に大群で越冬する。",
+   "tier": 3
+  },
+  {
+   "id": "lhalcyoncoromanda",
+   "parent": "f_alcedinidae",
+   "ja": "アカショウビン",
+   "sci": "Halcyon coromanda",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "全身が赤っぽいカワセミの仲間。「キョロロロ」と鳴く夏鳥。",
+   "tier": 3
+  },
+  {
+   "id": "lhaliaeetusalbicilla",
+   "parent": "accipitridae",
+   "ja": "オジロワシ",
+   "sci": "Haliaeetus albicilla",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "尾が白い大型のワシ。冬に北海道などで見られる。",
+   "tier": 3
+  },
+  {
+   "id": "lhaliaeetuspelagicus",
+   "parent": "accipitridae",
+   "ja": "オオワシ",
+   "sci": "Haliaeetus pelagicus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "黄色の大きなくちばしと白い肩をもつ大型のワシ。冬に北海道などへ渡来する。",
+   "tier": 2
+  },
+  {
+   "id": "lhierococcyxhyperythrus",
+   "parent": "f_cuculidae",
+   "ja": "ジュウイチ",
+   "sci": "Hierococcyx hyperythrus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "「ジュウイチ」と聞こえる声で鳴くカッコウの仲間。オオルリなどに托卵する。",
+   "tier": 4
+  },
+  {
+   "id": "lhypotaenidiaokinawae",
+   "parent": "f_rallidae",
+   "ja": "ヤンバルクイナ",
+   "sci": "Hypotaenidia okinawae",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "沖縄島北部のやんばるだけにすむ、ほとんど飛べないクイナ。1981年に新種として記載された。",
+   "tier": 2
+  },
+  {
+   "id": "lketupablakistoni",
+   "parent": "f_strigidae",
+   "ja": "シマフクロウ",
+   "sci": "Ketupa blakistoni",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "北海道にすむ大型のフクロウ。川で魚を捕らえて食べる。",
+   "tier": 2
+  },
+  {
+   "id": "llaniuscristatus",
+   "parent": "f_laniidae",
+   "ja": "アカモズ",
+   "sci": "Lanius cristatus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "背中が赤茶色のモズの仲間。日本では数が減っている夏鳥。",
+   "tier": 4
+  },
+  {
+   "id": "llaruscanus",
+   "parent": "f_laridae",
+   "ja": "カモメ",
+   "sci": "Larus canus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "冬に渡来する、くちばしと足が黄色いカモメ。",
+   "tier": 2
+  },
+  {
+   "id": "llonchuraoryzivora",
+   "parent": "f_estrildidae",
+   "ja": "ブンチョウ",
+   "sci": "Padda oryzivora",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "インドネシア原産。飼い鳥としてなじみ深い。",
+   "tier": 2,
+   "sciSynonyms": [
+    "Lonchura oryzivora"
+   ]
+  },
+  {
+   "id": "lloxiacurvirostra",
+   "parent": "f_fringillidae",
+   "ja": "イスカ",
+   "sci": "Loxia curvirostra",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "上下のくちばしの先が食い違っていて、松かさから種を取り出す。",
+   "tier": 3
+  },
+  {
+   "id": "llusciniacyane",
+   "parent": "muscicapidae",
+   "ja": "コルリ",
+   "sci": "Larvivora cyane",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "雄は背中が青く、腹が白い。",
+   "tier": 4,
+   "sciSynonyms": [
+    "Luscinia cyane"
+   ]
+  },
+  {
+   "id": "lmegacerylelugubris",
+   "parent": "f_alcedinidae",
+   "ja": "ヤマセミ",
+   "sci": "Megaceryle lugubris",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "白と黒のまだら模様で冠羽のある大型のカワセミの仲間。渓流にすむ。",
+   "tier": 3
+  },
+  {
+   "id": "lmotacillaalba",
+   "parent": "f_motacillidae",
+   "ja": "ハクセキレイ",
+   "sci": "Motacilla alba",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "街中でもよく見る白黒のセキレイ。長い尾を上下に振る。",
+   "tier": 1
+  },
+  {
+   "id": "lmotacillacinerea",
+   "parent": "f_motacillidae",
+   "ja": "キセキレイ",
+   "sci": "Motacilla cinerea",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "腹が黄色いセキレイ。川べりでよく見られる。",
+   "tier": 3
+  },
+  {
+   "id": "lmotacillagrandis",
+   "parent": "f_motacillidae",
+   "ja": "セグロセキレイ",
+   "sci": "Motacilla grandis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ほぼ日本だけで繁殖するセキレイ。ハクセキレイより黒い部分が多い。",
+   "tier": 3
+  },
+  {
+   "id": "lninoxjaponica",
+   "parent": "f_strigidae",
+   "ja": "アオバズク",
+   "sci": "Ninox japonica",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "青葉の季節に渡来するフクロウの仲間。「ホッホッ」と鳴く。",
+   "tier": 3
+  },
+  {
+   "id": "lnucifragacaryocatactes",
+   "parent": "f_corvidae",
+   "ja": "ホシガラス",
+   "sci": "Nucifraga caryocatactes",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "白い斑点が散らばるカラスの仲間。高山でハイマツの種を蓄える。",
+   "tier": 3
+  },
+  {
+   "id": "lnumeniusphaeopus",
+   "parent": "f_scolopacidae",
+   "ja": "チュウシャクシギ",
+   "sci": "Numenius phaeopus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "下に曲がった長いくちばしをもつシギ。春と秋の渡りの途中に立ち寄る。",
+   "tier": 4
+  },
+  {
+   "id": "lpandionhaliaetus",
+   "parent": "f_pandionidae",
+   "ja": "ミサゴ",
+   "sci": "Pandion haliaetus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "水面に足から飛び込んで魚を捕らえる。",
+   "tier": 3
+  },
+  {
+   "id": "lpassercinnamomeus",
+   "parent": "f_passeridae",
+   "ja": "ニュウナイスズメ",
+   "sci": "Passer cinnamomeus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "スズメに似るが、頬に黒い斑がない。",
+   "tier": 4
+  },
+  {
+   "id": "lpelecanusonocrotalus",
+   "parent": "f_pelecanidae",
+   "ja": "モモイロペリカン",
+   "sci": "Pelecanus onocrotalus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "体が淡いピンク色を帯びたペリカン。動物園でよく飼われている。",
+   "tier": 2
+  },
+  {
+   "id": "lperiparusater",
+   "parent": "paridae",
+   "ja": "ヒガラ",
+   "sci": "Periparus ater",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "日本のカラ類でいちばん小さい。針葉樹の林を好む。",
+   "tier": 4
+  },
+  {
+   "id": "lpernisptilorhynchus",
+   "parent": "accipitridae",
+   "ja": "ハチクマ",
+   "sci": "Pernis ptilorhynchus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "スズメバチなどの巣を襲い、幼虫やさなぎを食べるタカの仲間。",
+   "tier": 3
+  },
+  {
+   "id": "lphalacrocoraxcapillatus",
+   "parent": "f_phalacrocoracidae",
+   "ja": "ウミウ",
+   "sci": "Phalacrocorax capillatus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "鵜飼いに使われる鵜。海岸の崖で繁殖する。",
+   "tier": 3
+  },
+  {
+   "id": "lphylloscopuscoronatus",
+   "parent": "f_phylloscopidae",
+   "ja": "センダイムシクイ",
+   "sci": "Phylloscopus coronatus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "さえずりは「焼酎一杯ぐいー」と聞きなしされる。",
+   "tier": 4
+  },
+  {
+   "id": "lpicaserica",
+   "parent": "f_corvidae",
+   "ja": "カササギ",
+   "sci": "Pica serica",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "白黒で尾の長いカラスの仲間。日本では佐賀平野などにすみ、「カチガラス」とも呼ばれる。",
+   "tier": 2
+  },
+  {
+   "id": "lpicusawokera",
+   "parent": "f_picidae",
+   "ja": "アオゲラ",
+   "sci": "Picus awokera",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "日本固有種の緑色のキツツキ。",
+   "tier": 3
+  },
+  {
+   "id": "lplataleaminor",
+   "parent": "f_threskiornithidae",
+   "ja": "クロツラヘラサギ",
+   "sci": "Platalea minor",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "へらのような黒いくちばしをもつ。数の少ない絶滅危惧種。",
+   "tier": 3
+  },
+  {
+   "id": "lpoecilemontanus",
+   "parent": "paridae",
+   "ja": "コガラ",
+   "sci": "Poecile montanus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "黒い帽子をかぶったような頭のカラの仲間。",
+   "tier": 4
+  },
+  {
+   "id": "lscolopaxrusticola",
+   "parent": "f_scolopacidae",
+   "ja": "ヤマシギ",
+   "sci": "Scolopax rusticola",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "森にすむずんぐりしたシギ。目が頭の後ろ寄りにあり、広い範囲を見渡せる。",
+   "tier": 4
+  },
+  {
+   "id": "lsittaeuropaea",
+   "parent": "f_sittidae",
+   "ja": "ゴジュウカラ",
+   "sci": "Sitta europaea",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "木の幹を、頭を下に向けて降りることができる。",
+   "tier": 3
+  },
+  {
+   "id": "lspatulaquerquedula",
+   "parent": "f_anatidae",
+   "ja": "シマアジ",
+   "sci": "Spatula querquedula",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "白い眉のような模様のある小型のカモ。魚のシマアジとは別の生き物。",
+   "tier": 4
+  },
+  {
+   "id": "lspilornischeela",
+   "parent": "accipitridae",
+   "ja": "カンムリワシ",
+   "sci": "Spilornis cheela",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "石垣島や西表島にすむワシの仲間。特別天然記念物。",
+   "tier": 3
+  },
+  {
+   "id": "lsternahirundo",
+   "parent": "f_laridae",
+   "ja": "アジサシ",
+   "sci": "Sterna hirundo",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "細長い翼で飛び、水に飛び込んで小魚を捕らえる。",
+   "tier": 3
+  },
+  {
+   "id": "lsternulaalbifrons",
+   "parent": "f_laridae",
+   "ja": "コアジサシ",
+   "sci": "Sternula albifrons",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "夏に砂浜や河原で集団で繁殖する小型のアジサシ。",
+   "tier": 4
+  },
+  {
+   "id": "lsturnusvulgaris",
+   "parent": "f_sturnidae",
+   "ja": "ホシムクドリ",
+   "sci": "Sturnus vulgaris",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "冬羽に白い星のような斑点がある。北アメリカでは持ち込まれて大きく増えた。",
+   "tier": 3
+  },
+  {
+   "id": "lsynthliboramphusantiquus",
+   "parent": "f_alcidae",
+   "ja": "ウミスズメ",
+   "sci": "Synthliboramphus antiquus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "海に潜って魚などを捕らえる小型の海鳥。魚のウミスズメとは別の生き物。",
+   "tier": 4
+  },
+  {
+   "id": "lthreskiornismelanocephalus",
+   "parent": "f_threskiornithidae",
+   "ja": "クロトキ",
+   "sci": "Threskiornis melanocephalus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "頭と首が黒く、下に曲がったくちばしをもつトキの仲間。",
+   "tier": 4
+  },
+  {
+   "id": "ltreronsieboldii",
+   "parent": "columbidae",
+   "ja": "アオバト",
+   "sci": "Treron sieboldii",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "緑色のハト。夏に海岸の岩場で海水を飲む群れが見られる。",
+   "tier": 3
+  },
+  {
+   "id": "lturduspallidus",
+   "parent": "f_turdidae",
+   "ja": "シロハラ",
+   "sci": "Turdus pallidus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "冬に林の地面で、落ち葉をかき分けて餌を探すツグミの仲間。",
+   "tier": 4
+  },
+  {
+   "id": "luriaaalge",
+   "parent": "f_alcidae",
+   "ja": "ウミガラス",
+   "sci": "Uria aalge",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "「オロロン鳥」とも呼ばれる。日本では天売島でわずかに繁殖する。",
    "tier": 3
   }
  ]
