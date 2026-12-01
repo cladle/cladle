@@ -1,13 +1,21 @@
 {
  "source": {
   "col": "Bánki, O. et al. (2026) Catalogue of Life (Version 2026-10-14). Catalogue of Life Foundation, Amsterdam. https://doi.org/10.48580/dgzh4（CC BY 4.0）。分類群ごとの現生の記載種数（speciesExtantCount）",
-  "book": "国立科学博物館（2024）特別展「鳥 〜ゲノム解析が解き明かす新しい鳥類の系統〜」図録、図「鳥の目の種数」（文：西海功）"
+  "book": "国立科学博物館（2024）特別展「鳥 〜ゲノム解析が解き明かす新しい鳥類の系統〜」図録、図「鳥の目の種数」（文：西海功）",
+  "worms": "WoRMS Editorial Board (2026) World Register of Marine Species（2026-11-01 版、ChecklistBank dataset 2011）。Catalogue of Life で数えられない群の現生の種数（speciesExtantCount）"
  },
  "colKey": 316595,
  "taxa": {
   "Accipitriformes": {
    "n": 265,
    "src": "book"
+  },
+  "Actinistia": {
+   "n": 2,
+   "src": "col",
+   "col": [
+    "V97KC"
+   ]
   },
   "Actinopterygii": {
    "n": 35767,
@@ -56,6 +64,13 @@
    "n": 483,
    "src": "book"
   },
+  "Appendicularia": {
+   "n": 68,
+   "src": "col",
+   "col": [
+    "622C5"
+   ]
+  },
   "Apterygiformes": {
    "n": 5,
    "src": "book"
@@ -65,6 +80,13 @@
    "src": "col",
    "col": [
     "B6MTR"
+   ]
+  },
+  "Archiacanthocephala": {
+   "n": 187,
+   "src": "col",
+   "col": [
+    "7Y"
    ]
   },
   "Arthropoda": {
@@ -192,6 +214,13 @@
     "CH2"
    ]
   },
+  "Chromadorea": {
+   "n": 12531,
+   "src": "col",
+   "col": [
+    "87BRN"
+   ]
+  },
   "Ciconiiformes": {
    "n": 20,
    "src": "book"
@@ -221,9 +250,23 @@
    "n": 6,
    "src": "book"
   },
+  "Collembola": {
+   "n": 8926,
+   "src": "col",
+   "col": [
+    "KZS5W"
+   ]
+  },
   "Columbiformes": {
    "n": 352,
    "src": "book"
+  },
+  "Copepoda": {
+   "n": 15297,
+   "src": "col",
+   "col": [
+    "B8V3R"
+   ]
   },
   "Coraciiformes": {
    "n": 186,
@@ -296,6 +339,13 @@
     "7NF3S"
    ]
   },
+  "Dipnoi": {
+   "n": 6,
+   "src": "col",
+   "col": [
+    "V958B"
+   ]
+  },
   "Diptera": {
    "n": 175895,
    "src": "col",
@@ -345,9 +395,23 @@
     "372"
    ]
   },
+  "Eucycliophora": {
+   "n": 2,
+   "src": "col",
+   "col": [
+    "B9"
+   ]
+  },
   "Eurypygiformes": {
    "n": 2,
    "src": "book"
+  },
+  "Eutardigrada": {
+   "n": 895,
+   "src": "col",
+   "col": [
+    "6224P"
+   ]
   },
   "Falconiformes": {
    "n": 65,
@@ -374,6 +438,13 @@
   "Gaviiformes": {
    "n": 5,
    "src": "book"
+  },
+  "Gordioida": {
+   "n": 356,
+   "src": "col",
+   "col": [
+    "C3"
+   ]
   },
   "Gruiformes": {
    "n": 189,
@@ -442,6 +513,11 @@
     "HYM"
    ]
   },
+  "Ichthyostraca": {
+   "n": 298,
+   "src": "worms",
+   "worms": "urn:lsid:marinespecies.org:taxname:845958"
+  },
   "Insecta": {
    "n": 1012723,
    "src": "col",
@@ -463,9 +539,23 @@
     "B6L67"
    ]
   },
+  "Leptocardii": {
+   "n": 30,
+   "src": "col",
+   "col": [
+    "DR"
+   ]
+  },
   "Leptosomiformes": {
    "n": 1,
    "src": "book"
+  },
+  "Lingulata": {
+   "n": 27,
+   "src": "col",
+   "col": [
+    "87BS4"
+   ]
   },
   "Loricifera": {
    "n": 47,
@@ -551,6 +641,20 @@
    "n": 23,
    "src": "book"
   },
+  "Myxini": {
+   "n": 93,
+   "src": "col",
+   "col": [
+    "6225G"
+   ]
+  },
+  "Myxozoa": {
+   "n": 3019,
+   "src": "col",
+   "col": [
+    "B8VF4"
+   ]
+  },
   "Nematoda": {
    "n": 19667,
    "src": "col",
@@ -584,6 +688,13 @@
    "src": "col",
    "col": [
     "V9XS7"
+   ]
+  },
+  "Nuda": {
+   "n": 33,
+   "src": "col",
+   "col": [
+    "7NF4R"
    ]
   },
   "Nyctibiiformes": {
@@ -622,9 +733,23 @@
     "CJBKK"
    ]
   },
+  "Ostracoda": {
+   "n": 7702,
+   "src": "col",
+   "col": [
+    "62299"
+   ]
+  },
   "Otidiformes": {
    "n": 26,
    "src": "book"
+  },
+  "Palaeacanthocephala": {
+   "n": 884,
+   "src": "col",
+   "col": [
+    "FN"
+   ]
   },
   "Palaeonemertea": {
    "n": 119,
@@ -640,6 +765,13 @@
   "Pelecaniformes": {
    "n": 120,
    "src": "book"
+  },
+  "Petromyzonti": {
+   "n": 49,
+   "src": "col",
+   "col": [
+    "8VJWX"
+   ]
   },
   "Phaethontiformes": {
    "n": 3,
@@ -661,6 +793,13 @@
    "src": "col",
    "col": [
     "5P"
+   ]
+  },
+  "Phylactolaemata": {
+   "n": 65,
+   "src": "col",
+   "col": [
+    "84JNY"
    ]
   },
   "Piciformes": {
@@ -716,6 +855,13 @@
     ]
    ]
   },
+  "Polyplacophora": {
+   "n": 1104,
+   "src": "col",
+   "col": [
+    "7NF4T"
+   ]
+  },
   "Porifera": {
    "n": 9879,
    "src": "col",
@@ -749,6 +895,13 @@
    "n": 16,
    "src": "book"
   },
+  "Pycnogonida": {
+   "n": 1424,
+   "src": "col",
+   "col": [
+    "B8V3Z"
+   ]
+  },
   "Raphidioptera": {
    "n": 253,
    "src": "col",
@@ -759,6 +912,20 @@
   "Rheiformes": {
    "n": 2,
    "src": "book"
+  },
+  "Rhombozoa": {
+   "n": 122,
+   "src": "col",
+   "col": [
+    "B8VFC"
+   ]
+  },
+  "Rhynchonellata": {
+   "n": 376,
+   "src": "col",
+   "col": [
+    "87BSB"
+   ]
   },
   "Rotifera": {
    "n": 3797,
@@ -804,6 +971,13 @@
    "src": "col",
    "col": [
     "43J"
+   ]
+  },
+  "Solenogastres": {
+   "n": 329,
+   "src": "col",
+   "col": [
+    "7NF4W"
    ]
   },
   "Sphenisciformes": {
@@ -861,6 +1035,11 @@
     "L2QHG"
    ]
   },
+  "Thecostraca": {
+   "n": 2176,
+   "src": "worms",
+   "worms": "urn:lsid:marinespecies.org:taxname:22388"
+  },
   "Thysanoptera": {
    "n": 6596,
    "src": "col",
@@ -889,6 +1068,13 @@
   "Trogoniformes": {
    "n": 46,
    "src": "book"
+  },
+  "Uniplacotomia": {
+   "n": 3,
+   "src": "col",
+   "col": [
+    "B8SG2"
+   ]
   },
   "Xenacoelomorpha": {
    "n": 446,

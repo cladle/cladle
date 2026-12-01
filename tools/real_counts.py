@@ -40,13 +40,23 @@ ALIAS = {
     "Monopisthocotyla": [["Monopisthocotylea", "subclass"]],
     "Polyopisthocotyla": [["Polyopisthocotylea", "subclass"]],
 }
+# Catalogue of Life で数えられない群は、ChecklistBank に載る WoRMS（dataset 2011）の同じ分類群の現生の種数を使う。理由も書く
+WORMS_KEY = 2011
+WORMS_SOURCE = ("WoRMS Editorial Board (2026) World Register of Marine Species（2026-11-01 版、ChecklistBank dataset 2011）"
+                "。Catalogue of Life で数えられない群の現生の種数（speciesExtantCount）")
+WORMS = {
+    # Catalogue of Life（COL26.10）では Thecostraca の下に種が入っておらず 0 になる
+    "Thecostraca": "urn:lsid:marinespecies.org:taxname:22388",
+    # Catalogue of Life（COL26.10）には Ichthyostraca が無く、Branchiura も一つに決まらない
+    "Ichthyostraca": "urn:lsid:marinespecies.org:taxname:845958",
+}
 # 鳥の目は、ゲームの目（日本鳥類目録改訂第8版＋世界の44目）に合わせて、Catalogue of Life ではなく
 # 国立科学博物館 特別展「鳥」（2024）図録の図「鳥の目の種数」（文：西海功）の数を使う（tools/archive/hard/bird_extra.py の BOOK と同じ）
 BOOK_SOURCE = "国立科学博物館（2024）特別展「鳥 〜ゲノム解析が解き明かす新しい鳥類の系統〜」図録、図「鳥の目の種数」（文：西海功）"
 
 def bird_book():
     import ast
-    src = open(os.path.join(ROOT, "tools", "hard", "bird_extra.py"), encoding="utf-8").read()
+    src = open(os.path.join(ROOT, "tools", "archive", "hard", "bird_extra.py"), encoding="utf-8").read()
     for node in ast.parse(src).body:
         if isinstance(node, ast.Assign) and getattr(node.targets[0], "id", "") == "BOOK":
             return {sci: n for sci, ja, n, _ in ast.literal_eval(node.value)}
@@ -87,7 +97,8 @@ def trim(data):
     rc = data["meta"]["selection"]["realCounts"]
     have = {c["sci"] for c in data["clades"] if c.get("rank") in rc["ranks"] or c["sci"] in rc.get("groups", [])}
     rc["n"] = {k: v for k, v in rc["n"].items() if k in have}
-    rc["source"] = [x for x in rc["source"] if x != BOOK_SOURCE or any(k.endswith("formes") for k in rc["n"])]
+    rc["source"] = [x for x in rc["source"] if (x != BOOK_SOURCE or any(k.endswith("formes") for k in rc["n"]))
+                    and (x != WORMS_SOURCE or any(k in WORMS for k in rc["n"]))]
     return data
 
 def apply(data, mode, top="linear"):
@@ -167,6 +178,11 @@ def main():
     for sci, rank in sorted(wanted().items()):
         if rank == "order" and sci in book:
             taxa[sci] = {"n": book[sci], "src": "book"}; continue
+        if sci in WORMS:
+            if taxa.get(sci, {}).get("worms") == WORMS[sci]: continue
+            m = get(f"{API}/dataset/{WORMS_KEY}/taxon/{urllib.parse.quote(WORMS[sci], safe='')}/metrics"); time.sleep(0.3)
+            taxa[sci] = {"n": m.get("speciesExtantCount") or 0, "src": "worms", "worms": WORMS[sci]}
+            print(f"{sci}: {taxa[sci]['n']}（WoRMS）", flush=True); continue
         if sci in taxa and taxa[sci].get("src") == "col" and taxa[sci].get("alias") == ALIAS.get(sci): continue
         parts = ALIAS.get(sci, [[sci, rank]])
         n, ids, miss = 0, [], []
@@ -178,7 +194,7 @@ def main():
             print("× Catalogue of Life で一つに決まらない:", sci, miss); continue
         taxa[sci] = {"n": n, "src": "col", "col": ids, **({"alias": ALIAS[sci]} if sci in ALIAS else {})}
         print(f"{sci}: {n}", flush=True)
-    json.dump({"source": {"col": SOURCE, "book": BOOK_SOURCE}, "colKey": COL_KEY, "taxa": dict(sorted(taxa.items()))},
+    json.dump({"source": {"col": SOURCE, "book": BOOK_SOURCE, "worms": WORMS_SOURCE}, "colKey": COL_KEY, "taxa": dict(sorted(taxa.items()))},
               open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(OUT, len(taxa), "群")
 

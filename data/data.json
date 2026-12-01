@@ -47,10 +47,10 @@
    },
    "bucketWeight": "sqrt"
   },
-  "datasetVersion": "0.3.25",
+  "datasetVersion": "0.3.26",
   "next": {
-   "from": "2026-12-01",
-   "file": "data-0.3.26.json"
+   "from": "2026-12-04",
+   "file": "data-0.3.27.json"
   }
  },
  "clades": [
@@ -1970,7 +1970,7 @@
   {
    "id": "thecostraca",
    "parent": "multicrustacea",
-   "ja": "鞘甲類",
+   "ja": "鞘甲綱",
    "sci": "Thecostraca",
    "rank": "クレード",
    "desc": "フジツボやカメノテなど。幼生は泳ぐが、成体の多くは岩などに固着する。近縁の軟甲綱やカイアシ類と違い、幼生の最後の時期にキプリス幼生という二枚貝のような殻をもつ姿になり、頭で物にくっつく。"
@@ -3101,10 +3101,10 @@
   {
    "id": "t_oegopsida",
    "parent": "decapodiformes",
-   "ja": "Oegopsida",
+   "ja": "開眼目",
    "sci": "Oegopsida",
    "rank": "目",
-   "desc": "スルメイカ・ホタルイカ・ソデイカなどを含むイカの目（開眼目）。近縁のヤリイカ科（閉眼目）と違い、目の前に膜（角膜）がなく、眼球が直接海水に触れる。ほとんどが沖合や深海で暮らす。"
+   "desc": "スルメイカ・ホタルイカ・ソデイカなどを含むイカの目。近縁の閉眼目（ヤリイカ科）と違い、目の前に膜（角膜）がなく、眼球が直接海水に触れる。ほとんどが沖合や深海で暮らす。"
   },
   {
    "id": "t_amphilepidida",
@@ -8971,7 +8971,7 @@
   {
    "id": "o_myopsida",
    "parent": "decapodiformes",
-   "ja": "Myopsida",
+   "ja": "閉眼目",
    "sci": "Myopsida",
    "rank": "目",
    "desc": ""
@@ -22690,6 +22690,83 @@
     "ja": "和名は Wikidata の日本語名だけで確認（iNaturalist・標準和名リストでは未確認）"
    },
    "tier": 4
+  },
+  {
+   "id": "hheterodonnasicus",
+   "parent": "f_colubridae",
+   "ja": "セイブシシバナヘビ",
+   "sci": "Heterodon nasicus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "北アメリカにすむヘビ。分布はカナダ南部（アルバータ州・サスカチュワン州・マニトバ州）にまで及ぶ。",
+   "verify": {
+    "ja": "和名は Wikidata・Catalogue of Life の日本語名で確認（標準和名リストなし）"
+   },
+   "tier": 3,
+   "gbif": 5223725
+  },
+  {
+   "id": "hlampropeltiscaliforniae",
+   "parent": "f_colubridae",
+   "ja": "カリフォルニアキングヘビ",
+   "sci": "Lampropeltis californiae",
+   "jaStatus": "standard",
+   "aliases": [
+    "カリフォルニアキングスネーク"
+   ],
+   "fact": "以前は Lampropeltis getula の亜種とされていた。獲物に巻きついて締めつける。",
+   "verify": {
+    "ja": "和名は Wikidata・iNaturalist の日本語名で確認（標準和名リストなし）。飼育での呼び名はカリフォルニアキングスネーク"
+   },
+   "tier": 3,
+   "gbif": 8170369
+  },
+  {
+   "id": "hpantherophisguttatus",
+   "parent": "f_colubridae",
+   "ja": "コーンスネーク",
+   "sci": "Pantherophis guttatus",
+   "jaStatus": "standard",
+   "aliases": [
+    "アカダイショウ"
+   ],
+   "fact": "アメリカ合衆国の南東部を中心に分布するヘビ。",
+   "verify": {
+    "ja": "和名は Wikidata の日本語名のみで確認（標準和名リストなし）。飼育で定着した呼び名"
+   },
+   "tier": 3,
+   "gbif": 2455615,
+   "sciSynonyms": [
+    "Elaphe guttata"
+   ]
+  },
+  {
+   "id": "hpythonregius",
+   "parent": "f_pythonidae",
+   "ja": "ボールニシキヘビ",
+   "sci": "Python regius",
+   "jaStatus": "standard",
+   "aliases": [
+    "ボールパイソン",
+    "ロイヤルパイソン"
+   ],
+   "fact": "西アフリカから中央アフリカにすむニシキヘビ。ペットとして人気があり、飼育下で多くの色変わりが作られている。",
+   "verify": {
+    "ja": "和名は Wikidata・Catalogue of Life の日本語名で確認（標準和名リストなし）。飼育での呼び名はボールパイソン"
+   },
+   "tier": 3,
+   "gbif": 2465380
+  },
+  {
+   "id": "s5004",
+   "parent": "viperidae",
+   "ja": "ツシママムシ",
+   "sci": "Gloydius tsushimaensis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "対馬だけにすむマムシ。",
+   "tier": 2,
+   "gbif": 2444579
   }
  ]
 }
