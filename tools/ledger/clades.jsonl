@@ -2635,7 +2635,7 @@
 {"id": "f_rhizoridae", "parent": "t_bulloidea", "ja": "Rhizoridae", "sci": "Rhizoridae", "rank": "科", "desc": ""}
 {"id": "g_volvulella_rhizoridae", "parent": "f_rhizoridae", "ja": "Volvulella", "sci": "Volvulella", "rank": "属", "desc": ""}
 {"id": "g_sepioteuthis_loliginidae", "parent": "loliginidae", "ja": "Sepioteuthis", "sci": "Sepioteuthis", "rank": "属", "desc": ""}
-{"id": "t_oegopsida", "parent": "decapodiformes", "ja": "Oegopsida", "sci": "Oegopsida", "rank": "目", "desc": "スルメイカ・ホタルイカ・ソデイカなどを含むイカの目（開眼目）。近縁のヤリイカ科（閉眼目）と違い、目の前に膜（角膜）がなく、眼球が直接海水に触れる。ほとんどが沖合や深海で暮らす。", "main": {"order": 361}}
+{"id": "t_oegopsida", "parent": "decapodiformes", "ja": "開眼目", "sci": "Oegopsida", "rank": "目", "desc": "スルメイカ・ホタルイカ・ソデイカなどを含むイカの目。近縁の閉眼目（ヤリイカ科）と違い、目の前に膜（角膜）がなく、眼球が直接海水に触れる。ほとんどが沖合や深海で暮らす。", "main": {"order": 361}}
 {"id": "t_cranchioidea", "parent": "t_oegopsida", "ja": "Cranchioidea", "sci": "Cranchioidea", "rank": "上科", "desc": ""}
 {"id": "f_ommastrephidae", "parent": "t_cranchioidea", "ja": "Ommastrephidae", "sci": "Ommastrephidae", "rank": "科", "desc": "", "main": {"order": 597}}
 {"id": "g_ommastrephes_ommastrephidae", "parent": "f_ommastrephidae", "ja": "Ommastrephes", "sci": "Ommastrephes", "rank": "属", "desc": ""}
@@ -11939,7 +11939,7 @@
 {"id": "o_symbiida", "parent": "cycliophora", "ja": "Symbiida", "sci": "Symbiida", "rank": "目", "desc": "", "main": {"order": 976}}
 {"id": "o_echinorhagata", "parent": "t_cyclorhagida", "ja": "Echinorhagata", "sci": "Echinorhagata", "rank": "目", "desc": "", "main": {"order": 1092}}
 {"id": "o_kentrorhagata", "parent": "t_cyclorhagida", "ja": "Kentrorhagata", "sci": "Kentrorhagata", "rank": "目", "desc": ""}
-{"id": "o_myopsida", "parent": "decapodiformes", "ja": "Myopsida", "sci": "Myopsida", "rank": "目", "desc": "", "main": {"order": 1093}}
+{"id": "o_myopsida", "parent": "decapodiformes", "ja": "閉眼目", "sci": "Myopsida", "rank": "目", "desc": "", "main": {"order": 1093}}
 {"id": "o_bathyteuthida", "parent": "decapodiformes", "ja": "Bathyteuthida", "sci": "Bathyteuthida", "rank": "目", "desc": ""}
 {"id": "o_sepiolida", "parent": "decapodiformes", "ja": "Sepiolida", "sci": "Sepiolida", "rank": "目", "desc": "", "main": {"order": 1094}}
 {"id": "o_sepiida", "parent": "decapodiformes", "ja": "Sepiida", "sci": "Sepiida", "rank": "目", "desc": "", "main": {"order": 1095}}
