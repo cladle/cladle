@@ -3022,7 +3022,7 @@
 {"id": "g_menestho_pyramidellidae", "parent": "f_pyramidellidae", "ja": "Menestho", "sci": "Menestho", "rank": "属", "desc": ""}
 {"id": "t_pilidiophora", "parent": "nemertea", "ja": "Pilidiophora", "sci": "Pilidiophora", "rank": "綱", "desc": "ミドリヒモムシ・リュウキュウヒモムシなどを含むヒモムシの綱。近縁の綱と違い、帽子のような形のピリディウム幼生の時期をもつ。", "main": {"order": 1346}}
 {"id": "t_heteronemertea", "parent": "t_pilidiophora", "ja": "Heteronemertea", "sci": "Heteronemertea", "rank": "目", "desc": "ヒモムシの大部分を含む目（異紐虫目）。長い体をもつ種が多い。姉妹群のHubrechtellidae科と違い、体壁の筋肉が外・中・内の3層になる。", "main": {"order": 375}}
-{"id": "f_lineidae", "parent": "t_heteronemertea", "ja": "Lineidae", "sci": "Lineidae", "rank": "科", "desc": "", "main": {"order": 633}}
+{"id": "f_lineidae", "parent": "t_heteronemertea", "ja": "リネウス科", "sci": "Lineidae", "rank": "科", "desc": "", "main": {"order": 633}}
 {"id": "g_micrura_lineidae", "parent": "f_lineidae", "ja": "Micrura", "sci": "Micrura", "rank": "属", "desc": ""}
 {"id": "t_acotylea", "parent": "polycladida", "ja": "Acotylea", "sci": "Acotylea", "rank": "亜目", "desc": "ヒラムシの亜目。姉妹群のCotyleaと違い、腹側に吸盤をもたない。"}
 {"id": "t_stylochoidea", "parent": "t_acotylea", "ja": "Stylochoidea", "sci": "Stylochoidea", "rank": "上科", "desc": ""}
@@ -12010,7 +12010,7 @@
 {"id": "o_octopoda", "parent": "octopodiformes", "ja": "タコ目", "sci": "Octopoda", "rank": "目", "desc": "", "main": {"order": 1109}}
 {"id": "o_vampyromorpha", "parent": "octopodiformes", "ja": "Vampyromorpha", "sci": "Vampyromorpha", "rank": "目", "desc": "", "main": {"order": 1110}}
 {"id": "c_ostracoda", "parent": "oligostraca", "ja": "貝形虫綱", "sci": "Ostracoda", "rank": "綱", "desc": "", "main": {"order": 1324}}
-{"id": "o_myodocopida", "parent": "c_ostracoda", "ja": "Myodocopida", "sci": "Myodocopida", "rank": "目", "desc": "", "main": {"order": 1111}}
+{"id": "o_myodocopida", "parent": "c_ostracoda", "ja": "ミオドコピダ目", "sci": "Myodocopida", "rank": "目", "desc": "", "main": {"order": 1111}}
 {"id": "c_ichthyostraca", "parent": "oligostraca", "ja": "Ichthyostraca", "sci": "Ichthyostraca", "rank": "綱", "desc": "", "main": {"order": 1325}}
 {"id": "o_arguloida", "parent": "c_ichthyostraca", "ja": "Arguloida", "sci": "Arguloida", "rank": "目", "desc": "", "main": {"order": 1112}}
 {"id": "c_uniplacotomia", "parent": "placozoa", "ja": "Uniplacotomia", "sci": "Uniplacotomia", "rank": "綱", "desc": "", "main": {"order": 1337}}
@@ -12044,7 +12044,7 @@
 {"id": "o_acoela", "parent": "xenacoelomorpha", "ja": "無腸目", "sci": "Acoela", "rank": "目", "desc": "", "main": {"order": 1003}}
 {"id": "o_harpacticoida", "parent": "t_podoplea", "ja": "Harpacticoida", "sci": "Harpacticoida", "rank": "目", "desc": ""}
 {"id": "o_canuelloida", "parent": "t_podoplea", "ja": "Canuelloida", "sci": "Canuelloida", "rank": "目", "desc": ""}
-{"id": "o_siphonostomatoida", "parent": "t_podoplea", "ja": "Siphonostomatoida", "sci": "Siphonostomatoida", "rank": "目", "desc": "", "main": {"order": 1122}}
+{"id": "o_siphonostomatoida", "parent": "t_podoplea", "ja": "シフォノストム目", "sci": "Siphonostomatoida", "rank": "目", "desc": "", "main": {"order": 1122}}
 {"id": "o_cyclopoida", "parent": "t_podoplea", "ja": "Cyclopoida", "sci": "Cyclopoida", "rank": "目", "desc": ""}
 {"id": "f_pomphorhynchidae", "parent": "o_echinorhynchida", "ja": "Pomphorhynchidae", "sci": "Pomphorhynchidae", "rank": "科", "desc": "", "verify": {"sci": "WoRMS では Longicollum は Pomphorhynchus の異名。GBIF は同名の別属と取り違え。科は WoRMS だけで確認"}, "main": {"order": 1004}}
 {"id": "f_sagittariidae", "parent": "o_accipitriformes", "ja": "Sagittariidae", "sci": "Sagittariidae", "rank": "科", "desc": "", "main": {"order": 1005}}
@@ -12138,7 +12138,7 @@
 {"id": "g_mesostoma", "parent": "rhabdocoela", "ja": "Mesostoma", "sci": "Mesostoma", "rank": "属", "desc": ""}
 {"id": "f_aphelenchoididae", "parent": "tylenchina", "ja": "Aphelenchoididae", "sci": "Aphelenchoididae", "rank": "科", "desc": "", "main": {"order": 1080}}
 {"id": "f_meloidogynidae", "parent": "tylenchina", "ja": "Meloidogynidae", "sci": "Meloidogynidae", "rank": "科", "desc": "", "main": {"order": 1081}}
-{"id": "f_convolutidae", "parent": "o_acoela", "ja": "Convolutidae", "sci": "Convolutidae", "rank": "科", "desc": "", "main": {"order": 1082}}
+{"id": "f_convolutidae", "parent": "o_acoela", "ja": "コンボルータ科", "sci": "Convolutidae", "rank": "科", "desc": "", "main": {"order": 1082}}
 {"id": "f_camaenidae", "parent": "t_helicoidei", "ja": "Camaenidae", "sci": "Camaenidae", "rank": "科", "desc": "", "main": {"order": 1083}}
 {"id": "g_ambigolimax_limacidae", "parent": "f_limacidae", "ja": "Ambigolimax", "sci": "Ambigolimax", "rank": "属", "desc": ""}
 {"id": "o_esociformes", "parent": "euteleostei", "ja": "カワカマス目", "sci": "Esociformes", "rank": "目", "desc": "北半球の寒い地域の淡水にすむ。背びれとしりびれが体の後ろの方にあり、水草の間などで待ち伏せして獲物を襲う。カワカマス科とウンブラ科を含む。サケ目に近いとされるが、サケ目と違って脂びれをもたない。", "main": {"order": 1125}}

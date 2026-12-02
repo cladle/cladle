@@ -5276,7 +5276,7 @@
   {
    "id": "f_lineidae",
    "parent": "t_heteronemertea",
-   "ja": "Lineidae",
+   "ja": "リネウス科",
    "sci": "Lineidae",
    "rank": "科",
    "desc": ""
@@ -8880,7 +8880,7 @@
   {
    "id": "f_convolutidae",
    "parent": "o_acoela",
-   "ja": "Convolutidae",
+   "ja": "コンボルータ科",
    "sci": "Convolutidae",
    "rank": "科",
    "desc": ""
@@ -9112,7 +9112,7 @@
   {
    "id": "o_myodocopida",
    "parent": "oligostraca",
-   "ja": "Myodocopida",
+   "ja": "ミオドコピダ目",
    "sci": "Myodocopida",
    "rank": "目",
    "desc": ""
@@ -9200,7 +9200,7 @@
   {
    "id": "o_siphonostomatoida",
    "parent": "multicrustacea",
-   "ja": "Siphonostomatoida",
+   "ja": "シフォノストム目",
    "sci": "Siphonostomatoida",
    "rank": "目",
    "desc": ""
