@@ -3220,7 +3220,7 @@
   {
    "id": "t_carybdeida",
    "parent": "cubozoa",
-   "ja": "Carybdeida",
+   "ja": "アンドンクラゲ目",
    "sci": "Carybdeida",
    "rank": "目",
    "desc": "アンドンクラゲなどの目。近縁のハブクラゲ類（Chirodropida）と違い、傘の四隅から触手が1本ずつ（または1束ずつ）出て、枝分かれしない。"
@@ -3252,7 +3252,7 @@
   {
    "id": "t_ostreida",
    "parent": "bivalvia",
-   "ja": "Ostreida",
+   "ja": "カキ目",
    "sci": "Ostreida",
    "rank": "目",
    "desc": "カキ・アコヤガイ・ハボウキガイなどを含む目。カキ類は片方の殻を岩に固着させ、殻を閉じる筋肉は1つだけになる。近縁のホタテガイの仲間とは、主に殻のつくりと遺伝子の解析で分かれる。"
@@ -3284,7 +3284,7 @@
   {
    "id": "t_capsalidea",
    "parent": "monopisthocotyla",
-   "ja": "Capsalidea",
+   "ja": "ハダムシ目",
    "sci": "Capsalidea",
    "rank": "目",
    "desc": "ハダムシ類の目。魚の体表に付く寄生虫で、ブリなどの養殖で問題になる。近縁のユビガタムシ類と違い、大きな円盤形の付着器をもつ。"
@@ -3316,7 +3316,7 @@
   {
    "id": "t_euphausiacea",
    "parent": "malacostraca",
-   "ja": "Euphausiacea",
+   "ja": "オキアミ目",
    "sci": "Euphausiacea",
    "rank": "目",
    "desc": "オキアミ類の目。近縁のエビ類（十脚目）と違い、えらが甲羅に覆われずに外へ出ており、体に発光器をもつ。ナンキョクオキアミはクジラなどの重要な餌になる。"
@@ -4821,7 +4821,7 @@
   {
    "id": "f_mysidae",
    "parent": "o_mysida",
-   "ja": "Mysidae",
+   "ja": "アミ科",
    "sci": "Mysidae",
    "rank": "科",
    "desc": ""
@@ -4845,7 +4845,7 @@
   {
    "id": "f_chromodorididae",
    "parent": "doridina",
-   "ja": "Chromodorididae",
+   "ja": "イロウミウシ科",
    "sci": "Chromodorididae",
    "rank": "科",
    "desc": ""
@@ -4853,7 +4853,7 @@
   {
    "id": "f_lottiidae",
    "parent": "t_nacellida",
-   "ja": "Lottiidae",
+   "ja": "ユキノカサガイ科",
    "sci": "Lottiidae",
    "rank": "科",
    "desc": ""
@@ -4861,7 +4861,7 @@
   {
    "id": "f_portunidae",
    "parent": "brachyura",
-   "ja": "Portunidae",
+   "ja": "ワタリガニ科",
    "sci": "Portunidae",
    "rank": "科",
    "desc": ""
@@ -4901,7 +4901,7 @@
   {
    "id": "f_ophidiasteridae",
    "parent": "o_valvatida",
-   "ja": "Ophidiasteridae",
+   "ja": "アカヒトデ科",
    "sci": "Ophidiasteridae",
    "rank": "科",
    "desc": ""
@@ -4957,7 +4957,7 @@
   {
    "id": "f_strongylocentrotidae",
    "parent": "o_camarodonta",
-   "ja": "Strongylocentrotidae",
+   "ja": "オオバフンウニ科",
    "sci": "Strongylocentrotidae",
    "rank": "科",
    "desc": ""
@@ -4965,7 +4965,7 @@
   {
    "id": "f_antedonidae",
    "parent": "t_comatulida",
-   "ja": "Antedonidae",
+   "ja": "ヒメウミシダ科",
    "sci": "Antedonidae",
    "rank": "科",
    "desc": ""
@@ -5101,7 +5101,7 @@
   {
    "id": "f_trochidae",
    "parent": "o_trochida",
-   "ja": "Trochidae",
+   "ja": "ニシキウズガイ科",
    "sci": "Trochidae",
    "rank": "科",
    "desc": ""
@@ -5141,7 +5141,7 @@
   {
    "id": "f_serpulidae",
    "parent": "sabellida",
-   "ja": "Serpulidae",
+   "ja": "カンザシゴカイ科",
    "sci": "Serpulidae",
    "rank": "科",
    "desc": ""
@@ -5149,7 +5149,7 @@
   {
    "id": "f_cardiidae",
    "parent": "t_cardiida",
-   "ja": "Cardiidae",
+   "ja": "ザルガイ科",
    "sci": "Cardiidae",
    "rank": "科",
    "desc": ""
@@ -5245,7 +5245,7 @@
   {
    "id": "f_polynoidae",
    "parent": "phyllodocida",
-   "ja": "Polynoidae",
+   "ja": "ウロコムシ科",
    "sci": "Polynoidae",
    "rank": "科",
    "desc": ""
@@ -5325,7 +5325,7 @@
   {
    "id": "f_leucosiidae",
    "parent": "brachyura",
-   "ja": "Leucosiidae",
+   "ja": "コブシガニ科",
    "sci": "Leucosiidae",
    "rank": "科",
    "desc": ""
@@ -5365,7 +5365,7 @@
   {
    "id": "f_capitellidae",
    "parent": "sedentaria",
-   "ja": "Capitellidae",
+   "ja": "イトゴカイ科",
    "sci": "Capitellidae",
    "rank": "科",
    "desc": ""
@@ -5405,7 +5405,7 @@
   {
    "id": "f_pyuridae",
    "parent": "t_stolidobranchia",
-   "ja": "Pyuridae",
+   "ja": "マボヤ科",
    "sci": "Pyuridae",
    "rank": "科",
    "desc": ""
@@ -5429,7 +5429,7 @@
   {
    "id": "f_holothuriidae",
    "parent": "t_holothuriida",
-   "ja": "Holothuriidae",
+   "ja": "クロナマコ科",
    "sci": "Holothuriidae",
    "rank": "科",
    "desc": ""
@@ -5485,7 +5485,7 @@
   {
    "id": "f_echinasteridae",
    "parent": "o_spinulosida",
-   "ja": "Echinasteridae",
+   "ja": "ルソンヒトデ科",
    "sci": "Echinasteridae",
    "rank": "科",
    "desc": ""
@@ -5493,7 +5493,7 @@
   {
    "id": "f_haliotidae",
    "parent": "t_lepetellida",
-   "ja": "Haliotidae",
+   "ja": "ミミガイ科",
    "sci": "Haliotidae",
    "rank": "科",
    "desc": ""
@@ -5661,7 +5661,7 @@
   {
    "id": "f_turbinidae",
    "parent": "o_trochida",
-   "ja": "Turbinidae",
+   "ja": "サザエ科",
    "sci": "Turbinidae",
    "rank": "科",
    "desc": ""
@@ -5749,7 +5749,7 @@
   {
    "id": "f_capsalidae",
    "parent": "t_capsalidea",
-   "ja": "Capsalidae",
+   "ja": "ハダムシ科",
    "sci": "Capsalidae",
    "rank": "科",
    "desc": ""
@@ -5757,7 +5757,7 @@
   {
    "id": "f_sepiolidae",
    "parent": "o_sepiolida",
-   "ja": "Sepiolidae",
+   "ja": "ダンゴイカ科",
    "sci": "Sepiolidae",
    "rank": "科",
    "desc": ""
@@ -5861,7 +5861,7 @@
   {
    "id": "f_euphausiidae",
    "parent": "t_euphausiacea",
-   "ja": "Euphausiidae",
+   "ja": "オキアミ科",
    "sci": "Euphausiidae",
    "rank": "科",
    "desc": ""
@@ -5925,7 +5925,7 @@
   {
    "id": "f_talitridae",
    "parent": "amphipoda",
-   "ja": "Talitridae",
+   "ja": "ハマトビムシ科",
    "sci": "Talitridae",
    "rank": "科",
    "desc": ""
@@ -5973,7 +5973,7 @@
   {
    "id": "f_cionidae",
    "parent": "o_phlebobranchia",
-   "ja": "Cionidae",
+   "ja": "ユウレイボヤ科",
    "sci": "Cionidae",
    "rank": "科",
    "desc": ""
@@ -6293,7 +6293,7 @@
   {
    "id": "f_diogenidae",
    "parent": "anomura",
-   "ja": "Diogenidae",
+   "ja": "ヤドカリ科",
    "sci": "Diogenidae",
    "rank": "科",
    "desc": ""
@@ -6317,7 +6317,7 @@
   {
    "id": "f_palinuridae",
    "parent": "achelata",
-   "ja": "Palinuridae",
+   "ja": "イセエビ科",
    "sci": "Palinuridae",
    "rank": "科",
    "desc": ""
@@ -6325,7 +6325,7 @@
   {
    "id": "f_penaeidae",
    "parent": "dendrobranchiata",
-   "ja": "Penaeidae",
+   "ja": "クルマエビ科",
    "sci": "Penaeidae",
    "rank": "科",
    "desc": ""
@@ -6357,7 +6357,7 @@
   {
    "id": "f_nephropidae",
    "parent": "astacidea",
-   "ja": "Nephropidae",
+   "ja": "アカザエビ科",
    "sci": "Nephropidae",
    "rank": "科",
    "desc": ""
@@ -6413,7 +6413,7 @@
   {
    "id": "f_squillidae",
    "parent": "o_stomatopoda",
-   "ja": "Squillidae",
+   "ja": "シャコ科",
    "sci": "Squillidae",
    "rank": "科",
    "desc": ""
@@ -6421,7 +6421,7 @@
   {
    "id": "f_lithodidae",
    "parent": "anomura",
-   "ja": "Lithodidae",
+   "ja": "タラバガニ科",
    "sci": "Lithodidae",
    "rank": "科",
    "desc": ""
@@ -6525,7 +6525,7 @@
   {
    "id": "f_megascolecidae",
    "parent": "o_crassiclitellata",
-   "ja": "Megascolecidae",
+   "ja": "フトミミズ科",
    "sci": "Megascolecidae",
    "rank": "科",
    "desc": ""
@@ -6549,7 +6549,7 @@
   {
    "id": "f_ptychoderidae",
    "parent": "t_enteropneusta",
-   "ja": "Ptychoderidae",
+   "ja": "ギボシムシ科",
    "sci": "Ptychoderidae",
    "rank": "科",
    "desc": ""
@@ -7877,7 +7877,7 @@
   {
    "id": "o_anostraca",
    "parent": "branchiopoda",
-   "ja": "Anostraca",
+   "ja": "無甲目",
    "sci": "Anostraca",
    "rank": "目",
    "desc": ""
@@ -7885,7 +7885,7 @@
   {
    "id": "o_notostraca",
    "parent": "branchiopoda",
-   "ja": "Notostraca",
+   "ja": "背甲目",
    "sci": "Notostraca",
    "rank": "目",
    "desc": ""
@@ -8077,7 +8077,7 @@
   {
    "id": "o_multivalvulida",
    "parent": "myxozoa",
-   "ja": "Multivalvulida",
+   "ja": "多殻目",
    "sci": "Multivalvulida",
    "rank": "目",
    "desc": ""
@@ -8195,7 +8195,7 @@
   {
    "id": "f_gammaridae",
    "parent": "amphipoda",
-   "ja": "Gammaridae",
+   "ja": "ヨコエビ科",
    "sci": "Gammaridae",
    "rank": "科",
    "desc": ""
@@ -8347,7 +8347,7 @@
   {
    "id": "f_cyrenidae",
    "parent": "t_venerida",
-   "ja": "Cyrenidae",
+   "ja": "シジミ科",
    "sci": "Cyrenidae",
    "rank": "科",
    "desc": ""
@@ -8937,7 +8937,7 @@
   {
    "id": "o_xiphosurida",
    "parent": "euchelicerata",
-   "ja": "Xiphosurida",
+   "ja": "剣尾目",
    "sci": "Xiphosurida",
    "rank": "目",
    "desc": ""
@@ -8985,7 +8985,7 @@
   {
    "id": "o_mysida",
    "parent": "malacostraca",
-   "ja": "Mysida",
+   "ja": "アミ目",
    "sci": "Mysida",
    "rank": "目",
    "desc": ""
@@ -9009,7 +9009,7 @@
   {
    "id": "o_spinulosida",
    "parent": "asteroidea",
-   "ja": "Spinulosida",
+   "ja": "ヒメヒトデ目",
    "sci": "Spinulosida",
    "rank": "目",
    "desc": ""
@@ -9137,7 +9137,7 @@
   {
    "id": "f_styelidae",
    "parent": "t_stolidobranchia",
-   "ja": "Styelidae",
+   "ja": "シロボヤ科",
    "sci": "Styelidae",
    "rank": "科",
    "desc": ""
@@ -9603,7 +9603,7 @@
   {
    "id": "f_phenacolepadidae",
    "parent": "t_cycloneritida",
-   "ja": "Phenacolepadidae",
+   "ja": "ユキスズメガイ科",
    "sci": "Phenacolepadidae",
    "rank": "科",
    "desc": ""
