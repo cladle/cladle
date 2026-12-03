@@ -21,11 +21,11 @@
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
   --bg: #15130f; --surface: #211e17; --ink: #e9e8e7; --muted: #aeaaa3; --line: #454035;
-  --accent: #8dc49f; --accent-soft: #29382e; --hot: #e98e7c; --hot-soft: #402621;
+  --accent: #f2f1ef; --accent-soft: #2d3a2f; --hot: #e98e7c; --hot-soft: #402621;
   --warn: #ffc952; --warn-soft: #453617; color-scheme: dark } }
 :root[data-theme="dark"] {
   --bg: #15130f; --surface: #211e17; --ink: #e9e8e7; --muted: #aeaaa3; --line: #454035;
-  --accent: #8dc49f; --accent-soft: #29382e; --hot: #e98e7c; --hot-soft: #402621;
+  --accent: #f2f1ef; --accent-soft: #2d3a2f; --hot: #e98e7c; --hot-soft: #402621;
   --warn: #ffc952; --warn-soft: #453617; color-scheme: dark }
 
 /* ゲキムズ表示中だけの配色（html に class="hard" が付く）。形はそのまま色だけ深紅系に差し替える */
