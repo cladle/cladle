@@ -4,7 +4,7 @@
 let view = "daily";
 function setView(v) {
   view = v;
-  document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-selected", b.dataset.v === v));
+  document.querySelectorAll("nav button[data-v]").forEach(b => b.setAttribute("aria-selected", b.dataset.v === v));
   document.querySelectorAll(".ico").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === v));
   $("#game").hidden = !(v === "daily" || v === "free"); $("#zukan").hidden = v !== "zukan"; $("#about").hidden = v !== "about"; $("#howto").hidden = v !== "howto"; $("#extra").hidden = v !== "extra";
   if (v === "extra") $("#extraDoc").innerHTML = extraHTML();
@@ -14,7 +14,13 @@ function setView(v) {
 }
 
 function wire() {
-  document.querySelectorAll("nav button, .ico").forEach(b => b.onclick = () => { if (b.dataset.v !== view) { track("tab-" + b.dataset.v); zkSearched = false; } setView(b.dataset.v); });
+  document.querySelectorAll("nav button[data-v], .ico").forEach(b => b.onclick = () => { if (b.dataset.v !== view) { track("tab-" + b.dataset.v); zkSearched = false; } setView(b.dataset.v); });
+  // 見出しの三本線：押すとモードの一覧を開く。一覧の外や項目を押す、Esc で閉じる
+  const hdr = $("header"), mb = $("#menuBtn"), menu = open => { hdr.classList.toggle("open", open); mb.setAttribute("aria-expanded", open); };
+  mb.onclick = e => { e.stopPropagation(); menu(!hdr.classList.contains("open")); };
+  document.addEventListener("click", e => { if (!e.target.closest("#menuBtn")) menu(false); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") menu(false); });
+  $("#navLevel").onclick = () => $("#level").click();
   const inp = $("#guess");
   inp.addEventListener("input", showSugg);
   inp.addEventListener("keydown", e => {
@@ -70,7 +76,7 @@ function prefetchHard() {
 const BUILT = {};
 async function setLevel(lv) {
   if (lv === LEVEL || !DATA.normal) return;
-  const bs = document.querySelectorAll(".level"), off = d => bs.forEach(b => b.disabled = d); off(true);
+  const bs = document.querySelectorAll(".level, #navLevel"), off = d => bs.forEach(b => b.disabled = d); off(true);
   try { DATA[lv] ||= await (lv === "hard" ? prefetchHard() : loadData(LV_FILE[lv])); }
   catch (e) { flash(`${LV_NAME[lv] || "ふつうモード"}のデータを読み込めませんでした（${e.message}）`, true); off(false); return; }
   off(false);
@@ -88,6 +94,7 @@ function applyLevel() {
   const h = HARD();
   $("#level").setAttribute("aria-pressed", h);
   $("#level").hidden = BIG() && !h;  // 番外編で遊んでいる間はゲキムズのボタンを隠す（戻るのは説明の「ふつうモードに戻る」から）
+  $("#navLevel").setAttribute("aria-pressed", h); $("#navLevel").hidden = $("#level").hidden;
   document.documentElement.classList.toggle("hard", h); document.documentElement.classList.toggle("fish", FISH()); document.documentElement.classList.toggle("bird", BIRD()); document.documentElement.classList.toggle("insect", INSECT());
   $("#levelNote").hidden = !BIG();
   if (h) $("#levelNote").innerHTML = `<b>ゲキムズ（試作）</b>：${SP.length.toLocaleString()} 種の動物から出題。同じ属でクリア、そのあと種まで当てられるかに挑戦できます。`;
