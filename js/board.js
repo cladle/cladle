@@ -59,8 +59,6 @@ function render() {
     celebrate = false;
     const r = $("#result .result"), still = matchMedia("(prefers-reduced-motion: reduce)").matches, wait = still ? 0 : treeHTML.animEnd + .6;  // 答えの名前が跳ね終わってから「正解！」と結果を出す
     if (r) { r.classList.add("celebrate"); r.style.animationDelay = wait + "s"; }
-    const msg = exactWin() ? `正解！ ${N[G.target].ja} でした。` : `属まで正解！ 答えは ${N[G.target].ja} でした。`;
-    if (still) flash(msg); else setTimeout(() => { if (G.won) flash(msg); }, wait * 1000);
     // 枝が根元から答えの種まで伸びるのを見られるよう、答えの種を画面の真ん中に持ってくる（スマホはキーボードが閉じるのを待つ）
     setTimeout(() => {
       const a = $(`#board text.tl[data-id="${G.target}"]`); if (!a) return;
@@ -220,8 +218,7 @@ function treeHTML(target, guesses, done, fresh, width, opt = {}) {
     texts += `<text class="nl${on(n.id) ? " on" : ""}${st ? " stop" : ""}${la ? " fade" : ""}"${la} x="${sp.x}" y="${sp.y + 4}" data-id="${n.id}">${esc(N[n.id].ja)}${kin ? `<tspan class="kin" x="${sp.x}" dy="11">${esc(kin)}</tspan>` : ""}</text>`;
   }
   treeHTML.edges = edges; treeHTML.animEnd = animEnd;
-  const tip = !store.get("dk-tip") && !opt.demo ? `<p class="tip">下の名前や図の名前を押すと、その仲間の説明が見られます。</p>` : "";
-  const crumb = `${tip}<div class="crumb"><span class="eyebrow">${done ? "答えの動物までの系統" : "答えの動物が入っている分類群"}</span><div>${path(known).map(x => `<button class="clade-mini${x === known ? " here" : ""}" data-id="${x}">${esc(N[x].ja)}</button>`).join(`<span class="sep">›</span>`)}</div></div>`;
+  const crumb = `<div class="crumb"><div>${path(known).map(x => `<button class="clade-mini${x === known ? " here" : ""}" data-id="${x}">${esc(N[x].ja)}</button>`).join(`<span class="sep">›</span>`)}</div></div>`;
   // 推測したときは、伸びる枝の先に小さな点を付けて、分かれ目から推測した動物まで進める（見る場所の案内）
   let tipDot = "";
   if (G2 && !G2.all && !opt.win && T[G2.id] && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -272,10 +269,10 @@ function rankLine(t) {
 const nb = s => `<span class="nb">${s}</span>`;
 function resultHTML() {
   const t = N[G.target], name = nb(esc(t.ja));
-  const head = G.won ? (exactWin() ? `正解！ ${name}` : `属まで正解！ 答えは ${name} でした`) : `${G.gaveUp ? "降参。 " : ""}答えは ${name} でした`;
+  const head = name;  // 正解・降参などは下の回数の行で言うので、見出しは名前だけ
   const hints = hintCount();
   const ja = t.aliases.filter(a => /[ぁ-んァ-ヶ一-龠]/.test(a)), other = t.aliases.filter(a => !ja.includes(a) && !(t.sciSynonyms || []).includes(a));
-  const rows = [["和名", `${esc(t.ja)}${ja.length ? `<span class="also">（別名：${esc(ja.join("、"))}）</span>` : ""}`],
+  const rows = [ja.length && ["別名", esc(ja.join("、"))],  // 和名は見出しにあるので、表には別名だけ
     ["学名", `<i class="sci">${esc(t.sci)}</i>${t.verify ? ` <span class="badge-v">要確認</span>` : ""}`],
     t.sciSynonyms?.length && ["旧学名", `<i class="sci">${t.sciSynonyms.map(esc).join("、")}</i>`],
     other.length && ["検索語", esc(other.join("、"))],
@@ -285,13 +282,12 @@ function resultHTML() {
     <dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl></div>
     <div class="score"><b>${G.won ? clearN() : "×"}/${MAX}</b><span>${recordText()}${hints ? `、ヒント${hints}回` : ""}</span>${mode === "shared" ? `<span class="from">共有した人：${sharedFrom(G.from)}</span>` : ""}</div>
     <div class="share-row"><button class="btn share-btn" id="copy">結果を共有</button><a class="xpost" id="xpost" href="https://x.com/intent/tweet?text=${encodeURIComponent(shareText())}" target="_blank" rel="noopener">Xでポスト</a></div>
-    ${mode === "daily" ? "" : `<p class="hint">共有したリンクから、相手も同じ動物で遊べます。</p>`}
     <pre class="share" id="shareText" hidden>${esc(shareText())}</pre>
     <div class="blk lookup"><div>${lookupLinks(t)}</div></div>
     ${kinHTML(t)}
     <div class="blk fullpath"><div>${path(t.parent).map(x => `<button class="clade-mini" data-id="${x}">${esc(N[x].ja)}</button>`).join(`<span class="sep">›</span>`)}<span class="sep">›</span><b>${esc(t.ja)}</b></div></div>
     <div class="ends"><button class="btn ghost" id="toZukan">図鑑で見る</button>
-    ${mode === "free" ? `<button class="btn" id="again">次の問題</button>` : `<button class="btn" id="goFree">フリープレイへ</button>`}</div>
+    ${mode === "free" ? "" : `<button class="btn" id="goFree">フリープレイへ</button>`}</div>
     ${mode === "daily" ? statsHTML() : ""}</section>`;
 }
 // 近い仲間：正解のすぐ上で、ほかの収録種がいる節目を紹介する

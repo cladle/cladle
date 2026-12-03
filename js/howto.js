@@ -43,13 +43,12 @@ let demoI = 0, demoTimer = null, demoPrevI = -1, demoEdges = null;
 function howtoHTML() {
   return (HARD() ? hardHowto() : FISH() ? fishHowto() : BIRD() ? birdHowto() : INSECT() ? insectHowto() : "") + `<section><h2>遊び方</h2><ol class="steps">
     <li><b>動物を入れる</b><span>答えの動物との共通の祖先がわかり、系統樹に枝が増えます。</span></li>
-    <li><b>緑の点の中を探す</b><span>答えの動物は緑の点より先にいます。その中の、まだ試していない仲間を入れます。</span></li>
+    <li><b>大きな点の先を探す</b><span>答えの動物は、枝の途中の大きな点より先にいます。その中の、まだ試していない仲間を入れます。</span></li>
     <li><b>${MAX} 回以内に当てる</b><span>${HINT1} 回目と ${HINT2} 回目のあとにヒントが使えます。</span></li></ol>
     <div class="legend"><span><i class="lg-dot"></i>答えの動物がいる範囲</span><span><i class="lg-on"></i>答えへの道</span><span><i class="lg-goal"></i><b>？</b> 答えの動物</span><span>名前を押すと説明</span></div></section>
   <details class="doc-more"><summary>くわしいルール</summary><ul>
     <li>名前はひらがな・カタカナ・学名・別名のどれでも探せます。</li>
     <li>左端が${FISH() ? "脊椎動物" : BIRD() ? "鳥" : INSECT() ? "昆虫" : "動物全体"}の祖先で、右へ行くほど細かい仲間です。右端の番号は入れた順です。</li>
-    <li>「新しい手がかりはありません」は、緑の点より外側の動物を入れたということです。</li>
     <li>1回目のヒントは答えがまだいる枝の名前（灰色の枝にはいません）、2回目は一歩先の節目です。学名だけの節目なら、その中の和名のある種も2つまで例に出します。ヒントを使っても回数は減りません。</li>
     <li>「今日の動物」は日本時間で毎日変わり、誰でも同じ問題です。「フリー」は何度でも遊べます。</li>
     <li>系統樹の節目（分類群）は、すべてクレード（ある祖先とその子孫すべてからなる単系統群）です。魚類や爬虫類のような、子孫の一部を除いたまとまりは使っていません。</li>

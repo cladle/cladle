@@ -47,8 +47,7 @@ function fishAboutHTML() {
     <li>本村浩之．2026．日本産魚類全種目録．これまでに記録された日本産魚類全種の現在の標準和名と学名．Online ver. 42（2026-08-27）．${a("https://www.museum.kagoshima-u.ac.jp/staff/motomura/jaf.html", "鹿児島大学総合研究博物館")}</li>
     <li>魚類の目より上の系統：Betancur-R. et al. (2017) BMC Evol. Biol. 17:162 ／ Near &amp; Thacker (2024) Bull. Peabody Mus. Nat. Hist. 65:3–302</li>
     <li>ふつうモードの種と節目の出典は、ふつうモードのデータ欄を見てください。</li></ul></section>
-  <section><h2>ライセンス・注記</h2><ul>
-    <li>成績はこの端末のブラウザにだけ保存され、送信されません。ふつうモード・ゲキムズとは別に記録します。</li></ul></section>`;
+  <section><h2>成績</h2><p>この端末のブラウザにだけ保存され、送信されません。モードごとに別に記録します。</p></section>`;
 }
 function birdAboutHTML() {
   const world = D.clades.some(c => c.sci === "Opisthocomiformes");
@@ -65,8 +64,7 @@ function birdAboutHTML() {
     ${world ? "<li>目の和名・世界の種数と、目の説明の一部：国立科学博物館ほか（2024）特別展「鳥 ～ゲノム解析が解き明かす新しい鳥類の系統～」（図録の図「鳥の目の種数」〔文：西海功〕と展示の解説パネル）</li>" : ""}
     <li>鳥類の目より上の系統：Jarvis et al. (2014) Science 346:1320–1331 ／ Prum et al. (2015) Nature 526:569–573 ／ Stiller et al. (2024) Nature 629:851–860</li>
     <li>ふつうモードの種と節目の出典は、ふつうモードのデータ欄を見てください。</li></ul></section>
-  <section><h2>ライセンス・注記</h2><ul>
-    <li>成績はこの端末のブラウザにだけ保存され、送信されません。ふつうモード・ゲキムズ・魚編とは別に記録します。</li></ul></section>`;
+  <section><h2>成績</h2><p>この端末のブラウザにだけ保存され、送信されません。モードごとに別に記録します。</p></section>`;
 }
 function insectAboutHTML() {
   const extra = (D.meta.japaneseNameSources || []).some(x => x.startsWith("足した昆虫"));
@@ -84,21 +82,18 @@ function insectAboutHTML() {
     <li>昆虫の目より上の系統：Misof et al. (2014) Science 346:763–767</li>
     ${(D.meta.japaneseNameSources || []).filter(x => x.startsWith("コガネムシ上科")).map(x => `<li>${esc(x)}</li>`).join("")}
     <li>ふつうモードの種と節目の出典は、ふつうモードのデータ欄を見てください。</li></ul></section>
-  <section><h2>ライセンス・注記</h2><ul>
-    <li>成績はこの端末のブラウザにだけ保存され、送信されません。ふつうモード・ゲキムズ・魚編・鳥編とは別に記録します。</li></ul></section>`;
+  <section><h2>成績</h2><p>この端末のブラウザにだけ保存され、送信されません。モードごとに別に記録します。</p></section>`;
 }
 function aboutHTML() {
   if (HARD()) return hardAboutHTML();
   if (FISH()) return fishAboutHTML();
   if (BIRD()) return birdAboutHTML();
   if (INSECT()) return insectAboutHTML();
-  const nv = SP.filter(s => s.verify).length;
-  const a = (u, t) => `<a href="${u}" target="_blank" rel="noopener noreferrer">${t}</a>`;
+    const a = (u, t) => `<a href="${u}" target="_blank" rel="noopener noreferrer">${t}</a>`;
   return `  <section><h2>このゲームについて</h2><ul>
-    <li>作者が動物の系統を学ぶために、AI（Claude）を使って作った個人の試作版です。</li>
-    <li>名前や系統に誤りがあるかもしれません。お気づきの点は ${a("https://github.com/cladle/cladle/issues", "GitHub の Issues")} へお寄せください。</li>
-    <li>ゲームの形は ${a("https://metazooa.com/", "Metazooa")}（Trainwreck Labs）に着想を得ています。</li>
-    <li>収録：${D.clades.filter(c => c.rank === "門").length} 門・${SP.length} 種（うち「要確認」${nv} 種）。系統は分子系統の論文を参考にし、位置が議論中のグループは多分岐で示しています。</li>
+    <li>作者が動物の系統を学ぶために、AI（Claude）を使って作った個人の試作版です。誤りに気づいたら ${a("https://github.com/cladle/cladle/issues", "GitHub の Issues")} へお寄せください。</li>
+    <li>${a("https://metazooa.com/", "Metazooa")}（Trainwreck Labs）に着想を得ています。</li>
+    <li>系統は分子系統の論文にもとづき、位置が議論中のグループは多分岐にしています。</li>
     <li>収録種は作者の気が向いたときに足したり、足さなかったりします。</li></ul></section>
   <section><h2>出典</h2><ul>
     <li>学名：GBIF Secretariat. GBIF Backbone Taxonomy. ${a("https://doi.org/10.15468/39omei", "doi:10.15468/39omei")}（CC BY 4.0）</li>
@@ -108,7 +103,5 @@ function aboutHTML() {
     <li>和名の照合：${a("https://www.wikidata.org/", "Wikidata")}（CC0）、${a("https://www.inaturalist.org/", "iNaturalist")}、GBIF</li>
     <li>系統：${a("https://tree.opentreeoflife.org/", "Open Tree of Life")}、${a("https://www.ncbi.nlm.nih.gov/taxonomy", "NCBI Taxonomy")}、各系統解析の論文</li>
     <li>節目の和名：遠藤広光（高知大学）動物分類体系／長谷川政美『すべての生き物をめぐる100の系統樹』／藤田敏彦（2010）『動物の系統分類と進化』／町田龍一郎ほか 科研費報告（25440201）／吉澤和徳（2016）昆蟲（ニューシリーズ）19(3)。文献で確かめられない節目は学名で表記しています。</li></ul></section>
-  <section><h2>ライセンス・注記</h2><ul>
-    <li>上の情報源のデータを丸ごと収録してはいません。名前は照合した結果を一つずつ記載しています。</li>
-    <li>成績はこの端末のブラウザにだけ保存され、送信されません。ブラウザの履歴やサイトデータを消すと消え、別の端末には引き継がれません。</li></ul></section>`;
+  <section><h2>成績</h2><p>この端末のブラウザにだけ保存され、送信されません。</p></section>`;
 }
