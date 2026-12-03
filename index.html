@@ -27,7 +27,7 @@
 
 <div class="wrap">
   <header>
-    <div class="brand"><button class="menu-btn" id="menuBtn" aria-label="メニュー" aria-expanded="false" aria-controls="tabs"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></button><h1>Cladle<span class="yomi">クレードル</span></h1><button class="ico" id="tab-howto" data-v="howto" aria-pressed="false" aria-label="遊び方" title="遊び方">？</button><button class="ico" id="tab-about" data-v="about" aria-pressed="false" aria-label="データ" title="データ">！</button><button class="level" id="level" aria-pressed="false" title="ゲキムズモード（1万種以上から出題）">ゲキムズ<span class="shisaku">（試作）</span></button></div>
+    <div class="brand"><button class="menu-btn" id="menuBtn" aria-label="メニュー" aria-expanded="false" aria-controls="tabs"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></button><h1><a href="./#normal" id="home" title="ふつうモードの今日の動物へ">Cladle<span class="yomi">クレードル</span></a></h1><button class="ico" id="tab-howto" data-v="howto" aria-pressed="false" aria-label="遊び方" title="遊び方">？</button><button class="ico" id="tab-about" data-v="about" aria-pressed="false" aria-label="データ" title="データ">！</button><button class="level" id="level" aria-pressed="false" title="ゲキムズモード（1万種以上から出題）">ゲキムズ<span class="shisaku">（試作）</span></button></div>
     <nav role="tablist" id="tabs">
       <button role="tab" id="tab-daily" data-v="daily" aria-selected="true">今日の動物</button>
       <button role="tab" id="tab-free" data-v="free" aria-selected="false">フリー</button>
@@ -45,6 +45,7 @@
       <ul class="sugg" id="sugg" role="listbox" hidden></ul>
       <span class="leftpin" id="leftPin" aria-hidden="true"></span>
     </div>
+    <button class="btn next-q" id="nextQ" hidden>次の問題</button>
     <div id="flash" class="flash" hidden></div>
     <div id="hints" class="hints" hidden></div>
     <div id="actions" class="actions"></div>

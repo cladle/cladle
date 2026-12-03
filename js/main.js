@@ -21,12 +21,16 @@ function wire() {
   document.addEventListener("click", e => { if (!e.target.closest("#menuBtn")) menu(false); });
   document.addEventListener("keydown", e => { if (e.key === "Escape") menu(false); });
   $("#navLevel").onclick = () => $("#level").click();
+  // タイトルを押すと、ふつうモードの今日の動物へ戻る
+  $("#home").onclick = e => { e.preventDefault(); menu(false); if (LEVEL !== "normal") { view = "daily"; setLevel("normal"); } else setView("daily"); };
+  $("#nextQ").onclick = () => { store.set(KEY("dk-free"), null); newGame("free"); };
   const inp = $("#guess");
   inp.addEventListener("input", showSugg);
   inp.addEventListener("keydown", e => {
     const u = $("#sugg");
-    if (e.key === "ArrowDown" || e.key === "ArrowUp") { if (!cur.length) return; e.preventDefault();
-      sel = (sel + (e.key === "ArrowDown" ? 1 : -1) + cur.length) % cur.length;
+    const tab = e.key === "Tab" && !u.hidden && cur.length;  // PCでは Tab（戻るは Shift+Tab）でも候補を選べる
+    if (e.key === "ArrowDown" || e.key === "ArrowUp" || tab) { if (!cur.length) return; e.preventDefault();
+      sel = (sel + (e.key === "ArrowDown" || (tab && !e.shiftKey) ? 1 : -1) + cur.length) % cur.length;
       u.querySelectorAll("li").forEach((li, i) => li.setAttribute("aria-selected", i === sel));
       inp.setAttribute("aria-activedescendant", "o" + sel); }
     else if (e.key === "Enter") { if (!e.isComposing && sel >= 0 && cur[sel]) { e.preventDefault(); choose(cur[sel].s.id); } }

@@ -46,6 +46,7 @@ function render() {
   $("#leftPin").textContent = $("#leftLabel").textContent + " " + $("#left").textContent;  // 上の残り回数が隠れたとき、入力欄の右端に出す
   $("#meter").innerHTML = Array.from({ length: hunt ? HUNT : MAX }, (_, i) => `<i class="${i < G.guesses.length - base ? "used" : ""}"></i>`).join("");
   $("#guess").disabled = G.done; $(".inputbox").classList.toggle("pin", !G.done);  // 遊んでいる間だけ入力欄を上に残す
+  const nx = mode === "free" && G.done; $(".inputbox").hidden = nx; $("#nextQ").hidden = !nx;  // フリーで終わったら、入力欄の所を「次の問題」にする
   if (!G.guesses.length) $("#flash").hidden = true;
 
   const h = treeHTML(G.target, G.guesses, G.done, G.fresh, $("#board").clientWidth, { reveal: G.reveal, dim: G.h1 && !G.done, win: celebrate, grow: celebrate || openGrow ? { id: G.target, prev: new Set(), all: true, fast: openGrow && !celebrate } : growId && lastEdges ? { id: growId, prev: lastEdges } : null });
