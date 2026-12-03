@@ -1,8 +1,9 @@
 // 画面の切り替え・ボタンの配線・データの読み込みと起動
 "use strict";
 // ---- 画面切り替え ----
-let view = "daily";
+let view = "daily", backTo = "daily";
 function setView(v) {
+  if ((v === "howto" || v === "about") && view !== "howto" && view !== "about") backTo = view;  // ？と！をもう一度押したときに戻る先
   view = v;
   document.querySelectorAll("nav button[data-v]").forEach(b => b.setAttribute("aria-selected", b.dataset.v === v));
   document.querySelectorAll(".ico").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === v));
@@ -14,19 +15,25 @@ function setView(v) {
 }
 
 function wire() {
-  document.querySelectorAll("nav button[data-v], .ico").forEach(b => b.onclick = () => { if (b.dataset.v !== view) { track("tab-" + b.dataset.v); zkSearched = false; } setView(b.dataset.v); });
+  document.querySelectorAll("nav button[data-v], .ico").forEach(b => b.onclick = () => {
+    if (b.classList.contains("ico") && b.dataset.v === view) { setView(backTo); return; }  // ？・！を開いたままもう一度押すと、元の画面へ
+    if (b.dataset.v !== view) { track("tab-" + b.dataset.v); zkSearched = false; } setView(b.dataset.v); });
   // 見出しの三本線：押すとモードの一覧を開く。一覧の外や項目を押す、Esc で閉じる
   const hdr = $("header"), mb = $("#menuBtn"), menu = open => { hdr.classList.toggle("open", open); mb.setAttribute("aria-expanded", open); };
   mb.onclick = e => { e.stopPropagation(); menu(!hdr.classList.contains("open")); };
   document.addEventListener("click", e => { if (!e.target.closest("#menuBtn")) menu(false); });
   document.addEventListener("keydown", e => { if (e.key === "Escape") menu(false); });
   $("#navLevel").onclick = () => $("#level").click();
+  // タイトルを押すと、ふつうモードの今日の動物へ戻る
+  $("#home").onclick = e => { e.preventDefault(); menu(false); if (LEVEL !== "normal") { view = "daily"; setLevel("normal"); } else setView("daily"); };
+  $("#nextQ").onclick = () => { store.set(KEY("dk-free"), null); newGame("free"); };
   const inp = $("#guess");
   inp.addEventListener("input", showSugg);
   inp.addEventListener("keydown", e => {
     const u = $("#sugg");
-    if (e.key === "ArrowDown" || e.key === "ArrowUp") { if (!cur.length) return; e.preventDefault();
-      sel = (sel + (e.key === "ArrowDown" ? 1 : -1) + cur.length) % cur.length;
+    const tab = e.key === "Tab" && !u.hidden && cur.length;  // PCでは Tab（戻るは Shift+Tab）でも候補を選べる
+    if (e.key === "ArrowDown" || e.key === "ArrowUp" || tab) { if (!cur.length) return; e.preventDefault();
+      sel = (sel + (e.key === "ArrowDown" || (tab && !e.shiftKey) ? 1 : -1) + cur.length) % cur.length;
       u.querySelectorAll("li").forEach((li, i) => li.setAttribute("aria-selected", i === sel));
       inp.setAttribute("aria-activedescendant", "o" + sel); }
     else if (e.key === "Enter") { if (!e.isComposing && sel >= 0 && cur[sel]) { e.preventDefault(); choose(cur[sel].s.id); } }

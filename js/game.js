@@ -90,7 +90,7 @@ function guess(id) {
     const gained = N[L].depth > N[before].depth;
     // ゲキムズ：属が当たったらクリア（種名は伏せたまま。続けて種を当てるか、答えを見るかを選べる）
     if (!G.gAt && sameClear(id, G.target)) { G.gAt = G.guesses.length; track(mode + "-genus"); flash(`同じ属です！ ${G.gAt} 回でクリア。ここから種探しが ${HUNT} 回あります。終えるときは「答えを見る」。`); G.fresh = L; }
-    else flash(`${N[id].ja} と答えの動物の共通祖先は「${N[L].ja}」。` + (gained ? "系統が絞れました。" : "新しい手がかりはありません。"), !gained);
+    else $("#flash").hidden = true;  // どこまで近づいたかは枝で分かるので、文では言わない
     if (G.gAt !== G.guesses.length) G.fresh = gained ? L : null;
     if (G.guesses.length >= limit()) { G.done = true; if (G.gAt) { G.won = true; G.exact = false; } }
   }
