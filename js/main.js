@@ -1,10 +1,14 @@
 // 画面の切り替え・ボタンの配線・データの読み込みと起動
 "use strict";
 // ---- 画面切り替え ----
-let view = "daily", backTo = "daily";
-function setView(v) {
-  if ((v === "howto" || v === "about") && view !== "howto" && view !== "about") backTo = view;  // ？と！をもう一度押したときに戻る先
+let view = "daily", backTo = "daily", navReady = false;
+const VIEW_NAME = { zukan: "図鑑", howto: "遊び方", about: "データ", extra: "番外編" };
+// 画面を切り替えるたびにブラウザの履歴に1つ積む（図鑑の階層の移動は積まない）。スマホの戻る操作で直前の画面へ戻れる
+function setView(v, fromPop) {
+  if (v !== view) backTo = view;  // ×や、？・！をもう一度押したときに戻る先
+  if (navReady && !fromPop && v !== view) try { history.pushState({ v, d: (history.state?.d || 0) + 1 }, ""); } catch (e) {}
   view = v;
+  $("#viewbar").hidden = !VIEW_NAME[v]; $("#viewName").textContent = VIEW_NAME[v] || "";
   document.querySelectorAll("nav button[data-v]").forEach(b => b.setAttribute("aria-selected", b.dataset.v === v));
   document.querySelectorAll(".ico").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === v));
   $("#game").hidden = !(v === "daily" || v === "free"); $("#zukan").hidden = v !== "zukan"; $("#about").hidden = v !== "about"; $("#howto").hidden = v !== "howto"; $("#extra").hidden = v !== "extra";
@@ -16,7 +20,7 @@ function setView(v) {
 
 function wire() {
   document.querySelectorAll("nav button[data-v], .ico").forEach(b => b.onclick = () => {
-    if (b.classList.contains("ico") && b.dataset.v === view) { setView(backTo); return; }  // ？・！を開いたままもう一度押すと、元の画面へ
+    if (b.classList.contains("ico") && b.dataset.v === view) { goBack(); return; }  // ？・！を開いたままもう一度押すと、元の画面へ
     if (b.dataset.v !== view) { track("tab-" + b.dataset.v); zkSearched = false; } setView(b.dataset.v); });
   // 見出しの三本線：押すとモードの一覧を開く。一覧の外や項目を押す、Esc で閉じる
   const hdr = $("header"), mb = $("#menuBtn"), menu = open => { hdr.classList.toggle("open", open); mb.setAttribute("aria-expanded", open); };
@@ -26,7 +30,9 @@ function wire() {
   $("#navLevel").onclick = () => $("#level").click();
   // タイトルを押すと、ふつうモードの今日の動物へ戻る
   $("#home").onclick = e => { e.preventDefault(); menu(false); if (LEVEL !== "normal") { view = "daily"; setLevel("normal"); } else setView("daily"); };
-  $("#nextQ").onclick = () => { store.set(KEY("dk-free"), null); newGame("free"); };
+  $("#nextQ").onclick = () => { if (mode === "free") { store.set(KEY("dk-free"), null); newGame("free"); } else setView("free"); };
+  $("#closeView").onclick = goBack;
+  addEventListener("popstate", e => { const v = e.state?.v || (backTo in VIEW_NAME ? "daily" : backTo); setView(v, true); });
   const inp = $("#guess");
   inp.addEventListener("input", showSugg);
   inp.addEventListener("keydown", e => {
@@ -66,6 +72,8 @@ function wire() {
   const setHdr = () => document.documentElement.style.setProperty("--hdr", $("header").offsetHeight + "px");
   setHdr(); addEventListener("resize", setHdr);
 }
+// ×・戻る：履歴に積んだ画面があればブラウザの戻ると同じ動き、無ければ直前の画面へ
+function goBack() { if (history.state?.d > 0) history.back(); else setView(backTo === view ? "daily" : backTo); }
 async function copyShare() {
   const t = shareText(), b = $("#copy");
   if (navigator.share && matchMedia("(pointer: coarse)").matches) { try { await navigator.share({ text: t }); track(mode + "-share"); return; } catch (e) { if (e.name === "AbortError") return; } }
@@ -141,6 +149,7 @@ loadData().then(async data => {
   const h = location.hash.slice(1).replace(/^(hard|fish|bird|insect)\/?/, "");
   if (h.startsWith("p=")) openShared(h.slice(2));
   else setView(["free", "zukan", "about", "howto", "extra"].includes(h) ? h : "daily");
+  try { history.replaceState({ v: view, d: 0 }, ""); } catch (e) {} navReady = true;
   addEventListener("hashchange", () => { const m = location.hash.match(/^#(?:(hard|fish|bird|insect)\/)?p=(.+)$/); if (m && (m[1] || "normal") === LEVEL) openShared(m[2]); });
 }).catch(err => {
   $("#board").innerHTML = `<p class="empty">データ（data/data.json）を読み込めませんでした（${esc(err.message)}）。index.html と同じ場所の data フォルダに data.json を置き、ページを再読み込みしてください。</p>`;

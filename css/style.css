@@ -347,3 +347,8 @@ header nav .nav-level[aria-pressed="true"] { color: var(--hot); font-weight: 700
 h1 a { color: inherit; text-decoration: none }
 /* フリーで終わったら、入力欄の所に出す「次の問題」 */
 .btn.next-q:not([hidden]) { display: block; width: 100%; min-height: 52px; font-size: 1.05rem; background: var(--accent); color: var(--surface) }
+
+/* 図鑑・遊び方・データ・番外編：見出しの下に画面の名前と、元の画面へ戻る× */
+.viewbar:not([hidden]) { display: flex; align-items: center; justify-content: space-between; padding-top: 4px }
+.viewbar b { font-family: var(--f-sub); font-size: 1rem }
+.close-view { width: 40px; height: 40px; margin-right: -8px; border: 0; background: transparent; color: var(--ink); font-size: 1.5rem; line-height: 1; cursor: pointer }

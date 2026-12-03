@@ -46,7 +46,7 @@ function render() {
   $("#leftPin").textContent = $("#leftLabel").textContent + " " + $("#left").textContent;  // 上の残り回数が隠れたとき、入力欄の右端に出す
   $("#meter").innerHTML = Array.from({ length: hunt ? HUNT : MAX }, (_, i) => `<i class="${i < G.guesses.length - base ? "used" : ""}"></i>`).join("");
   $("#guess").disabled = G.done; $(".inputbox").classList.toggle("pin", !G.done);  // 遊んでいる間だけ入力欄を上に残す
-  const nx = mode === "free" && G.done; $(".inputbox").hidden = nx; $("#nextQ").hidden = !nx;  // フリーで終わったら、入力欄の所を「次の問題」にする
+  $(".inputbox").hidden = G.done; $("#nextQ").hidden = !G.done; $("#nextQ").textContent = mode === "free" ? "次の問題" : "フリープレイへ";  // 終わったら、入力欄の所を次へ進むボタンにする
   if (!G.guesses.length) $("#flash").hidden = true;
 
   const h = treeHTML(G.target, G.guesses, G.done, G.fresh, $("#board").clientWidth, { reveal: G.reveal, dim: G.h1 && !G.done, win: celebrate, grow: celebrate || openGrow ? { id: G.target, prev: new Set(), all: true, fast: openGrow && !celebrate } : growId && lastEdges ? { id: growId, prev: lastEdges } : null });
@@ -287,7 +287,7 @@ function resultHTML() {
     ${kinHTML(t)}
     <div class="blk fullpath"><div>${path(t.parent).map(x => `<button class="clade-mini" data-id="${x}">${esc(N[x].ja)}</button>`).join(`<span class="sep">›</span>`)}<span class="sep">›</span><b>${esc(t.ja)}</b></div></div>
     <div class="ends"><button class="btn ghost" id="toZukan">図鑑で見る</button>
-    ${mode === "free" ? "" : `<button class="btn" id="goFree">フリープレイへ</button>`}</div>
+</div>
     ${mode === "daily" ? statsHTML() : ""}</section>`;
 }
 // 近い仲間：正解のすぐ上で、ほかの収録種がいる節目を紹介する
