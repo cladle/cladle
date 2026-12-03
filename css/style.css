@@ -348,7 +348,15 @@ h1 a { color: inherit; text-decoration: none }
 /* フリーで終わったら、入力欄の所に出す「次の問題」 */
 .btn.next-q:not([hidden]) { display: block; width: 100%; min-height: 52px; font-size: 1.05rem; background: var(--accent); color: var(--surface) }
 
-/* 図鑑・遊び方・データ・番外編：見出しの下に画面の名前と、元の画面へ戻る× */
-.viewbar:not([hidden]) { display: flex; align-items: center; justify-content: space-between; padding-top: 4px }
-.viewbar b { font-family: var(--f-sub); font-size: 1rem }
-.close-view { width: 40px; height: 40px; margin-right: -8px; border: 0; background: transparent; color: var(--ink); font-size: 1.5rem; line-height: 1; cursor: pointer }
+/* 図鑑・遊び方・データ・番外編：ゲームの上に下から出る板。上の帯に画面の名前と「閉じる」 */
+.panel-scrim { z-index: 14; top: calc(env(safe-area-inset-top, 0px) + var(--hdr, 56px)) }
+.panel { position: fixed; left: 0; right: 0; bottom: 0; top: calc(env(safe-area-inset-top, 0px) + var(--hdr, 56px)); z-index: 15; background: var(--bg); border-top: 1px solid var(--ink);
+  overflow-y: auto; overscroll-behavior: contain; padding: 0 max(16px, env(safe-area-inset-right, 0px)) calc(24px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)) }
+.panel > * { max-width: 560px; margin-inline: auto }
+.panel-bar { position: sticky; top: 0; z-index: 5; height: 52px; display: flex; align-items: center; justify-content: space-between; background: var(--bg); border-bottom: 1px solid var(--line) }
+.panel-bar b { font-family: var(--f-sub); font-size: 1.05rem }
+.panel-bar .close { margin: 0 }
+.panel .zukan-tools { top: 52px }
+body.panel-open { overflow: hidden }
+body.panel-open header { z-index: 16 }  /* 板の上でも見出しのメニューと？・！を使えるように */
+@media (prefers-reduced-motion: no-preference) { .panel:not([hidden]) { animation: panelUp .22s ease-out } @keyframes panelUp { from { transform: translateY(32px); opacity: 0 } } }

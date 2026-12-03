@@ -35,7 +35,6 @@
       <button role="tab" id="tab-extra" data-v="extra" aria-selected="false">番外編</button>
       <button class="nav-level" id="navLevel" aria-pressed="false">ゲキムズ（試作）</button>
     </nav>
-    <div class="viewbar" id="viewbar" hidden><b id="viewName"></b><button class="close-view" id="closeView" aria-label="閉じて元の画面へ">×</button></div>
   </header>
 
   <main id="game">
@@ -54,6 +53,10 @@
     <div id="result"></div>
   </main>
 
+  <!-- 図鑑・遊び方・データ・番外編は、ゲームの上に下から出る板で開く -->
+  <div class="scrim panel-scrim" id="panelScrim" hidden></div>
+  <div class="panel" id="panel" role="dialog" aria-labelledby="viewName" hidden>
+  <div class="panel-bar"><b id="viewName"></b><button class="btn ghost close" id="closeView">閉じる</button></div>
   <main id="zukan" hidden>
     <div class="zukan-tools">
       <input id="zkq" name="dk-zukan" type="search" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="図鑑を検索（和名・学名）" aria-label="図鑑を検索">
@@ -80,6 +83,7 @@
   <main id="about" hidden>
     <div class="doc" id="doc"></div>
   </main>
+  </div>
 
 </div>
 

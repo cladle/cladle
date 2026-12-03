@@ -8,14 +8,15 @@ function setView(v, fromPop) {
   if (v !== view) backTo = view;  // ×や、？・！をもう一度押したときに戻る先
   if (navReady && !fromPop && v !== view) try { history.pushState({ v, d: (history.state?.d || 0) + 1 }, ""); } catch (e) {}
   view = v;
-  $("#viewbar").hidden = !VIEW_NAME[v]; $("#viewName").textContent = VIEW_NAME[v] || "";
+  const over = !!VIEW_NAME[v];  // 板で開く画面か
+  $("#panel").hidden = $("#panelScrim").hidden = !over; $("#viewName").textContent = VIEW_NAME[v] || ""; document.body.classList.toggle("panel-open", over);
   document.querySelectorAll("nav button[data-v]").forEach(b => b.setAttribute("aria-selected", b.dataset.v === v));
   document.querySelectorAll(".ico").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === v));
-  $("#game").hidden = !(v === "daily" || v === "free"); $("#zukan").hidden = v !== "zukan"; $("#about").hidden = v !== "about"; $("#howto").hidden = v !== "howto"; $("#extra").hidden = v !== "extra";
+  $("#game").hidden = false; $("#zukan").hidden = v !== "zukan"; $("#about").hidden = v !== "about"; $("#howto").hidden = v !== "howto"; $("#extra").hidden = v !== "extra";  // 板を開いている間も、下にゲームを残す
   if (v === "extra") $("#extraDoc").innerHTML = extraHTML();
   demoStop(); if (v === "howto") demoPlay();
-  if (v === "daily" || v === "free") { if (mode !== v || !G) newGame(v); }
-  window.scrollTo(0, 0);
+  if (v === "daily" || v === "free") { if (mode !== v || !G) newGame(v); window.scrollTo(0, 0); }
+  else { if (!G) newGame("daily"); $("#panel").scrollTop = 0; }
 }
 
 function wire() {
@@ -31,7 +32,7 @@ function wire() {
   // タイトルを押すと、ふつうモードの今日の動物へ戻る
   $("#home").onclick = e => { e.preventDefault(); menu(false); if (LEVEL !== "normal") { view = "daily"; setLevel("normal"); } else setView("daily"); };
   $("#nextQ").onclick = () => { if (mode === "free") { store.set(KEY("dk-free"), null); newGame("free"); } else setView("free"); };
-  $("#closeView").onclick = goBack;
+  $("#closeView").onclick = $("#panelScrim").onclick = goBack;
   addEventListener("popstate", e => { const v = e.state?.v || (backTo in VIEW_NAME ? "daily" : backTo); setView(v, true); });
   const inp = $("#guess");
   inp.addEventListener("input", showSugg);
