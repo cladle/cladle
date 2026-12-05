@@ -47,11 +47,7 @@
    },
    "bucketWeight": "sqrt"
   },
-  "datasetVersion": "0.3.26",
-  "next": {
-   "from": "2026-12-04",
-   "file": "data-0.3.27.json"
-  }
+  "datasetVersion": "0.3.27"
  },
  "clades": [
   {
@@ -154,7 +150,7 @@
    "parent": "cnidaria",
    "ja": "ミクソゾア",
    "sci": "Myxozoa",
-   "rank": "クレード",
+   "rank": "綱",
    "desc": "魚などに寄生する顕微鏡サイズの刺胞動物。かつては原生生物とされていた。近縁の花虫綱やクラゲ亜門と違い、数個の細胞にまで体が小さくなり、刺胞に似た極嚢で宿主にとりつく。遺伝子の解析で刺胞動物と分かった。"
   },
   {
@@ -1199,14 +1195,6 @@
    "desc": "サンマ・トビウオ・ダツと、メダカ科をまとめた目。近縁のトウゴロウイワシ目・カダヤシ目と違い、喉の奥の下側の咽頭骨が左右くっついて1枚になる。"
   },
   {
-   "id": "scombridae",
-   "parent": "scombriformes",
-   "ja": "サバ科",
-   "sci": "Scombridae",
-   "rank": "科",
-   "desc": "マグロ・カツオ・サバなど、速く泳ぐ外洋性の魚。"
-  },
-  {
    "id": "tetraodontiformes",
    "parent": "percomorpha",
    "ja": "フグ目",
@@ -1374,14 +1362,6 @@
    "sci": "Serpentes",
    "rank": "亜目",
    "desc": "ヘビ。トカゲ類の系統の中から生じ、脚を失った単系統群。そのため「トカゲ」は側系統群になる。ヘビの姉妹群がどのトカゲの群（オオトカゲ類・イグアナ類など）かは、まだ定まっていない。近縁のトカゲ類と違い、まぶたも外耳もなく、左右の下あごが離れて動くので大きな獲物を丸のみできる。"
-  },
-  {
-   "id": "viperidae",
-   "parent": "colubroidea",
-   "ja": "クサリヘビ科",
-   "sci": "Viperidae",
-   "rank": "科",
-   "desc": "長い毒牙を折りたたんでもつヘビ。マムシ類は目と鼻の間に赤外線を感じるピット器官をもつ。"
   },
   {
    "id": "testudines",
@@ -1706,7 +1686,7 @@
   },
   {
    "id": "rhabditida",
-   "parent": "nematoda",
+   "parent": "c_chromadorea",
    "ja": "桿線虫目",
    "sci": "Rhabditida",
    "rank": "目",
@@ -1969,7 +1949,7 @@
    "parent": "multicrustacea",
    "ja": "鞘甲綱",
    "sci": "Thecostraca",
-   "rank": "クレード",
+   "rank": "綱",
    "desc": "フジツボやカメノテなど。幼生は泳ぐが、成体の多くは岩などに固着する。近縁の軟甲綱やカイアシ類と違い、幼生の最後の時期にキプリス幼生という二枚貝のような殻をもつ姿になり、頭で物にくっつく。"
   },
   {
@@ -2315,25 +2295,6 @@
    "sci": "Calappidae",
    "rank": "科",
    "desc": "はさみで顔を隠すような姿勢をとるカニ。"
-  },
-  {
-   "id": "acheilognathidae",
-   "parent": "cypriniformes",
-   "ja": "タナゴ科",
-   "sci": "Acheilognathidae",
-   "rank": "科",
-   "desc": "生きた二枚貝の中に卵を産みつける小型のコイ類。"
-  },
-  {
-   "id": "oxudercidae",
-   "parent": "gobiiformes",
-   "ja": "オクスデルクス科",
-   "sci": "Oxudercidae",
-   "rank": "科",
-   "desc": "マハゼ・ムツゴロウ・ヨシノボリ類など。日本産魚類全種目録では、従来のハゼ科からこの科が分けられている。",
-   "verify": {
-    "placement": "ハゼ科に含める分類体系もある（日本産魚類全種目録に従う）"
-   }
   },
   {
    "id": "heteroptera",
@@ -2785,7 +2746,7 @@
   },
   {
    "id": "o_myxiniformes",
-   "parent": "cyclostomata",
+   "parent": "c_myxini",
    "ja": "ヌタウナギ目",
    "sci": "Myxiniformes",
    "rank": "目",
@@ -2793,7 +2754,7 @@
   },
   {
    "id": "o_petromyzontiformes",
-   "parent": "cyclostomata",
+   "parent": "c_petromyzonti",
    "ja": "ヤツメウナギ目",
    "sci": "Petromyzontiformes",
    "rank": "目",
@@ -3073,7 +3034,7 @@
   },
   {
    "id": "t_chitonida",
-   "parent": "aculifera",
+   "parent": "c_polyplacophora",
    "ja": "Chitonida",
    "sci": "Chitonida",
    "rank": "目",
@@ -3161,7 +3122,7 @@
   },
   {
    "id": "t_cheilostomatida",
-   "parent": "bryozoa",
+   "parent": "t_gymnolaemata",
    "ja": "唇口目",
    "sci": "Cheilostomatida",
    "rank": "目",
@@ -3210,7 +3171,7 @@
   },
   {
    "id": "t_heteronemertea",
-   "parent": "nemertea",
+   "parent": "t_pilidiophora",
    "ja": "Heteronemertea",
    "sci": "Heteronemertea",
    "rank": "目",
@@ -3250,7 +3211,7 @@
   },
   {
    "id": "t_copelata",
-   "parent": "tunicata",
+   "parent": "c_appendicularia",
    "ja": "Copelata",
    "sci": "Copelata",
    "rank": "目",
@@ -3338,7 +3299,7 @@
   },
   {
    "id": "t_dentaliida",
-   "parent": "conchifera",
+   "parent": "t_scaphopoda",
    "ja": "Dentaliida",
    "sci": "Dentaliida",
    "rank": "目",
@@ -3370,7 +3331,7 @@
   },
   {
    "id": "t_lingulida",
-   "parent": "brachiopoda",
+   "parent": "c_lingulata",
    "ja": "Lingulida",
    "sci": "Lingulida",
    "rank": "目",
@@ -3402,7 +3363,7 @@
   },
   {
    "id": "t_phragmophora",
-   "parent": "chaetognatha",
+   "parent": "t_sagittoidea",
    "ja": "膜筋目",
    "sci": "Phragmophora",
    "rank": "目",
@@ -3457,14 +3418,6 @@
    "desc": "足の指に木の葉のような弁足をもつ潜水の得意な水鳥。フラミンゴ目に近縁。世界に約23種。姉妹群のフラミンゴ目と違い、水に潜って魚などを捕らえ、陸ではほとんど歩けない。"
   },
   {
-   "id": "t_phaethontiformes",
-   "parent": "neoaves",
-   "ja": "ネッタイチョウ目",
-   "sci": "Phaethontiformes",
-   "rank": "目",
-   "desc": "熱帯の海にすむ白い海鳥。中央の尾羽が細長く伸びる。世界に3種。見た目は海鳥のAequornithesに似るが別の系統で、遺伝子の解析ではジャノメドリ・カグー（Eurypygiformes）に近いとされる。"
-  },
-  {
    "id": "t_ciconiiformes",
    "parent": "aequornithes",
    "ja": "コウノトリ目",
@@ -3511,14 +3464,6 @@
    "sci": "Caprimulgiformes",
    "rank": "目",
    "desc": "ヨタカ類。夜や夕方に飛びながら虫を捕らえる。口が大きく、枝や地面の色にまぎれる羽色をもつ。世界に約97種。近縁のアマツバメ目と違い夜に活動し、近縁のタチヨタカ・ガマグチヨタカとは遺伝子の解析で分かれる。"
-  },
-  {
-   "id": "o_pterocliformes",
-   "parent": "columbimorphae",
-   "ja": "サケイ目",
-   "sci": "Pterocliformes",
-   "rank": "目",
-   "desc": "サケイ類。アフリカからアジアの乾燥地にすむ。腹の羽に水をしみこませて、ひなに運ぶ。世界に約16種。近縁のハト目と違い、木に止まらず地上だけで暮らし、ひなは生まれてすぐ歩き出す。"
   },
   {
    "id": "o_accipitriformes",
@@ -6107,7 +6052,7 @@
   },
   {
    "id": "f_branchiostomatidae",
-   "parent": "chordata",
+   "parent": "c_leptocardii",
    "ja": "Branchiostomatidae",
    "sci": "Branchiostomatidae",
    "rank": "科",
@@ -6171,7 +6116,7 @@
   },
   {
    "id": "f_epimeniidae",
-   "parent": "aculifera",
+   "parent": "c_solenogastres",
    "ja": "Epimeniidae",
    "sci": "Epimeniidae",
    "rank": "科",
@@ -6603,7 +6548,7 @@
   },
   {
    "id": "f_ptychoderidae",
-   "parent": "hemichordata",
+   "parent": "t_enteropneusta",
    "ja": "ギボシムシ科",
    "sci": "Ptychoderidae",
    "rank": "科",
@@ -6726,14 +6671,6 @@
    "parent": "procellariiformes",
    "ja": "ミズナギドリ科",
    "sci": "Procellariidae",
-   "rank": "科",
-   "desc": ""
-  },
-  {
-   "id": "f_phaethontidae",
-   "parent": "t_phaethontiformes",
-   "ja": "ネッタイチョウ科",
-   "sci": "Phaethontidae",
    "rank": "科",
    "desc": ""
   },
@@ -7099,7 +7036,7 @@
   },
   {
    "id": "f_acrididae",
-   "parent": "orthoptera",
+   "parent": "t_caelifera",
    "ja": "バッタ科",
    "sci": "Acrididae",
    "rank": "科",
@@ -7147,7 +7084,7 @@
   },
   {
    "id": "f_gryllidae",
-   "parent": "orthoptera",
+   "parent": "t_ensifera",
    "ja": "コオロギ科",
    "sci": "Gryllidae",
    "rank": "科",
@@ -7155,7 +7092,7 @@
   },
   {
    "id": "f_tettigoniidae",
-   "parent": "orthoptera",
+   "parent": "t_ensifera",
    "ja": "キリギリス科",
    "sci": "Tettigoniidae",
    "rank": "科",
@@ -7187,7 +7124,7 @@
   },
   {
    "id": "f_pyrgomorphidae",
-   "parent": "orthoptera",
+   "parent": "t_caelifera",
    "ja": "オンブバッタ科",
    "sci": "Pyrgomorphidae",
    "rank": "科",
@@ -7214,14 +7151,6 @@
    "parent": "o_caprimulgiformes",
    "ja": "ヨタカ科",
    "sci": "Caprimulgidae",
-   "rank": "科",
-   "desc": ""
-  },
-  {
-   "id": "f_pteroclidae",
-   "parent": "o_pterocliformes",
-   "ja": "サケイ科",
-   "sci": "Pteroclidae",
    "rank": "科",
    "desc": ""
   },
@@ -7379,7 +7308,7 @@
   },
   {
    "id": "f_gryllotalpidae",
-   "parent": "orthoptera",
+   "parent": "t_ensifera",
    "ja": "ケラ科",
    "sci": "Gryllotalpidae",
    "rank": "科",
@@ -7467,7 +7396,7 @@
   },
   {
    "id": "f_oecanthidae",
-   "parent": "orthoptera",
+   "parent": "t_ensifera",
    "ja": "カンタン科",
    "sci": "Oecanthidae",
    "rank": "科",
@@ -7507,7 +7436,7 @@
   },
   {
    "id": "f_phalangopsidae",
-   "parent": "orthoptera",
+   "parent": "t_ensifera",
    "ja": "スズムシ科",
    "sci": "Phalangopsidae",
    "rank": "科",
@@ -7547,7 +7476,7 @@
   },
   {
    "id": "f_rhaphidophoridae",
-   "parent": "orthoptera",
+   "parent": "t_ensifera",
    "ja": "カマドウマ科",
    "sci": "Rhaphidophoridae",
    "rank": "科",
@@ -7931,7 +7860,7 @@
   },
   {
    "id": "o_echinorhynchida",
-   "parent": "acanthocephala",
+   "parent": "c_palaeacanthocephala",
    "ja": "Echinorhynchida",
    "sci": "Echinorhynchida",
    "rank": "目",
@@ -7939,7 +7868,7 @@
   },
   {
    "id": "o_terebratulida",
-   "parent": "brachiopoda",
+   "parent": "c_rhynchonellata",
    "ja": "Terebratulida",
    "sci": "Terebratulida",
    "rank": "目",
@@ -7963,7 +7892,7 @@
   },
   {
    "id": "o_plumatellida",
-   "parent": "bryozoa",
+   "parent": "c_phylactolaemata",
    "ja": "Plumatellida",
    "sci": "Plumatellida",
    "rank": "目",
@@ -8019,7 +7948,7 @@
   },
   {
    "id": "o_symbiida",
-   "parent": "cycliophora",
+   "parent": "c_eucycliophora",
    "ja": "Symbiida",
    "sci": "Symbiida",
    "rank": "目",
@@ -8051,7 +7980,7 @@
   },
   {
    "id": "o_ceratodontiformes",
-   "parent": "rhipidistia",
+   "parent": "dipnoi",
    "ja": "Ceratodontiformes",
    "sci": "Ceratodontiformes",
    "rank": "目",
@@ -8163,7 +8092,7 @@
   },
   {
    "id": "o_gordioidea",
-   "parent": "nematomorpha",
+   "parent": "c_gordioida",
    "ja": "Gordioidea",
    "sci": "Gordioidea",
    "rank": "目",
@@ -8174,7 +8103,7 @@
   },
   {
    "id": "o_trichoplacea",
-   "parent": "placozoa",
+   "parent": "c_uniplacotomia",
    "ja": "Trichoplacea",
    "sci": "Trichoplacea",
    "rank": "目",
@@ -8190,7 +8119,7 @@
   },
   {
    "id": "o_coelacanthiformes",
-   "parent": "sarcopterygii",
+   "parent": "c_actinistia",
    "ja": "Coelacanthiformes",
    "sci": "Coelacanthiformes",
    "rank": "目",
@@ -8198,7 +8127,7 @@
   },
   {
    "id": "o_parachela",
-   "parent": "tardigrada",
+   "parent": "c_eutardigrada",
    "ja": "ヨリヅメ目",
    "sci": "Parachela",
    "rank": "目",
@@ -8206,7 +8135,7 @@
   },
   {
    "id": "o_apochela",
-   "parent": "tardigrada",
+   "parent": "c_eutardigrada",
    "ja": "ハナレヅメ目",
    "sci": "Apochela",
    "rank": "目",
@@ -8425,7 +8354,7 @@
   },
   {
    "id": "f_dicyemidae",
-   "parent": "dicyemida",
+   "parent": "c_rhombozoa",
    "ja": "Dicyemidae",
    "sci": "Dicyemidae",
    "rank": "科",
@@ -8567,7 +8496,7 @@
   },
   {
    "id": "f_sphenodontidae",
-   "parent": "lepidosauria",
+   "parent": "o_rhynchocephalia",
    "ja": "Sphenodontidae",
    "sci": "Sphenodontidae",
    "rank": "科",
@@ -8935,7 +8864,7 @@
   },
   {
    "id": "o_pantopoda",
-   "parent": "chelicerata",
+   "parent": "c_pycnogonida",
    "ja": "皆脚目",
    "sci": "Pantopoda",
    "rank": "目",
@@ -8951,7 +8880,7 @@
   },
   {
    "id": "o_beroida",
-   "parent": "ctenophora",
+   "parent": "c_nuda",
    "ja": "ウリクラゲ目",
    "sci": "Beroida",
    "rank": "目",
@@ -8959,7 +8888,7 @@
   },
   {
    "id": "o_echinorhagata",
-   "parent": "kinorhyncha",
+   "parent": "t_cyclorhagida",
    "ja": "Echinorhagata",
    "sci": "Echinorhagata",
    "rank": "目",
@@ -9111,7 +9040,7 @@
   },
   {
    "id": "o_myodocopida",
-   "parent": "oligostraca",
+   "parent": "c_ostracoda",
    "ja": "ミオドコピダ目",
    "sci": "Myodocopida",
    "rank": "目",
@@ -9119,7 +9048,7 @@
   },
   {
    "id": "o_arguloida",
-   "parent": "oligostraca",
+   "parent": "c_ichthyostraca",
    "ja": "Arguloida",
    "sci": "Arguloida",
    "rank": "目",
@@ -9159,7 +9088,7 @@
   },
   {
    "id": "o_salpida",
-   "parent": "tunicata",
+   "parent": "t_thaliacea",
    "ja": "サルパ目",
    "sci": "Salpida",
    "rank": "目",
@@ -9167,7 +9096,7 @@
   },
   {
    "id": "o_pyrosomatida",
-   "parent": "tunicata",
+   "parent": "t_thaliacea",
    "ja": "Pyrosomatida",
    "sci": "Pyrosomatida",
    "rank": "目",
@@ -9199,7 +9128,7 @@
   },
   {
    "id": "o_siphonostomatoida",
-   "parent": "multicrustacea",
+   "parent": "c_copepoda",
    "ja": "シフォノストム目",
    "sci": "Siphonostomatoida",
    "rank": "目",
@@ -9449,7 +9378,7 @@
    "parent": "hexapoda",
    "ja": "Collembola",
    "sci": "Collembola",
-   "rank": "クレード",
+   "rank": "綱",
    "desc": ""
   },
   {
@@ -9458,6 +9387,929 @@
    "ja": "Rhabditina",
    "sci": "Rhabditina",
    "rank": "亜目",
+   "desc": ""
+  },
+  {
+   "id": "t_ensifera",
+   "parent": "orthoptera",
+   "ja": "キリギリス亜目",
+   "sci": "Ensifera",
+   "rank": "亜目",
+   "desc": "キリギリス・コオロギ・カマドウマ・ケラなどの亜目。近縁のバッタの仲間と違い、触角が体より長く、鳴く種は前翅をこすり合わせて鳴き、音を聞く耳（鼓膜）は前脚にある。"
+  },
+  {
+   "id": "f_mogoplistidae",
+   "parent": "t_ensifera",
+   "ja": "カネタタキ科",
+   "sci": "Mogoplistidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "t_caelifera",
+   "parent": "orthoptera",
+   "ja": "バッタ亜目",
+   "sci": "Caelifera",
+   "rank": "亜目",
+   "desc": ""
+  },
+  {
+   "id": "f_tetrigidae",
+   "parent": "t_caelifera",
+   "ja": "ヒシバッタ科",
+   "sci": "Tetrigidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_tridactylidae",
+   "parent": "t_caelifera",
+   "ja": "ノミバッタ科",
+   "sci": "Tridactylidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_trigonidiidae",
+   "parent": "t_ensifera",
+   "ja": "ヒバリモドキ科",
+   "sci": "Trigonidiidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "t_mantophasmatodea",
+   "parent": "polyneoptera",
+   "ja": "カカトアルキ目",
+   "sci": "Mantophasmatodea",
+   "rank": "目",
+   "desc": "カカトアルキ（マントファスマ）の目。アフリカ南部・東部にすむ、翅のない肉食の昆虫。歩くとき脚の先を持ち上げ、かかとで歩くように見える。2002年に新しい目として記載された。ガロアムシ目に近いとされる。",
+   "verify": {
+    "placement": "ガロアムシ目と近いこと（Notoptera）はCoLの分類と日本語版ウィキペディアによる。総説・論文の本文では未照合"
+   }
+  },
+  {
+   "id": "f_gryllacrididae",
+   "parent": "t_ensifera",
+   "ja": "コロギス科",
+   "sci": "Gryllacrididae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_fringillidae",
+   "parent": "passeriformes",
+   "ja": "アトリ科",
+   "sci": "Fringillidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_estrildidae",
+   "parent": "passeriformes",
+   "ja": "カエデチョウ科",
+   "sci": "Estrildidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_cinclidae",
+   "parent": "passeriformes",
+   "ja": "カワガラス科",
+   "sci": "Cinclidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_sittidae",
+   "parent": "passeriformes",
+   "ja": "ゴジュウカラ科",
+   "sci": "Sittidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_motacillidae",
+   "parent": "passeriformes",
+   "ja": "セキレイ科",
+   "sci": "Motacillidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_leiothrichidae",
+   "parent": "passeriformes",
+   "ja": "ソウシチョウ科",
+   "sci": "Leiothrichidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_turdidae",
+   "parent": "passeriformes",
+   "ja": "ツグミ科",
+   "sci": "Turdidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_alaudidae",
+   "parent": "passeriformes",
+   "ja": "ヒバリ科",
+   "sci": "Alaudidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_emberizidae",
+   "parent": "passeriformes",
+   "ja": "ホオジロ科",
+   "sci": "Emberizidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_phylloscopidae",
+   "parent": "passeriformes",
+   "ja": "ムシクイ科",
+   "sci": "Phylloscopidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_acrocephalidae",
+   "parent": "passeriformes",
+   "ja": "ヨシキリ科",
+   "sci": "Acrocephalidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_bombycillidae",
+   "parent": "passeriformes",
+   "ja": "レンジャク科",
+   "sci": "Bombycillidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_pandionidae",
+   "parent": "o_accipitriformes",
+   "ja": "ミサゴ科",
+   "sci": "Pandionidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_scolopacidae",
+   "parent": "charadriiformes",
+   "ja": "シギ科",
+   "sci": "Scolopacidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_pelecanidae",
+   "parent": "pelecaniformes",
+   "ja": "ペリカン科",
+   "sci": "Pelecanidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_gerreidae",
+   "parent": "acanthuriformes",
+   "ja": "クロサギ科",
+   "sci": "Gerreidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_callionymidae",
+   "parent": "syngnathiformes",
+   "ja": "ネズッポ科",
+   "sci": "Callionymidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_haematopodidae",
+   "parent": "charadriiformes",
+   "ja": "ミヤコドリ科",
+   "sci": "Haematopodidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_phenacolepadidae",
+   "parent": "t_cycloneritida",
+   "ja": "ユキスズメガイ科",
+   "sci": "Phenacolepadidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_oriolidae",
+   "parent": "passeriformes",
+   "ja": "コウライウグイス科",
+   "sci": "Oriolidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_pteriidae",
+   "parent": "t_ostreida",
+   "ja": "ウグイスガイ科",
+   "sci": "Pteriidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "t_cycloneritida",
+   "parent": "gastropoda",
+   "ja": "Cycloneritida",
+   "sci": "Cycloneritida",
+   "rank": "目",
+   "desc": "アマオブネガイ・ヤマキサゴなどを含む目。石灰質のふたをもち、殻の内側の仕切りを溶かして中を広く使う。ほかの巻貝の群より先に分かれた古い系統で、海から川や陸にまで進出した。"
+  },
+  {
+   "id": "f_acheilognathidae",
+   "parent": "cypriniformes",
+   "ja": "タナゴ科",
+   "sci": "Acheilognathidae",
+   "rank": "科",
+   "desc": "生きた二枚貝の中に卵を産みつける小型のコイ類。"
+  },
+  {
+   "id": "f_oxudercidae",
+   "parent": "gobiiformes",
+   "ja": "オクスデルクス科",
+   "sci": "Oxudercidae",
+   "rank": "科",
+   "desc": "マハゼ・ムツゴロウ・ヨシノボリ類など。日本産魚類全種目録では、従来のハゼ科からこの科が分けられている。"
+  },
+  {
+   "id": "f_scombridae",
+   "parent": "scombriformes",
+   "ja": "サバ科",
+   "sci": "Scombridae",
+   "rank": "科",
+   "desc": "マグロ・カツオ・サバなど、速く泳ぐ外洋性の魚。"
+  },
+  {
+   "id": "f_neozoarcidae",
+   "parent": "perciformes",
+   "ja": "カズナギ科",
+   "sci": "Neozoarcidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_pipidae",
+   "parent": "anura",
+   "ja": "ピパ科",
+   "sci": "Pipidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_viperidae",
+   "parent": "colubroidea",
+   "ja": "クサリヘビ科",
+   "sci": "Viperidae",
+   "rank": "科",
+   "desc": "長い毒牙を折りたたんでもつヘビ。マムシ類は目と鼻の間に赤外線を感じるピット器官をもつ。"
+  },
+  {
+   "id": "f_terebellidae",
+   "parent": "o_terebellida",
+   "ja": "Terebellidae",
+   "sci": "Terebellidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_didemnidae",
+   "parent": "t_aplousobranchia",
+   "ja": "Didemnidae",
+   "sci": "Didemnidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_ophiotrichidae",
+   "parent": "t_amphilepidida",
+   "ja": "Ophiotrichidae",
+   "sci": "Ophiotrichidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_arminidae",
+   "parent": "cladobranchia",
+   "ja": "Arminidae",
+   "sci": "Arminidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_ischnochitonidae",
+   "parent": "t_chitonida",
+   "ja": "Ischnochitonidae",
+   "sci": "Ischnochitonidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_sphaeromatidae",
+   "parent": "isopoda",
+   "ja": "Sphaeromatidae",
+   "sci": "Sphaeromatidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_fissurellidae",
+   "parent": "t_lepetellida",
+   "ja": "Fissurellidae",
+   "sci": "Fissurellidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_sclerodactylidae",
+   "parent": "t_dendrochirotida",
+   "ja": "Sclerodactylidae",
+   "sci": "Sclerodactylidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_epialtidae",
+   "parent": "brachyura",
+   "ja": "Epialtidae",
+   "sci": "Epialtidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_stylochidae",
+   "parent": "polycladida",
+   "ja": "Stylochidae",
+   "sci": "Stylochidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_nassariidae",
+   "parent": "t_neogastropoda",
+   "ja": "Nassariidae",
+   "sci": "Nassariidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_campanulariidae",
+   "parent": "t_leptothecata",
+   "ja": "Campanulariidae",
+   "sci": "Campanulariidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_nephtyidae",
+   "parent": "phyllodocida",
+   "ja": "Nephtyidae",
+   "sci": "Nephtyidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_hubrechtellidae",
+   "parent": "o_hubrechtiiformes",
+   "ja": "Hubrechtellidae",
+   "sci": "Hubrechtellidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_idoteidae",
+   "parent": "isopoda",
+   "ja": "Idoteidae",
+   "sci": "Idoteidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_strombidae",
+   "parent": "o_littorinimorpha",
+   "ja": "Strombidae",
+   "sci": "Strombidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_chalinidae",
+   "parent": "t_haplosclerida",
+   "ja": "Chalinidae",
+   "sci": "Chalinidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_oweniidae",
+   "parent": "annelida",
+   "ja": "Oweniidae",
+   "sci": "Oweniidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_aplustridae",
+   "parent": "heterobranchia",
+   "ja": "Aplustridae",
+   "sci": "Aplustridae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_sagittidae",
+   "parent": "t_aphragmophora",
+   "ja": "Sagittidae",
+   "sci": "Sagittidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_mopaliidae",
+   "parent": "t_chitonida",
+   "ja": "Mopaliidae",
+   "sci": "Mopaliidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_abylidae",
+   "parent": "t_siphonophorae",
+   "ja": "Abylidae",
+   "sci": "Abylidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_callioplanidae",
+   "parent": "polycladida",
+   "ja": "Callioplanidae",
+   "sci": "Callioplanidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_acanthochitonidae",
+   "parent": "t_chitonida",
+   "ja": "Acanthochitonidae",
+   "sci": "Acanthochitonidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_chondrosiidae",
+   "parent": "o_chondrosiida",
+   "ja": "Chondrosiidae",
+   "sci": "Chondrosiidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_thoridae",
+   "parent": "caridea",
+   "ja": "Thoridae",
+   "sci": "Thoridae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_limacidae",
+   "parent": "stylommatophora",
+   "ja": "Limacidae",
+   "sci": "Limacidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_tenebrionidae",
+   "parent": "coleoptera",
+   "ja": "ゴミムシダマシ科",
+   "sci": "Tenebrionidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_callorhinchidae",
+   "parent": "o_chimaeriformes",
+   "ja": "Callorhinchidae",
+   "sci": "Callorhinchidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_hypsibiidae",
+   "parent": "o_parachela",
+   "ja": "Hypsibiidae",
+   "sci": "Hypsibiidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_stomolophidae",
+   "parent": "t_rhizostomeae",
+   "ja": "Stomolophidae",
+   "sci": "Stomolophidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_bothrioplanidae",
+   "parent": "o_bothrioplanida",
+   "ja": "Bothrioplanidae",
+   "sci": "Bothrioplanidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_polyxenidae",
+   "parent": "o_polyxenida",
+   "ja": "Polyxenidae",
+   "sci": "Polyxenidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_isotomidae",
+   "parent": "o_entomobryomorpha",
+   "ja": "Isotomidae",
+   "sci": "Isotomidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_oligacanthorhynchidae",
+   "parent": "o_oligacanthorhynchida",
+   "ja": "Oligacanthorhynchidae",
+   "sci": "Oligacanthorhynchidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_trichostrongylidae",
+   "parent": "rhabditina",
+   "ja": "Trichostrongylidae",
+   "sci": "Trichostrongylidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_trichuridae",
+   "parent": "o_trichinellida",
+   "ja": "Trichuridae",
+   "sci": "Trichuridae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "f_mantophasmatidae",
+   "parent": "t_mantophasmatodea",
+   "ja": "カカトアルキ科",
+   "sci": "Mantophasmatidae",
+   "rank": "科",
+   "desc": ""
+  },
+  {
+   "id": "dipnoi",
+   "parent": "rhipidistia",
+   "ja": "ハイギョ類",
+   "sci": "Dipnoi",
+   "rank": "綱",
+   "desc": "肺魚の仲間。オーストラリア・南米・アフリカの淡水に住む。近縁の四肢動物と同じく肺で空気を吸って呼吸でき、魚の中で四肢動物にいちばん近い系統。"
+  },
+  {
+   "id": "c_polyplacophora",
+   "parent": "aculifera",
+   "ja": "多板綱",
+   "sci": "Polyplacophora",
+   "rank": "綱",
+   "desc": ""
+  },
+  {
+   "id": "c_solenogastres",
+   "parent": "aculifera",
+   "ja": "溝腹綱",
+   "sci": "Solenogastres",
+   "rank": "綱",
+   "desc": ""
+  },
+  {
+   "id": "c_myxini",
+   "parent": "cyclostomata",
+   "ja": "Myxini",
+   "sci": "Myxini",
+   "rank": "綱",
+   "desc": ""
+  },
+  {
+   "id": "c_petromyzonti",
+   "parent": "cyclostomata",
+   "ja": "Petromyzonti",
+   "sci": "Petromyzonti",
+   "rank": "綱",
+   "desc": ""
+  },
+  {
+   "id": "c_leptocardii",
+   "parent": "chordata",
+   "ja": "頭索綱",
+   "sci": "Leptocardii",
+   "rank": "綱",
+   "desc": ""
+  },
+  {
+   "id": "c_actinistia",
+   "parent": "sarcopterygii",
+   "ja": "Actinistia",
+   "sci": "Actinistia",
+   "rank": "綱",
+   "desc": ""
+  },
+  {
+   "id": "c_appendicularia",
+   "parent": "tunicata",
+   "ja": "オタマボヤ綱",
+   "sci": "Appendicularia",
+   "rank": "綱",
+   "desc": ""
+  },
+  {
+   "id": "c_pycnogonida",
+   "parent": "chelicerata",
+   "ja": "ウミグモ綱",
+   "sci": "Pycnogonida",
+   "rank": "綱",
+   "desc": ""
+  },
+  {
+   "id": "c_ostracoda",
+   "parent": "oligostraca",
+   "ja": "貝形虫綱",
+   "sci": "Ostracoda",
+   "rank": "綱",
+   "desc": ""
+  },
+  {
+   "id": "c_ichthyostraca",
+   "parent": "oligostraca",
+   "ja": "Ichthyostraca",
+   "sci": "Ichthyostraca",
+   "rank": "綱",
+   "desc": ""
+  },
+  {
+   "id": "c_copepoda",
+   "parent": "multicrustacea",
+   "ja": "カイアシ綱",
+   "sci": "Copepoda",
+   "rank": "綱",
+   "desc": ""
+  },
+  {
+   "id": "c_chromadorea",
+   "parent": "nematoda",
+   "ja": "Chromadorea",
+   "sci": "Chromadorea",
+   "rank": "綱",
+   "desc": ""
+  },
+  {
+   "id": "c_gordioida",
+   "parent": "nematomorpha",
+   "ja": "Gordioida",
+   "sci": "Gordioida",
+   "rank": "綱",
+   "desc": ""
+  },
+  {
+   "id": "c_eutardigrada",
+   "parent": "tardigrada",
+   "ja": "真クマムシ綱",
+   "sci": "Eutardigrada",
+   "rank": "綱",
+   "desc": ""
+  },
+  {
+   "id": "c_palaeacanthocephala",
+   "parent": "acanthocephala",
+   "ja": "古鉤頭虫綱",
+   "sci": "Palaeacanthocephala",
+   "rank": "綱",
+   "desc": ""
+  },
+  {
+   "id": "c_archiacanthocephala",
+   "parent": "acanthocephala",
+   "ja": "Archiacanthocephala",
+   "sci": "Archiacanthocephala",
+   "rank": "綱",
+   "desc": ""
+  },
+  {
+   "id": "c_eucycliophora",
+   "parent": "cycliophora",
+   "ja": "Eucycliophora",
+   "sci": "Eucycliophora",
+   "rank": "綱",
+   "desc": ""
+  },
+  {
+   "id": "c_lingulata",
+   "parent": "brachiopoda",
+   "ja": "舌殻綱",
+   "sci": "Lingulata",
+   "rank": "綱",
+   "desc": ""
+  },
+  {
+   "id": "c_rhynchonellata",
+   "parent": "brachiopoda",
+   "ja": "Rhynchonellata",
+   "sci": "Rhynchonellata",
+   "rank": "綱",
+   "desc": ""
+  },
+  {
+   "id": "c_phylactolaemata",
+   "parent": "bryozoa",
+   "ja": "被口綱",
+   "sci": "Phylactolaemata",
+   "rank": "綱",
+   "desc": ""
+  },
+  {
+   "id": "c_nuda",
+   "parent": "ctenophora",
+   "ja": "無触手綱",
+   "sci": "Nuda",
+   "rank": "綱",
+   "desc": ""
+  },
+  {
+   "id": "c_uniplacotomia",
+   "parent": "placozoa",
+   "ja": "Uniplacotomia",
+   "sci": "Uniplacotomia",
+   "rank": "綱",
+   "desc": ""
+  },
+  {
+   "id": "c_rhombozoa",
+   "parent": "dicyemida",
+   "ja": "Rhombozoa",
+   "sci": "Rhombozoa",
+   "rank": "綱",
+   "desc": ""
+  },
+  {
+   "id": "o_chondrosiida",
+   "parent": "demospongiae",
+   "ja": "Chondrosiida",
+   "sci": "Chondrosiida",
+   "rank": "目",
+   "desc": ""
+  },
+  {
+   "id": "o_hubrechtiiformes",
+   "parent": "t_pilidiophora",
+   "ja": "Hubrechtiiformes",
+   "sci": "Hubrechtiiformes",
+   "rank": "目",
+   "desc": ""
+  },
+  {
+   "id": "o_rhynchocephalia",
+   "parent": "lepidosauria",
+   "ja": "ムカシトカゲ目",
+   "sci": "Rhynchocephalia",
+   "rank": "目",
+   "desc": ""
+  },
+  {
+   "id": "t_sagittoidea",
+   "parent": "chaetognatha",
+   "ja": "Sagittoidea",
+   "sci": "Sagittoidea",
+   "rank": "綱",
+   "desc": "現生のヤムシ（毛顎動物）をすべて含む綱。化石だけが知られる群と区別するための名前で、毛顎動物の中に、比べられるほかの現生の群は無い。"
+  },
+  {
+   "id": "t_aphragmophora",
+   "parent": "t_sagittoidea",
+   "ja": "Aphragmophora",
+   "sci": "Aphragmophora",
+   "rank": "目",
+   "desc": "ヤムシ（Sagittidae など）を含む目。沖合の海中を漂う種がほとんど。姉妹群のPhragmophoraと違い、体の中に横向きの筋肉（横筋）をもたない。"
+  },
+  {
+   "id": "t_gymnolaemata",
+   "parent": "bryozoa",
+   "ja": "Gymnolaemata",
+   "sci": "Gymnolaemata",
+   "rank": "綱",
+   "desc": "海産のコケムシの大部分を含む綱（裸喉類）。触手冠が円形に並び、多くは石灰質の骨格をもつ。淡水のコケムシ（Pectinatella など、触手冠が馬蹄形）や、管状の個虫をもつ円口類（Lichenoporidae など）とは別の系統。"
+  },
+  {
+   "id": "t_dendrochirotida",
+   "parent": "holothuroidea",
+   "ja": "Dendrochirotida",
+   "sci": "Dendrochirotida",
+   "rank": "目",
+   "desc": "キンコ・グミなどの目（樹手目）。近縁の目と違い、口のまわりに枝分かれした触手を広げ、水中の粒をとらえて食べる。"
+  },
+  {
+   "id": "t_pilidiophora",
+   "parent": "nemertea",
+   "ja": "Pilidiophora",
+   "sci": "Pilidiophora",
+   "rank": "綱",
+   "desc": "ミドリヒモムシ・リュウキュウヒモムシなどを含むヒモムシの綱。近縁の綱と違い、帽子のような形のピリディウム幼生の時期をもつ。"
+  },
+  {
+   "id": "t_thaliacea",
+   "parent": "tunicata",
+   "ja": "Thaliacea",
+   "sci": "Thaliacea",
+   "rank": "綱",
+   "desc": "サルパ・ヒカリボヤ・ウミタルの綱。近縁のホヤ類と違い、一生を海中に漂って暮らし、体の前から取りこんだ水を後ろへ噴き出して進む。"
+  },
+  {
+   "id": "t_haplosclerida",
+   "parent": "demospongiae",
+   "ja": "Haplosclerida",
+   "sci": "Haplosclerida",
+   "rank": "目",
+   "desc": "カワナシカイメン・ヤワクダカイメンなどの目。近縁の目と違い、単純な針形の骨片が網目のように組み合わさった骨格をもつ。"
+  },
+  {
+   "id": "t_scaphopoda",
+   "parent": "conchifera",
+   "ja": "Scaphopoda",
+   "sci": "Scaphopoda",
+   "rank": "綱",
+   "desc": "ツノガイ類の綱。ゾウの牙のような、両端が開いた管状の殻をもつ。ほかの貝類と違い、頭の近くから出る細い触手（頭糸）で砂の中の小さな生き物を捕らえる。"
+  },
+  {
+   "id": "t_cyclorhagida",
+   "parent": "kinorhyncha",
+   "ja": "Cyclorhagida",
+   "sci": "Cyclorhagida",
+   "rank": "綱",
+   "desc": "ヒゲトゲカワ・コガネトゲカワなどを含むトゲカワの綱。姉妹群のAllomalorhagidaとは、頭の後ろの首の板のつくりなどで分かれる。"
+  },
+  {
+   "id": "t_enteropneusta",
+   "parent": "hemichordata",
+   "ja": "Enteropneusta",
+   "sci": "Enteropneusta",
+   "rank": "綱",
+   "desc": "ギボシムシ類の綱。近縁のフサカツギ類（翼鰓類）が小さな群体で管に住むのに対し、単独で砂泥に潜って暮らすミミズのような体をもつ。"
+  },
+  {
+   "id": "o_bothrioplanida",
+   "parent": "platyhelminthes",
+   "ja": "Bothrioplanida",
+   "sci": "Bothrioplanida",
+   "rank": "目",
+   "desc": ""
+  },
+  {
+   "id": "o_polyxenida",
+   "parent": "diplopoda",
+   "ja": "Polyxenida",
+   "sci": "Polyxenida",
+   "rank": "目",
+   "desc": ""
+  },
+  {
+   "id": "o_entomobryomorpha",
+   "parent": "collembola",
+   "ja": "Entomobryomorpha",
+   "sci": "Entomobryomorpha",
+   "rank": "目",
+   "desc": ""
+  },
+  {
+   "id": "o_oligacanthorhynchida",
+   "parent": "c_archiacanthocephala",
+   "ja": "Oligacanthorhynchida",
+   "sci": "Oligacanthorhynchida",
+   "rank": "目",
    "desc": ""
   }
  ],
@@ -9690,7 +10542,7 @@
    "sci": "Ophioplocus japonicus",
    "jaStatus": "standard",
    "aliases": [],
-   "fact": "クモヒトデは細い腕をくねらせて素早く動く。",
+   "fact": "幼生は餌を食べずに育ち、受精から6日ほど（25℃）で小さなクモヒトデになる。",
    "verify": {
     "ja": "標準和名と学名の対応を要確認"
    },
@@ -9723,7 +10575,7 @@
    "aliases": [
     "アカナマコ"
    ],
-   "fact": "ナマコはウニの仲間で、骨片が皮膚の中に散らばっている。",
+   "fact": "水温が高くなる夏には、動きを止めて餌も食べない「夏眠」をする。",
    "tier": 1,
    "gbif": 2279100,
    "groups": [
@@ -9923,7 +10775,7 @@
   },
   {
    "id": "kuromaguro",
-   "parent": "scombridae",
+   "parent": "f_scombridae",
    "ja": "クロマグロ",
    "sci": "Thunnus orientalis",
    "jaStatus": "standard",
@@ -10070,7 +10922,7 @@
    "aliases": [
     "サバンナゾウ"
    ],
-   "fact": "アフリカ獣類の一員で、ハイラックスやジュゴンと近縁。",
+   "fact": "現存する最大の陸上動物。大きな耳に血を通わせ、あおいで体の熱を逃がす。",
    "tier": 1,
    "gbif": 2435350
   },
@@ -10522,7 +11374,7 @@
    "sci": "Liocheles australasiae",
    "jaStatus": "standard",
    "aliases": [],
-   "fact": "日本に分布するサソリの一種。毒は弱い。",
+   "fact": "雄のいない集団があり、雌だけで子を産む（単為生殖）。西表島の雌は飼育下で7年のあいだに5世代を重ねた。毒は弱い。",
    "tier": 2,
    "gbif": 4656272,
    "groups": [
@@ -10568,7 +11420,7 @@
    "sci": "Oxidus gracilis",
    "jaStatus": "standard",
    "aliases": [],
-   "fact": "ヤスデは体節ごとに2対の脚をもつ。",
+   "fact": "刺激すると、青酸（シアン化水素）のもとになるマンデロニトリルを主な成分とする液を出して身を守る。",
    "tier": 3,
    "gbif": 1017419,
    "groups": [
@@ -10708,7 +11560,7 @@
    "sci": "Podura aquatica",
    "jaStatus": "standard",
    "aliases": [],
-   "fact": "トビムシは腹部の跳躍器で跳ねる。昆虫ではない六脚類。",
+   "fact": "池などの水面に浮かんで暮らす。体の表面が水をはじくので、水にぬれずに水面を跳ねる。",
    "verify": {
     "ja": "標準和名の確認が必要"
    },
@@ -10837,7 +11689,7 @@
    "sci": "Coccinella septempunctata",
    "jaStatus": "standard",
    "aliases": [],
-   "fact": "アブラムシを食べる。",
+   "fact": "つかまれると脚の関節から、アルカロイド（コクシネリン）を含む液を出して身を守る。",
    "tier": 1,
    "gbif": 4990191,
    "groups": [
@@ -11017,7 +11869,7 @@
    "sci": "Todarodes pacificus",
    "jaStatus": "standard",
    "aliases": [],
-   "fact": "日本近海を回遊する。",
+   "fact": "寿命は約1年で、産卵すると一生を終える。",
    "tier": 1,
    "gbif": 2290498,
    "groups": [
@@ -11698,7 +12550,7 @@
   },
   {
    "id": "katsuo",
-   "parent": "scombridae",
+   "parent": "f_scombridae",
    "ja": "カツオ",
    "sci": "Katsuwonus pelamis",
    "jaStatus": "standard",
@@ -11761,7 +12613,7 @@
   },
   {
    "id": "mahaze",
-   "parent": "oxudercidae",
+   "parent": "f_oxudercidae",
    "ja": "マハゼ",
    "sci": "Acanthogobius flavimanus",
    "jaStatus": "standard",
@@ -11933,7 +12785,7 @@
    "sci": "Phoca largha",
    "jaStatus": "standard",
    "aliases": [],
-   "fact": "アザラシは食肉目のイヌ型亜目で、クマやイタチに近い。冬に流氷の上で子を産む。",
+   "fact": "冬から春に流氷の上で、白い産毛の子を産む。子は乳離れするまで氷の上で過ごす。",
    "tier": 1,
    "gbif": 2434791,
    "groups": [
@@ -12020,7 +12872,7 @@
   },
   {
    "id": "habu",
-   "parent": "viperidae",
+   "parent": "f_viperidae",
    "ja": "ハブ",
    "sci": "Protobothrops flavoviridis",
    "jaStatus": "standard",
@@ -12034,7 +12886,7 @@
   },
   {
    "id": "nihonmamushi",
-   "parent": "viperidae",
+   "parent": "f_viperidae",
    "ja": "ニホンマムシ",
    "sci": "Gloydius blomhoffii",
    "jaStatus": "standard",
@@ -12085,7 +12937,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "日本で家禽化された鳥。うずら卵の殻の模様は個体ごとに違う。",
-   "tier": 2,
+   "tier": 1,
    "gbif": 2474162
   },
   {
@@ -12658,7 +13510,7 @@
    "sci": "Ctenocephalides felis",
    "jaStatus": "standard",
    "aliases": [],
-   "fact": "ノミは翅を失ったシリアゲムシの仲間。体長の100倍近くも跳ぶ。",
+   "fact": "世界中に広く分布する、ごくふつうなノミ。バルトネラなどの病原体を運ぶ。",
    "tier": 3,
    "gbif": 1419472,
    "groups": [
@@ -13640,7 +14492,7 @@
   },
   {
    "id": "masaba",
-   "parent": "scombridae",
+   "parent": "f_scombridae",
    "ja": "マサバ",
    "sci": "Scomber japonicus",
    "jaStatus": "standard",
@@ -13651,7 +14503,7 @@
   },
   {
    "id": "sawara",
-   "parent": "scombridae",
+   "parent": "f_scombridae",
    "ja": "サワラ",
    "sci": "Scomberomorus niphonius",
    "jaStatus": "standard",
@@ -13662,7 +14514,7 @@
   },
   {
    "id": "kihada",
-   "parent": "scombridae",
+   "parent": "f_scombridae",
    "ja": "キハダ",
    "sci": "Thunnus albacares",
    "jaStatus": "standard",
@@ -13827,7 +14679,7 @@
    "sci": "Pongo pygmaeus",
    "jaStatus": "common",
    "aliases": [],
-   "fact": "樹上で暮らす大型類人猿。",
+   "fact": "子を1頭ずつ長く育て、次の出産まで平均7.6年あく（オランウータン全体の値）。哺乳類で最も長い部類。",
    "tier": 1,
    "gbif": 5219532
   },
@@ -14247,7 +15099,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "日本アルプスなどの高山にすむ。冬は白い羽に生え変わる。",
-   "tier": 2,
+   "tier": 1,
    "gbif": 5227679
   },
   {
@@ -14258,7 +15110,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "日本固有種。雄は長い尾をもつ。魚のヤマドリとは別の生き物。",
-   "tier": 3,
+   "tier": 4,
    "gbif": 2473484
   },
   {
@@ -15720,7 +16572,7 @@
   },
   {
    "id": "mutsugorou",
-   "parent": "oxudercidae",
+   "parent": "f_oxudercidae",
    "ja": "ムツゴロウ",
    "sci": "Boleophthalmus pectinirostris",
    "jaStatus": "standard",
@@ -16439,7 +17291,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "草原にすむ大型の鳥。飛べる鳥の中では最も重い部類。",
-   "tier": 4
+   "tier": 2
   },
   {
    "id": "hototogisu",
@@ -16449,17 +17301,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "ウグイスの巣に托卵する。「特許許可局」と聞きなされる声で鳴く。",
-   "tier": 3
-  },
-  {
-   "id": "sakei",
-   "parent": "f_pteroclidae",
-   "ja": "サケイ",
-   "sci": "Syrrhaptes paradoxus",
-   "jaStatus": "standard",
-   "aliases": [],
-   "fact": "中央アジアの乾燥地にすむ。日本にはまれに渡来する。",
-   "tier": 4
+   "tier": 2
   },
   {
    "id": "ban",
@@ -16489,16 +17331,6 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "河原や埋め立て地の地面に卵を産む。目のまわりが黄色い。",
-   "tier": 4
-  },
-  {
-   "id": "akaonettaichou",
-   "parent": "f_phaethontidae",
-   "ja": "アカオネッタイチョウ",
-   "sci": "Phaethon rubricauda",
-   "jaStatus": "standard",
-   "aliases": [],
-   "fact": "赤くて長い中央の尾羽をもつ海鳥。",
    "tier": 4
   },
   {
@@ -17135,7 +17967,7 @@
     "フクロウオウム"
    ],
    "fact": "ニュージーランドにすむ飛べないインコ。夜行性で、世界で最も重いインコ。",
-   "tier": 3,
+   "tier": 2,
    "sciSynonyms": [
     "Strigops habroptila"
    ]
@@ -17195,7 +18027,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "大きなオレンジ色のくちばしと黄色い飾り羽をもつ海鳥。北海道東部でわずかに繁殖する。",
-   "tier": 3
+   "tier": 2
   },
   {
    "id": "torafukarappa",
@@ -17219,7 +18051,7 @@
   },
   {
    "id": "tanago",
-   "parent": "acheilognathidae",
+   "parent": "f_acheilognathidae",
    "ja": "タナゴ",
    "sci": "Acheilognathus melanogaster",
    "jaStatus": "standard",
@@ -17229,7 +18061,7 @@
   },
   {
    "id": "ichimonjitanago",
-   "parent": "acheilognathidae",
+   "parent": "f_acheilognathidae",
    "ja": "イチモンジタナゴ",
    "sci": "Acheilognathus cyanostigma",
    "jaStatus": "standard",
@@ -17239,7 +18071,7 @@
   },
   {
    "id": "itasenpara",
-   "parent": "acheilognathidae",
+   "parent": "f_acheilognathidae",
    "ja": "イタセンパラ",
    "sci": "Acheilognathus longipinnis",
    "jaStatus": "standard",
@@ -17249,7 +18081,7 @@
   },
   {
    "id": "kanehira",
-   "parent": "acheilognathidae",
+   "parent": "f_acheilognathidae",
    "ja": "カネヒラ",
    "sci": "Acheilognathus rhombeus",
    "jaStatus": "standard",
@@ -17259,7 +18091,7 @@
   },
   {
    "id": "miyakotanago",
-   "parent": "acheilognathidae",
+   "parent": "f_acheilognathidae",
    "ja": "ミヤコタナゴ",
    "sci": "Pseudorhodeus tanago",
    "jaStatus": "standard",
@@ -17269,7 +18101,7 @@
   },
   {
    "id": "yaritanago",
-   "parent": "acheilognathidae",
+   "parent": "f_acheilognathidae",
    "ja": "ヤリタナゴ",
    "sci": "Tanakia lanceolata",
    "jaStatus": "standard",
@@ -17279,7 +18111,7 @@
   },
   {
    "id": "aburabote",
-   "parent": "acheilognathidae",
+   "parent": "f_acheilognathidae",
    "ja": "アブラボテ",
    "sci": "Tanakia limbata",
    "jaStatus": "standard",
@@ -17289,7 +18121,7 @@
   },
   {
    "id": "tobihaze",
-   "parent": "oxudercidae",
+   "parent": "f_oxudercidae",
    "ja": "トビハゼ",
    "sci": "Periophthalmus modestus",
    "jaStatus": "standard",
@@ -17299,7 +18131,7 @@
   },
   {
    "id": "warasubo",
-   "parent": "oxudercidae",
+   "parent": "f_oxudercidae",
    "ja": "ワラスボ",
    "sci": "Odontamblyopus lacepedii",
    "jaStatus": "standard",
@@ -17309,7 +18141,7 @@
   },
   {
    "id": "chichibu",
-   "parent": "oxudercidae",
+   "parent": "f_oxudercidae",
    "ja": "チチブ",
    "sci": "Tridentiger obscurus",
    "jaStatus": "standard",
@@ -17319,7 +18151,7 @@
   },
   {
    "id": "shirouo",
-   "parent": "oxudercidae",
+   "parent": "f_oxudercidae",
    "ja": "シロウオ",
    "sci": "Leucopsarion petersii",
    "jaStatus": "standard",
@@ -17329,7 +18161,7 @@
   },
   {
    "id": "ukigori",
-   "parent": "oxudercidae",
+   "parent": "f_oxudercidae",
    "ja": "ウキゴリ",
    "sci": "Gymnogobius urotaenia",
    "jaStatus": "standard",
@@ -17339,7 +18171,7 @@
   },
   {
    "id": "kawayoshinobori",
-   "parent": "oxudercidae",
+   "parent": "f_oxudercidae",
    "ja": "カワヨシノボリ",
    "sci": "Rhinogobius flumineus",
    "jaStatus": "standard",
@@ -17349,7 +18181,7 @@
   },
   {
    "id": "mimizuhaze",
-   "parent": "oxudercidae",
+   "parent": "f_oxudercidae",
    "ja": "ミミズハゼ",
    "sci": "Luciogobius guttatus",
    "jaStatus": "standard",
@@ -17547,7 +18379,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "捕らえた虫やカエルなどを枝に刺しておく「はやにえ」で知られる。秋に鋭い声で高鳴きする。",
-   "tier": 2
+   "tier": 1
   },
   {
    "id": "yairochou",
@@ -17610,7 +18442,7 @@
    "jaStatus": "standard",
    "aliases": [],
    "fact": "オーストラリア原産。冠羽と頬の橙色の斑が目立つ。オウム科の仲間で、ペットとして飼われる。",
-   "tier": 2
+   "tier": 1
   },
   {
    "id": "aoashikatsuodori",
@@ -17645,7 +18477,7 @@
     "シマエナガ"
    ],
    "fact": "長い尾をもつ小さな鳥。冬は群れで動く。北海道の亜種シマエナガは顔が真っ白。",
-   "tier": 2,
+   "tier": 1,
    "subspeciesAliases": [
     "シマエナガ"
    ]
@@ -20792,7 +21624,7 @@
   },
   {
    "id": "s5000",
-   "parent": "viperidae",
+   "parent": "f_viperidae",
    "ja": "サキシマハブ",
    "sci": "Protobothrops elegans",
    "jaStatus": "standard",
@@ -20802,7 +21634,7 @@
   },
   {
    "id": "s5002",
-   "parent": "viperidae",
+   "parent": "f_viperidae",
    "ja": "トカラハブ",
    "sci": "Protobothrops tokarensis",
    "jaStatus": "standard",
@@ -20812,7 +21644,7 @@
   },
   {
    "id": "s5006",
-   "parent": "viperidae",
+   "parent": "f_viperidae",
    "ja": "ヒメハブ",
    "sci": "Ovophis okinavensis",
    "jaStatus": "standard",
@@ -20862,7 +21694,7 @@
   },
   {
    "id": "c69zbm",
-   "parent": "demospongiae",
+   "parent": "f_chondrosiidae",
    "ja": "ジンゾウナンコツカイメン",
    "sci": "Chondrosia reniformis",
    "jaStatus": "standard",
@@ -21012,7 +21844,7 @@
   },
   {
    "id": "s3705",
-   "parent": "perciformes",
+   "parent": "f_neozoarcidae",
    "ja": "カズナギ",
    "sci": "Zoarchias veneficus",
    "jaStatus": "standard",
@@ -21062,7 +21894,7 @@
   },
   {
    "id": "c45rbx",
-   "parent": "t_neogastropoda",
+   "parent": "f_nassariidae",
    "ja": "アラムシロ",
    "sci": "Nassarius festivus",
    "jaStatus": "standard",
@@ -21082,7 +21914,7 @@
   },
   {
    "id": "c539st",
-   "parent": "polycladida",
+   "parent": "f_stylochidae",
    "ja": "イイジマヒラムシ",
    "sci": "Stylochus ijimai",
    "jaStatus": "standard",
@@ -21092,7 +21924,7 @@
   },
   {
    "id": "c3clt3",
-   "parent": "holothuroidea",
+   "parent": "f_sclerodactylidae",
    "ja": "イシコ",
    "sci": "Eupentacta quinquesemita",
    "jaStatus": "standard",
@@ -21102,7 +21934,7 @@
   },
   {
    "id": "c5z8xk",
-   "parent": "isopoda",
+   "parent": "f_idoteidae",
    "ja": "イソヘラムシ",
    "sci": "Cleantiella isopus",
    "jaStatus": "standard",
@@ -21132,7 +21964,7 @@
   },
   {
    "id": "cxrf8",
-   "parent": "o_littorinimorpha",
+   "parent": "f_strombidae",
    "ja": "マガキガイ",
    "sci": "Conomurex luhuanus",
    "jaStatus": "standard",
@@ -21152,7 +21984,7 @@
   },
   {
    "id": "c6pbmw",
-   "parent": "t_chitonida",
+   "parent": "f_ischnochitonidae",
    "ja": "ヤスリヒザラガイ",
    "sci": "Lepidozona coreanica",
    "jaStatus": "standard",
@@ -21172,7 +22004,7 @@
   },
   {
    "id": "cprdb",
-   "parent": "polycladida",
+   "parent": "f_callioplanidae",
    "ja": "カリオヒラムシ",
    "sci": "Callioplana marginata",
    "jaStatus": "standard",
@@ -21202,7 +22034,7 @@
   },
   {
    "id": "c64ds8",
-   "parent": "t_chitonida",
+   "parent": "f_acanthochitonidae",
    "ja": "ケハダヒザラガイ",
    "sci": "Acanthochitona defilippii",
    "jaStatus": "standard",
@@ -21242,7 +22074,7 @@
   },
   {
    "id": "c35wrw",
-   "parent": "t_aplousobranchia",
+   "parent": "f_didemnidae",
    "ja": "シロウスボヤ",
    "sci": "Didemnum moseleyi",
    "jaStatus": "standard",
@@ -21262,7 +22094,7 @@
   },
   {
    "id": "c3x9gk",
-   "parent": "t_lepetellida",
+   "parent": "f_fissurellidae",
    "ja": "スカシガイ",
    "sci": "Macroschisma sinense",
    "jaStatus": "standard",
@@ -21282,7 +22114,7 @@
   },
   {
    "id": "c6spyv",
-   "parent": "t_amphilepidida",
+   "parent": "f_ophiotrichidae",
    "ja": "ナガトゲクモヒトデ",
    "sci": "Ophiothrix exigua",
    "jaStatus": "standard",
@@ -21302,7 +22134,7 @@
   },
   {
    "id": "c337ns",
-   "parent": "isopoda",
+   "parent": "f_sphaeromatidae",
    "ja": "ニホンコツブムシ",
    "sci": "Cymodoce japonica",
    "jaStatus": "standard",
@@ -21322,7 +22154,7 @@
   },
   {
    "id": "c3jccn",
-   "parent": "demospongiae",
+   "parent": "f_chalinidae",
    "ja": "ハイイロカワナシカイメン",
    "sci": "Haliclona cinerea",
    "jaStatus": "standard",
@@ -21337,7 +22169,7 @@
   },
   {
    "id": "c4jdmr",
-   "parent": "t_chitonida",
+   "parent": "f_mopaliidae",
    "ja": "ババガセ",
    "sci": "Placiphorella stimpsoni",
    "jaStatus": "standard",
@@ -21357,7 +22189,7 @@
   },
   {
    "id": "c64ch2",
-   "parent": "t_chitonida",
+   "parent": "f_acanthochitonidae",
    "ja": "ヒメケハダヒザラガイ",
    "sci": "Acanthochitona achates",
    "jaStatus": "standard",
@@ -21430,7 +22262,7 @@
   },
   {
    "id": "w1653036",
-   "parent": "brachyura",
+   "parent": "f_epialtidae",
    "ja": "ヨツハモガニ",
    "sci": "Scyra quadridens",
    "jaStatus": "standard",
@@ -21470,7 +22302,7 @@
   },
   {
    "id": "w515251",
-   "parent": "caridea",
+   "parent": "f_thoridae",
    "ja": "コシマガリモエビ",
    "sci": "Heptacarpus geniculatus",
    "jaStatus": "standard",
@@ -21510,7 +22342,7 @@
   },
   {
    "id": "hambigolimaxvalentianus",
-   "parent": "stylommatophora",
+   "parent": "f_limacidae",
    "ja": "チャコウラナメクジ",
    "sci": "Ambigolimax valentianus",
    "jaStatus": "standard",
@@ -21533,7 +22365,7 @@
   },
   {
    "id": "c3vvnh",
-   "parent": "o_terebellida",
+   "parent": "f_terebellidae",
    "ja": "チンチロフサゴカイ",
    "sci": "Loimia verrucosa",
    "jaStatus": "standard",
@@ -22146,7 +22978,7 @@
   },
   {
    "id": "harminapapillata",
-   "parent": "cladobranchia",
+   "parent": "f_arminidae",
    "ja": "ニュウトウタテジマウミウシ",
    "sci": "Armina papillata",
    "jaStatus": "standard",
@@ -22156,7 +22988,7 @@
   },
   {
    "id": "s4847",
-   "parent": "anura",
+   "parent": "f_pipidae",
    "ja": "アフリカツメガエル",
    "sci": "Xenopus laevis",
    "jaStatus": "standard",
@@ -22196,7 +23028,7 @@
   },
   {
    "id": "w117368",
-   "parent": "t_leptothecata",
+   "parent": "f_campanulariidae",
    "ja": "フサウミコップ",
    "sci": "Clytia hemisphaerica",
    "jaStatus": "standard",
@@ -22206,7 +23038,7 @@
   },
   {
    "id": "hxenopustropicalis",
-   "parent": "anura",
+   "parent": "f_pipidae",
    "ja": "ネッタイツメガエル",
    "sci": "Xenopus tropicalis",
    "jaStatus": "standard",
@@ -22245,7 +23077,7 @@
   },
   {
    "id": "htriboliumcastaneum",
-   "parent": "coleoptera",
+   "parent": "f_tenebrionidae",
    "ja": "コクヌストモドキ",
    "sci": "Tribolium castaneum",
    "jaStatus": "standard",
@@ -22271,7 +23103,7 @@
   },
   {
    "id": "hcallorhinchusmilii",
-   "parent": "o_chimaeriformes",
+   "parent": "f_callorhinchidae",
    "ja": "ゾウギンザメ",
    "sci": "Callorhinchus milii",
    "jaStatus": "standard",
@@ -22310,7 +23142,7 @@
   },
   {
    "id": "c3msj5",
-   "parent": "nemertea",
+   "parent": "f_hubrechtellidae",
    "ja": "イイジマヒモムシ",
    "sci": "Hubrechtella ijimai",
    "jaStatus": "standard",
@@ -22320,7 +23152,7 @@
   },
   {
    "id": "c3mz7s",
-   "parent": "heterobranchia",
+   "parent": "f_aplustridae",
    "ja": "ミスガイ",
    "sci": "Hydatina physis",
    "jaStatus": "standard",
@@ -22350,7 +23182,7 @@
   },
   {
    "id": "c4db5x",
-   "parent": "chaetognatha",
+   "parent": "f_sagittidae",
    "ja": "キタヤムシ",
    "sci": "Parasagitta elegans",
    "jaStatus": "standard",
@@ -22370,7 +23202,7 @@
   },
   {
    "id": "c75djh",
-   "parent": "annelida",
+   "parent": "f_oweniidae",
    "ja": "チマキゴカイ",
    "sci": "Owenia fusiformis",
    "jaStatus": "standard",
@@ -22380,7 +23212,7 @@
   },
   {
    "id": "c8nf8",
-   "parent": "t_siphonophorae",
+   "parent": "f_abylidae",
    "ja": "ハコクラゲモドキ",
    "sci": "Abylopsis tetragona",
    "jaStatus": "standard",
@@ -22390,7 +23222,7 @@
   },
   {
    "id": "c472yn",
-   "parent": "phyllodocida",
+   "parent": "f_nephtyidae",
    "ja": "ハヤテシロガネゴカイ",
    "sci": "Nephtys caeca",
    "jaStatus": "standard",
@@ -22456,7 +23288,7 @@
   },
   {
    "id": "hhypsibiusdujardini",
-   "parent": "o_parachela",
+   "parent": "f_hypsibiidae",
    "ja": "ドゥジャルダンヤマクマムシ",
    "sci": "Hypsibius dujardini",
    "jaStatus": "standard",
@@ -22562,7 +23394,7 @@
   },
   {
    "id": "hstomolophusmeleagris",
-   "parent": "t_rhizostomeae",
+   "parent": "f_stomolophidae",
    "ja": "ホウガンクラゲ",
    "sci": "Stomolophus meleagris",
    "jaStatus": "standard",
@@ -22575,7 +23407,7 @@
   },
   {
    "id": "hbothrioplanasemperi",
-   "parent": "platyhelminthes",
+   "parent": "f_bothrioplanidae",
    "ja": "ヒメヒラウズムシ",
    "sci": "Bothrioplana semperi",
    "jaStatus": "standard",
@@ -22601,7 +23433,7 @@
   },
   {
    "id": "heudigraphistaiwaniensis",
-   "parent": "diplopoda",
+   "parent": "f_polyxenidae",
    "ja": "タイワンフサヤスデ",
    "sci": "Eudigraphis taiwaniensis",
    "jaStatus": "standard",
@@ -22614,7 +23446,7 @@
   },
   {
    "id": "hfolsomiacandida",
-   "parent": "collembola",
+   "parent": "f_isotomidae",
    "ja": "オオフォルソムトビムシ",
    "sci": "Folsomia candida",
    "jaStatus": "standard",
@@ -22627,7 +23459,7 @@
   },
   {
    "id": "hmacracanthorhynchushirudinaceus",
-   "parent": "acanthocephala",
+   "parent": "f_oligacanthorhynchidae",
    "ja": "大鉤頭虫",
    "sci": "Macracanthorhynchus hirudinaceus",
    "jaStatus": "standard",
@@ -22642,7 +23474,7 @@
   },
   {
    "id": "hhaemonchuscontortus",
-   "parent": "rhabditina",
+   "parent": "f_trichostrongylidae",
    "ja": "捻転胃虫",
    "sci": "Haemonchus contortus",
    "jaStatus": "standard",
@@ -22672,7 +23504,7 @@
   },
   {
    "id": "htrichurismuris",
-   "parent": "o_trichinellida",
+   "parent": "f_trichuridae",
    "ja": "ネズミ鞭虫",
    "sci": "Trichuris muris",
    "jaStatus": "standard",
@@ -22753,7 +23585,7 @@
   },
   {
    "id": "s5004",
-   "parent": "viperidae",
+   "parent": "f_viperidae",
    "ja": "ツシママムシ",
    "sci": "Gloydius tsushimaensis",
    "jaStatus": "standard",
@@ -22761,6 +23593,1111 @@
    "fact": "対馬だけにすむマムシ。",
    "tier": 2,
    "gbif": 2444579
+  },
+  {
+   "id": "ipatangajaponica",
+   "parent": "f_acrididae",
+   "ja": "ツチイナゴ",
+   "sci": "Patanga japonica",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "大型のバッタ。成虫で冬を越し、目の下に涙のような黒い筋がある。",
+   "tier": 3
+  },
+  {
+   "id": "itettigoniaorientalis",
+   "parent": "f_tettigoniidae",
+   "ja": "ヤブキリ",
+   "sci": "Tettigonia orientalis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "大型のキリギリスの仲間。木や藪の上にすみ、ほかの虫も捕らえて食べる。",
+   "tier": 3
+  },
+  {
+   "id": "iornebiuskanetataki",
+   "parent": "f_mogoplistidae",
+   "ja": "カネタタキ",
+   "sci": "Ornebius kanetataki",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "翅がほとんど目立たない小さなコオロギの仲間。「チン、チン」と鉦をたたくような声で鳴く。",
+   "tier": 3
+  },
+  {
+   "id": "iphaneropterafalcata",
+   "parent": "f_tettigoniidae",
+   "ja": "ツユムシ",
+   "sci": "Phaneroptera falcata",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "緑色で細長い体のキリギリスの仲間。翅が長く、草むらをよく飛ぶ。",
+   "tier": 2
+  },
+  {
+   "id": "hhexacentrushareyamai",
+   "parent": "f_tettigoniidae",
+   "ja": "ハヤシノウマオイ",
+   "sci": "Hexacentrus hareyamai",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "林の縁の草や木の上で、夜に「スィーッ・チョン」とゆっくり鳴くキリギリスの仲間。ほかの虫を捕らえて食べる。よく似たハタケノウマオイとは鳴き方で見分ける。",
+   "tier": 2
+  },
+  {
+   "id": "htetrixjaponica",
+   "parent": "f_tetrigidae",
+   "ja": "ハラヒシバッタ",
+   "sci": "Tetrix japonica",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "体長1cmほどの小さなバッタ。胸の背中の板が腹の先までのび、上から見るとひし形に見える。",
+   "tier": 2
+  },
+  {
+   "id": "hachetadomesticus",
+   "parent": "f_gryllidae",
+   "ja": "ヨーロッパイエコオロギ",
+   "sci": "Acheta domesticus",
+   "jaStatus": "standard",
+   "aliases": [
+    "イエコオロギ"
+   ],
+   "fact": "爬虫類などの餌として広く飼われるコオロギ。食用にも養殖されている。",
+   "tier": 2
+  },
+  {
+   "id": "hgryllusbimaculatus",
+   "parent": "f_gryllidae",
+   "ja": "フタホシコオロギ",
+   "sci": "Gryllus bimaculatus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "前翅の付け根に2つの淡い黄色の紋がある黒いコオロギ。飼いやすく、餌用や研究の材料に使われる。",
+   "tier": 2
+  },
+  {
+   "id": "hschistocercagregaria",
+   "parent": "f_acrididae",
+   "ja": "サバクトビバッタ",
+   "sci": "Schistocerca gregaria",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "アフリカから南西アジアにすむ。数が増えると体の色や形が変わった「群生相」になり、大群で移動して農作物を食べ尽くす。",
+   "tier": 2
+  },
+  {
+   "id": "hoecanthuslongicauda",
+   "parent": "f_oecanthidae",
+   "ja": "カンタン",
+   "sci": "Oecanthus longicauda",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "淡い緑色の細長いコオロギの仲間。草の上で「ルルルル」と澄んだ声で長く鳴く。",
+   "tier": 3
+  },
+  {
+   "id": "hvelarifictorusmicado",
+   "parent": "f_gryllidae",
+   "ja": "ツヅレサセコオロギ",
+   "sci": "Velarifictorus micado",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "秋に人家のまわりでもよく鳴く、身近なコオロギ。",
+   "tier": 2
+  },
+  {
+   "id": "hloxoblemmusdoenitzi",
+   "parent": "f_gryllidae",
+   "ja": "ミツカドコオロギ",
+   "sci": "Loxoblemmus doenitzi",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "オスの顔が平たく、頭が角ばって見えるコオロギ。",
+   "tier": 3
+  },
+  {
+   "id": "hgastrimargusmarmoratus",
+   "parent": "f_acrididae",
+   "ja": "クルマバッタ",
+   "sci": "Gastrimargus marmoratus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "後ろ翅に黒い帯があり、飛ぶと車輪のような模様が見える大型のバッタ。",
+   "tier": 3
+  },
+  {
+   "id": "heusphingonotusjaponicus",
+   "parent": "f_acrididae",
+   "ja": "カワラバッタ",
+   "sci": "Eusphingonotus japonicus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "河原の石の上にすむ灰色のバッタ。体の色が石にまぎれる。河原の環境の変化で数を減らしている。",
+   "tier": 3
+  },
+  {
+   "id": "hxyajaponica",
+   "parent": "f_tridactylidae",
+   "ja": "ノミバッタ",
+   "sci": "Xya japonica",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "体長5mmほどの小さなバッタの仲間。水辺の地面にすみ、ノミのようによく跳ぶ。",
+   "tier": 3
+  },
+  {
+   "id": "hsvistellabifasciata",
+   "parent": "f_trigonidiidae",
+   "ja": "クサヒバリ",
+   "sci": "Svistella bifasciata",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "体長7mmほどの小さなコオロギの仲間。木の葉の上で「フィリリリ」と澄んだ声で鳴く。",
+   "tier": 3
+  },
+  {
+   "id": "hruspolialineosa",
+   "parent": "f_tettigoniidae",
+   "ja": "クサキリ",
+   "sci": "Ruspolia lineosa",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "とがった頭をもつキリギリスの仲間。夏から秋に草むらで「ジーー」と長く鳴く。",
+   "tier": 3
+  },
+  {
+   "id": "hmantophasmazephyrum",
+   "parent": "f_mantophasmatidae",
+   "ja": "ナミビアカカトアルキ",
+   "sci": "Mantophasma zephyrum",
+   "jaStatus": "common",
+   "aliases": [
+    "Mantophasma zephyra"
+   ],
+   "fact": "ナミビアにすむ。カカトアルキ目が新しい目として記載されたときに含まれた種の一つ。",
+   "verify": {
+    "ja": "日本語版ウィキペディア「マントファスマ」に載る和名。出典の脚注はなく、標準和名リストでも未確認。出どころは東城ほか（2005）『生物科学』57(1)と思われるが未読"
+   },
+   "tier": 4,
+   "sciSynonyms": [
+    "Mantophasma zephyra"
+   ]
+  },
+  {
+   "id": "hradigryllacrisjaponica",
+   "parent": "f_gryllacrididae",
+   "ja": "コロギス",
+   "sci": "Radigryllacris japonica",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "コオロギに似るが別の科の虫。口から出す糸で葉をつづって巣を作り、夜に出てほかの虫を食べる。",
+   "verify": {
+    "sci": "GBIF は Eugryllacris japonica。CoL・iNaturalist の Radigryllacris japonica に従った"
+   },
+   "tier": 3,
+   "sciSynonyms": [
+    "Prosopogryllacris japonica",
+    "Eugryllacris japonica"
+   ]
+  },
+  {
+   "id": "heobianaengelhardti",
+   "parent": "f_tettigoniidae",
+   "ja": "ヒメギス",
+   "sci": "Eobiana engelhardti",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "草地にすむ、黒っぽい小型のキリギリスの仲間。",
+   "verify": {
+    "ja": "ヒメギスは日本などにすむ亜種 E. e. subtropica の和名（CoL・Wikidata・iNaturalist）。種としてはこの名で収録した"
+   },
+   "tier": 3
+  },
+  {
+   "id": "lacrocephalusorientalis",
+   "parent": "f_acrocephalidae",
+   "ja": "オオヨシキリ",
+   "sci": "Acrocephalus orientalis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ヨシ原で「ギョギョシ」と大きな声でさえずる夏鳥。",
+   "tier": 3
+  },
+  {
+   "id": "lactitishypoleucos",
+   "parent": "f_scolopacidae",
+   "ja": "イソシギ",
+   "sci": "Actitis hypoleucos",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "川や海辺の水ぎわを、尾を上下に振りながら歩く。",
+   "tier": 4
+  },
+  {
+   "id": "lalaudaarvensis",
+   "parent": "f_alaudidae",
+   "ja": "ヒバリ",
+   "sci": "Alauda arvensis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "畑や草地の上空で、さえずりながら高く舞い上がる。",
+   "tier": 1
+  },
+  {
+   "id": "lantigonevipio",
+   "parent": "f_gruidae",
+   "ja": "マナヅル",
+   "sci": "Antigone vipio",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "目の周りが赤いツル。鹿児島県出水市でナベヅルとともに越冬する。",
+   "tier": 3
+  },
+  {
+   "id": "lardeaalba",
+   "parent": "f_ardeidae",
+   "ja": "ダイサギ",
+   "sci": "Ardea alba",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "日本のシラサギの中でいちばん大きい。",
+   "tier": 2
+  },
+  {
+   "id": "lardeaintermedia",
+   "parent": "f_ardeidae",
+   "ja": "チュウサギ",
+   "sci": "Ardea intermedia",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ダイサギとコサギの中間の大きさのシラサギ。水田でよく見られる夏鳥。",
+   "tier": 3
+  },
+  {
+   "id": "laythyafuligula",
+   "parent": "f_anatidae",
+   "ja": "キンクロハジロ",
+   "sci": "Aythya fuligula",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "金色の目と白い脇腹をもつ、潜って餌をとるカモ。冬に池や湖に渡来する。",
+   "tier": 3
+  },
+  {
+   "id": "lbambusicolathoracicus",
+   "parent": "f_phasianidae",
+   "ja": "コジュケイ",
+   "sci": "Bambusicola thoracicus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "中国原産で、狩猟鳥として日本に放された。「チョットコイ」と聞こえる声で鳴く。",
+   "tier": 3
+  },
+  {
+   "id": "lbombycillagarrulus",
+   "parent": "f_bombycillidae",
+   "ja": "キレンジャク",
+   "sci": "Bombycilla garrulus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "尾の先が黄色い。冬に群れで渡来し、木の実を食べる。",
+   "tier": 3
+  },
+  {
+   "id": "lbombycillajaponica",
+   "parent": "f_bombycillidae",
+   "ja": "ヒレンジャク",
+   "sci": "Bombycilla japonica",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "尾の先が赤い。冬にキレンジャクと混じった群れで渡来することがある。",
+   "tier": 3
+  },
+  {
+   "id": "lbotaurussinensis",
+   "parent": "f_ardeidae",
+   "ja": "ヨシゴイ",
+   "sci": "Botaurus sinensis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ヨシ原にすむ小型のサギの仲間。危険を感じると首を上に伸ばしてじっとし、ヨシに紛れる。",
+   "tier": 4,
+   "sciSynonyms": [
+    "Ixobrychus sinensis"
+   ]
+  },
+  {
+   "id": "lbuboscandiacus",
+   "parent": "f_strigidae",
+   "ja": "シロフクロウ",
+   "sci": "Bubo scandiacus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "北極圏のツンドラにすむ白いフクロウ。",
+   "tier": 2
+  },
+  {
+   "id": "lbutasturindicus",
+   "parent": "accipitridae",
+   "ja": "サシバ",
+   "sci": "Butastur indicus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "秋に大きな群れで南へ渡るタカ。カエルや昆虫をよく食べる。",
+   "tier": 3
+  },
+  {
+   "id": "lbuteojaponicus",
+   "parent": "accipitridae",
+   "ja": "ノスリ",
+   "sci": "Buteo japonicus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ネズミなどを捕らえる中型のタカ。日本で一年中見られる。",
+   "tier": 3
+  },
+  {
+   "id": "lbutoridesstriata",
+   "parent": "f_ardeidae",
+   "ja": "ササゴイ",
+   "sci": "Butorides striata",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "羽や虫を水面に落として魚をおびき寄せることがある。",
+   "tier": 4
+  },
+  {
+   "id": "lcalidrisalba",
+   "parent": "f_scolopacidae",
+   "ja": "ミユビシギ",
+   "sci": "Calidris alba",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "後ろ指がない。砂浜の波打ち際を、波を追うように走り回る。",
+   "tier": 4
+  },
+  {
+   "id": "lcarpodacussibiricus",
+   "parent": "f_fringillidae",
+   "ja": "ベニマシコ",
+   "sci": "Carpodacus sibiricus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "雄は体が赤い、尾の長いアトリの仲間。",
+   "tier": 4
+  },
+  {
+   "id": "lchlorissinica",
+   "parent": "f_fringillidae",
+   "ja": "カワラヒワ",
+   "sci": "Chloris sinica",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "翼に黄色い帯がある。「キリリコロロ」と鳴く。",
+   "tier": 2
+  },
+  {
+   "id": "lchroicocephalusridibundus",
+   "parent": "f_laridae",
+   "ja": "ユリカモメ",
+   "sci": "Chroicocephalus ridibundus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "赤いくちばしと足をもつカモメの仲間。冬鳥で、東京都の鳥。",
+   "tier": 2
+  },
+  {
+   "id": "lcincluspallasii",
+   "parent": "f_cinclidae",
+   "ja": "カワガラス",
+   "sci": "Cinclus pallasii",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "渓流で水に潜り、川底の水生昆虫を捕らえる。",
+   "tier": 3
+  },
+  {
+   "id": "lcircusspilonotus",
+   "parent": "accipitridae",
+   "ja": "チュウヒ",
+   "sci": "Circus spilonotus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ヨシ原の上を低く飛んで獲物を探すタカ。",
+   "tier": 4
+  },
+  {
+   "id": "lcolumbajanthina",
+   "parent": "columbidae",
+   "ja": "カラスバト",
+   "sci": "Columba janthina",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "島の森にすむ黒っぽい大型のハト。",
+   "tier": 4
+  },
+  {
+   "id": "lcorvusfrugilegus",
+   "parent": "corvus",
+   "ja": "ミヤマガラス",
+   "sci": "Corvus frugilegus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "冬に群れで渡来するカラス。成鳥はくちばしの付け根の皮膚が白っぽい。",
+   "tier": 3
+  },
+  {
+   "id": "lcyanopicacyanus",
+   "parent": "f_corvidae",
+   "ja": "オナガ",
+   "sci": "Cyanopica cyanus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "水色の翼と長い尾をもつカラスの仲間。",
+   "tier": 2
+  },
+  {
+   "id": "lcygnusatratus",
+   "parent": "f_anatidae",
+   "ja": "コクチョウ",
+   "sci": "Cygnus atratus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "オーストラリア原産の黒いハクチョウ。日本では公園で飼われ、野生化したものもいる。",
+   "tier": 2
+  },
+  {
+   "id": "lcygnusolor",
+   "parent": "f_anatidae",
+   "ja": "コブハクチョウ",
+   "sci": "Cygnus olor",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "くちばしの付け根に黒いこぶがある。ヨーロッパ原産で、日本では公園で飼われ、野生化したものもいる。",
+   "tier": 2
+  },
+  {
+   "id": "ldelichondasypus",
+   "parent": "f_hirundinidae",
+   "ja": "イワツバメ",
+   "sci": "Delichon dasypus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "腰が白いツバメの仲間。橋の下や建物に集団で泥の巣を作る。",
+   "tier": 3
+  },
+  {
+   "id": "ldryocopusmartius",
+   "parent": "f_picidae",
+   "ja": "クマゲラ",
+   "sci": "Dryocopus martius",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "日本でいちばん大きいキツツキ。北海道と東北地方の森にすむ。",
+   "tier": 3
+  },
+  {
+   "id": "legrettagarzetta",
+   "parent": "f_ardeidae",
+   "ja": "コサギ",
+   "sci": "Egretta garzetta",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "足の指が黄色いシラサギ。足で水底をかき回して獲物を追い出す。",
+   "tier": 2
+  },
+  {
+   "id": "lemberizacioides",
+   "parent": "f_emberizidae",
+   "ja": "ホオジロ",
+   "sci": "Emberiza cioides",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "さえずりは「一筆啓上仕り候」と聞きなしされる。",
+   "tier": 2
+  },
+  {
+   "id": "lemberizafucata",
+   "parent": "f_emberizidae",
+   "ja": "ホオアカ",
+   "sci": "Emberiza fucata",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "頬が赤茶色のホオジロの仲間。草原にすむ。",
+   "tier": 4
+  },
+  {
+   "id": "lerithacusakahige",
+   "parent": "muscicapidae",
+   "ja": "コマドリ",
+   "sci": "Larvivora akahige",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "「ヒンカラカラ」と馬のいななきのような声でさえずる。日本三鳴鳥の一つ。",
+   "tier": 3,
+   "sciSynonyms": [
+    "Erithacus akahige"
+   ]
+  },
+  {
+   "id": "lfringillamontifringilla",
+   "parent": "f_fringillidae",
+   "ja": "アトリ",
+   "sci": "Fringilla montifringilla",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "胸がオレンジ色のアトリ科の鳥。冬に大きな群れで渡来することがある。",
+   "tier": 4
+  },
+  {
+   "id": "lgallinagogallinago",
+   "parent": "f_scolopacidae",
+   "ja": "タシギ",
+   "sci": "Gallinago gallinago",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "長いくちばしを泥に差し込んで餌を探す。水田や湿地で見られる。",
+   "tier": 3
+  },
+  {
+   "id": "lgarrulaxcanorus",
+   "parent": "f_leiothrichidae",
+   "ja": "ガビチョウ",
+   "sci": "Garrulax canorus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "中国原産。飼い鳥が野生化し、特定外来生物に指定されている。目の周りに白い模様がある。",
+   "tier": 3
+  },
+  {
+   "id": "lgrusmonacha",
+   "parent": "f_gruidae",
+   "ja": "ナベヅル",
+   "sci": "Grus monacha",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "黒っぽい体のツル。鹿児島県出水市に毎年冬に大群で越冬する。",
+   "tier": 3
+  },
+  {
+   "id": "lhalcyoncoromanda",
+   "parent": "f_alcedinidae",
+   "ja": "アカショウビン",
+   "sci": "Halcyon coromanda",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "全身が赤っぽいカワセミの仲間。「キョロロロ」と鳴く夏鳥。",
+   "tier": 3
+  },
+  {
+   "id": "lhaliaeetusalbicilla",
+   "parent": "accipitridae",
+   "ja": "オジロワシ",
+   "sci": "Haliaeetus albicilla",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "尾が白い大型のワシ。冬に北海道などで見られる。",
+   "tier": 3
+  },
+  {
+   "id": "lhaliaeetuspelagicus",
+   "parent": "accipitridae",
+   "ja": "オオワシ",
+   "sci": "Haliaeetus pelagicus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "黄色の大きなくちばしと白い肩をもつ大型のワシ。冬に北海道などへ渡来する。",
+   "tier": 2
+  },
+  {
+   "id": "lhierococcyxhyperythrus",
+   "parent": "f_cuculidae",
+   "ja": "ジュウイチ",
+   "sci": "Hierococcyx hyperythrus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "「ジュウイチ」と聞こえる声で鳴くカッコウの仲間。オオルリなどに托卵する。",
+   "tier": 4
+  },
+  {
+   "id": "lhypotaenidiaokinawae",
+   "parent": "f_rallidae",
+   "ja": "ヤンバルクイナ",
+   "sci": "Hypotaenidia okinawae",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "沖縄島北部のやんばるだけにすむ、ほとんど飛べないクイナ。1981年に新種として記載された。",
+   "tier": 2
+  },
+  {
+   "id": "lketupablakistoni",
+   "parent": "f_strigidae",
+   "ja": "シマフクロウ",
+   "sci": "Ketupa blakistoni",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "北海道にすむ大型のフクロウ。川で魚を捕らえて食べる。",
+   "tier": 2
+  },
+  {
+   "id": "llaniuscristatus",
+   "parent": "f_laniidae",
+   "ja": "アカモズ",
+   "sci": "Lanius cristatus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "背中が赤茶色のモズの仲間。日本では数が減っている夏鳥。",
+   "tier": 4
+  },
+  {
+   "id": "llaruscanus",
+   "parent": "f_laridae",
+   "ja": "カモメ",
+   "sci": "Larus canus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "冬に渡来する、くちばしと足が黄色いカモメ。",
+   "tier": 2
+  },
+  {
+   "id": "llonchuraoryzivora",
+   "parent": "f_estrildidae",
+   "ja": "ブンチョウ",
+   "sci": "Padda oryzivora",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "インドネシア原産。飼い鳥としてなじみ深い。",
+   "tier": 2,
+   "sciSynonyms": [
+    "Lonchura oryzivora"
+   ]
+  },
+  {
+   "id": "lloxiacurvirostra",
+   "parent": "f_fringillidae",
+   "ja": "イスカ",
+   "sci": "Loxia curvirostra",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "上下のくちばしの先が食い違っていて、松かさから種を取り出す。",
+   "tier": 3
+  },
+  {
+   "id": "llusciniacyane",
+   "parent": "muscicapidae",
+   "ja": "コルリ",
+   "sci": "Larvivora cyane",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "雄は背中が青く、腹が白い。",
+   "tier": 4,
+   "sciSynonyms": [
+    "Luscinia cyane"
+   ]
+  },
+  {
+   "id": "lmegacerylelugubris",
+   "parent": "f_alcedinidae",
+   "ja": "ヤマセミ",
+   "sci": "Megaceryle lugubris",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "白と黒のまだら模様で冠羽のある大型のカワセミの仲間。渓流にすむ。",
+   "tier": 3
+  },
+  {
+   "id": "lmotacillaalba",
+   "parent": "f_motacillidae",
+   "ja": "ハクセキレイ",
+   "sci": "Motacilla alba",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "街中でもよく見る白黒のセキレイ。長い尾を上下に振る。",
+   "tier": 1
+  },
+  {
+   "id": "lmotacillacinerea",
+   "parent": "f_motacillidae",
+   "ja": "キセキレイ",
+   "sci": "Motacilla cinerea",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "腹が黄色いセキレイ。川べりでよく見られる。",
+   "tier": 3
+  },
+  {
+   "id": "lmotacillagrandis",
+   "parent": "f_motacillidae",
+   "ja": "セグロセキレイ",
+   "sci": "Motacilla grandis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ほぼ日本だけで繁殖するセキレイ。ハクセキレイより黒い部分が多い。",
+   "tier": 3
+  },
+  {
+   "id": "lninoxjaponica",
+   "parent": "f_strigidae",
+   "ja": "アオバズク",
+   "sci": "Ninox japonica",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "青葉の季節に渡来するフクロウの仲間。「ホッホッ」と鳴く。",
+   "tier": 3
+  },
+  {
+   "id": "lnucifragacaryocatactes",
+   "parent": "f_corvidae",
+   "ja": "ホシガラス",
+   "sci": "Nucifraga caryocatactes",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "白い斑点が散らばるカラスの仲間。高山でハイマツの種を蓄える。",
+   "tier": 3
+  },
+  {
+   "id": "lnumeniusphaeopus",
+   "parent": "f_scolopacidae",
+   "ja": "チュウシャクシギ",
+   "sci": "Numenius phaeopus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "下に曲がった長いくちばしをもつシギ。春と秋の渡りの途中に立ち寄る。",
+   "tier": 4
+  },
+  {
+   "id": "lpandionhaliaetus",
+   "parent": "f_pandionidae",
+   "ja": "ミサゴ",
+   "sci": "Pandion haliaetus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "水面に足から飛び込んで魚を捕らえる。",
+   "tier": 3
+  },
+  {
+   "id": "lpassercinnamomeus",
+   "parent": "f_passeridae",
+   "ja": "ニュウナイスズメ",
+   "sci": "Passer cinnamomeus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "スズメに似るが、頬に黒い斑がない。",
+   "tier": 4
+  },
+  {
+   "id": "lpelecanusonocrotalus",
+   "parent": "f_pelecanidae",
+   "ja": "モモイロペリカン",
+   "sci": "Pelecanus onocrotalus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "体が淡いピンク色を帯びたペリカン。動物園でよく飼われている。",
+   "tier": 2
+  },
+  {
+   "id": "lperiparusater",
+   "parent": "paridae",
+   "ja": "ヒガラ",
+   "sci": "Periparus ater",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "日本のカラ類でいちばん小さい。針葉樹の林を好む。",
+   "tier": 4
+  },
+  {
+   "id": "lpernisptilorhynchus",
+   "parent": "accipitridae",
+   "ja": "ハチクマ",
+   "sci": "Pernis ptilorhynchus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "スズメバチなどの巣を襲い、幼虫やさなぎを食べるタカの仲間。",
+   "tier": 3
+  },
+  {
+   "id": "lphalacrocoraxcapillatus",
+   "parent": "f_phalacrocoracidae",
+   "ja": "ウミウ",
+   "sci": "Phalacrocorax capillatus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "鵜飼いに使われる鵜。海岸の崖で繁殖する。",
+   "tier": 3
+  },
+  {
+   "id": "lphylloscopuscoronatus",
+   "parent": "f_phylloscopidae",
+   "ja": "センダイムシクイ",
+   "sci": "Phylloscopus coronatus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "さえずりは「焼酎一杯ぐいー」と聞きなしされる。",
+   "tier": 4
+  },
+  {
+   "id": "lpicaserica",
+   "parent": "f_corvidae",
+   "ja": "カササギ",
+   "sci": "Pica serica",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "白黒で尾の長いカラスの仲間。日本では佐賀平野などにすみ、「カチガラス」とも呼ばれる。",
+   "tier": 2
+  },
+  {
+   "id": "lpicusawokera",
+   "parent": "f_picidae",
+   "ja": "アオゲラ",
+   "sci": "Picus awokera",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "日本固有種の緑色のキツツキ。",
+   "tier": 3
+  },
+  {
+   "id": "lplataleaminor",
+   "parent": "f_threskiornithidae",
+   "ja": "クロツラヘラサギ",
+   "sci": "Platalea minor",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "へらのような黒いくちばしをもつ。数の少ない絶滅危惧種。",
+   "tier": 3
+  },
+  {
+   "id": "lpoecilemontanus",
+   "parent": "paridae",
+   "ja": "コガラ",
+   "sci": "Poecile montanus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "黒い帽子をかぶったような頭のカラの仲間。",
+   "tier": 4
+  },
+  {
+   "id": "lscolopaxrusticola",
+   "parent": "f_scolopacidae",
+   "ja": "ヤマシギ",
+   "sci": "Scolopax rusticola",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "森にすむずんぐりしたシギ。目が頭の後ろ寄りにあり、広い範囲を見渡せる。",
+   "tier": 4
+  },
+  {
+   "id": "lsittaeuropaea",
+   "parent": "f_sittidae",
+   "ja": "ゴジュウカラ",
+   "sci": "Sitta europaea",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "木の幹を、頭を下に向けて降りることができる。",
+   "tier": 3
+  },
+  {
+   "id": "lspatulaquerquedula",
+   "parent": "f_anatidae",
+   "ja": "シマアジ",
+   "sci": "Spatula querquedula",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "白い眉のような模様のある小型のカモ。魚のシマアジとは別の生き物。",
+   "tier": 4
+  },
+  {
+   "id": "lspilornischeela",
+   "parent": "accipitridae",
+   "ja": "カンムリワシ",
+   "sci": "Spilornis cheela",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "石垣島や西表島にすむワシの仲間。特別天然記念物。",
+   "tier": 3
+  },
+  {
+   "id": "lsternahirundo",
+   "parent": "f_laridae",
+   "ja": "アジサシ",
+   "sci": "Sterna hirundo",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "細長い翼で飛び、水に飛び込んで小魚を捕らえる。",
+   "tier": 3
+  },
+  {
+   "id": "lsternulaalbifrons",
+   "parent": "f_laridae",
+   "ja": "コアジサシ",
+   "sci": "Sternula albifrons",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "夏に砂浜や河原で集団で繁殖する小型のアジサシ。",
+   "tier": 4
+  },
+  {
+   "id": "lsturnusvulgaris",
+   "parent": "f_sturnidae",
+   "ja": "ホシムクドリ",
+   "sci": "Sturnus vulgaris",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "冬羽に白い星のような斑点がある。北アメリカでは持ち込まれて大きく増えた。",
+   "tier": 3
+  },
+  {
+   "id": "lsynthliboramphusantiquus",
+   "parent": "f_alcidae",
+   "ja": "ウミスズメ",
+   "sci": "Synthliboramphus antiquus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "海に潜って魚などを捕らえる小型の海鳥。魚のウミスズメとは別の生き物。",
+   "tier": 4
+  },
+  {
+   "id": "lthreskiornismelanocephalus",
+   "parent": "f_threskiornithidae",
+   "ja": "クロトキ",
+   "sci": "Threskiornis melanocephalus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "頭と首が黒く、下に曲がったくちばしをもつトキの仲間。",
+   "tier": 4
+  },
+  {
+   "id": "ltreronsieboldii",
+   "parent": "columbidae",
+   "ja": "アオバト",
+   "sci": "Treron sieboldii",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "緑色のハト。夏に海岸の岩場で海水を飲む群れが見られる。",
+   "tier": 3
+  },
+  {
+   "id": "lturduspallidus",
+   "parent": "f_turdidae",
+   "ja": "シロハラ",
+   "sci": "Turdus pallidus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "冬に林の地面で、落ち葉をかき分けて餌を探すツグミの仲間。",
+   "tier": 4
+  },
+  {
+   "id": "luriaaalge",
+   "parent": "f_alcidae",
+   "ja": "ウミガラス",
+   "sci": "Uria aalge",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "「オロロン鳥」とも呼ばれる。日本では天売島でわずかに繁殖する。",
+   "tier": 3
+  },
+  {
+   "id": "s2548",
+   "parent": "f_carangidae",
+   "ja": "シマアジ",
+   "sci": "Pseudocaranx dentex",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "高級魚として養殖もされるアジ科の魚。鳥のシマアジとは別の生き物。",
+   "tier": 2
+  },
+  {
+   "id": "s4723",
+   "parent": "f_ostraciidae",
+   "ja": "ウミスズメ",
+   "sci": "Lactoria diaphana",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ハコフグの仲間で、体は硬い骨板の箱に包まれる。鳥のウミスズメとは別の生き物。",
+   "tier": 3
+  },
+  {
+   "id": "s4142",
+   "parent": "f_gerreidae",
+   "ja": "クロサギ",
+   "sci": "Gerres equulus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "銀色の魚。口を前へ筒のように伸ばして、砂の中の小動物を食べる。鳥のクロサギとは別の生き物。",
+   "tier": 3
+  },
+  {
+   "id": "legrettasacra",
+   "parent": "f_ardeidae",
+   "ja": "クロサギ",
+   "sci": "Egretta sacra",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "海岸の岩場にすむ黒っぽいサギ。南の地域には白い羽の個体もいる。魚のクロサギとは別の生き物。",
+   "tier": 3
+  },
+  {
+   "id": "s3973",
+   "parent": "f_labridae",
+   "ja": "シジュウカラ",
+   "sci": "Chlorurus japanensis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ブダイの仲間の魚。鳥のシジュウカラとは別の生き物。",
+   "tier": 4
+  },
+  {
+   "id": "s2144",
+   "parent": "f_callionymidae",
+   "ja": "ヤマドリ",
+   "sci": "Synchiropus ijimai",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ネズッポ（メゴチ）の仲間の魚。鳥のヤマドリとは別の生き物。",
+   "tier": 4
+  },
+  {
+   "id": "lhaematopusostralegus",
+   "parent": "f_haematopodidae",
+   "ja": "ミヤコドリ",
+   "sci": "Haematopus ostralegus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "赤く長いくちばしで二枚貝をこじ開けて食べる、白黒のチドリ目の鳥。巻貝のミヤコドリとは別の生き物。",
+   "tier": 3
+  },
+  {
+   "id": "w1323135",
+   "parent": "f_phenacolepadidae",
+   "ja": "ミヤコドリ",
+   "sci": "Plesiothyreus cinnamomeus",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "カサガイのような平たい殻をもつが、アマオブネガイに近い巻貝。鳥のミヤコドリとは別の生き物。",
+   "tier": 4
+  },
+  {
+   "id": "lorioluschinensis",
+   "parent": "f_oriolidae",
+   "ja": "コウライウグイス",
+   "sci": "Oriolus chinensis",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "全身が鮮やかな黄色で、目を通る黒い帯がある鳥。日本にはまれに渡来する。二枚貝のコウライウグイスとは別の生き物。",
+   "tier": 3
+  },
+  {
+   "id": "c4pts5",
+   "parent": "f_pteriidae",
+   "ja": "コウライウグイス",
+   "sci": "Pteria tortirostris",
+   "jaStatus": "standard",
+   "aliases": [],
+   "fact": "ウグイスガイの仲間の二枚貝。鳥のコウライウグイスとは別の生き物。",
+   "verify": {
+    "ja": "和名は Catalogue of Life と WoRMS の日本語名だけで確かめた（iNaturalist には日本語名なし）"
+   },
+   "tier": 4
   }
  ]
 }
