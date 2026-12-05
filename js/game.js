@@ -120,7 +120,7 @@ const exactWin = () => G.won && G.exact !== false;
 const clearN = () => G.gAt || G.guesses.length;  // クリアした回数（ゲキムズは属が当たった回）
 // ---- ヒント（推測回数は減らない）----
 // ヒント1: どの推測とも矛盾しない未推測の種（候補）が残っている枝の名前を出し、外れた枝を灰色にする
-// ヒント2: 正解への経路で、今わかっている節目より1段深い節目を教える
+// ヒント2: 本家は名前を伏せた豆知識。ほかのモードは正解への経路で、今わかっている節目より1段深い節目を教える
 function candidates() {
   const k = deepest(), out = [], ex = G.h2 && G.reveal ? hintExamples(G.reveal) : [];
   for (const s of SP) {
@@ -141,8 +141,9 @@ function useHint(n) {
   if (n === 1 && G.guesses.length >= HINT1 && !G.h1) { G.h1 = true; track(mode + "-hint1"); }
   if (n === 2 && G.guesses.length >= HINT2) {
     if (!G.h2) track(mode + "-hint2");
+    // 本家は名前を伏せた豆知識（系統の位置は盤面とヒント1で分かるので、別の手がかりにする）。ほかのモードは豆知識の無い種が多いので一段先の節目
     const p = path(G.target), next = p[p.indexOf(deepest()) + 1];
-    if (next && next !== G.target && !(BIG() && N[next].rank === "属")) G.reveal = next;
+    if (BIG() && next && next !== G.target && N[next].rank !== "属") G.reveal = next;
     G.h2 = true;
   }
   save(); render();
