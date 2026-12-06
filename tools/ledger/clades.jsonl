@@ -3648,7 +3648,7 @@
 {"id": "g_plagusia_plagusiidae", "parent": "f_plagusiidae", "ja": "Plagusia", "sci": "Plagusia", "rank": "属", "desc": ""}
 {"id": "g_amphiura_amphiuridae", "parent": "f_amphiuridae", "ja": "Amphiura", "sci": "Amphiura", "rank": "属", "desc": ""}
 {"id": "t_stromboidea", "parent": "o_littorinimorpha", "ja": "Stromboidea", "sci": "Stromboidea", "rank": "上科", "desc": ""}
-{"id": "f_strombidae", "parent": "t_stromboidea", "ja": "Strombidae", "sci": "Strombidae", "rank": "科", "desc": "マガキガイなど。化石は約2億年前のジュラ紀の初めから出る。", "main": {"order": 1292}}
+{"id": "f_strombidae", "parent": "t_stromboidea", "ja": "スイショウガイ科", "sci": "Strombidae", "rank": "科", "desc": "マガキガイなど。化石は約2億年前のジュラ紀の初めから出る。", "main": {"order": 1292}}
 {"id": "g_lentigo_strombidae", "parent": "f_strombidae", "ja": "Lentigo", "sci": "Lentigo", "rank": "属", "desc": ""}
 {"id": "g_nucia_leucosiidae", "parent": "f_leucosiidae", "ja": "Nucia", "sci": "Nucia", "rank": "属", "desc": ""}
 {"id": "g_moloha_homolidae", "parent": "f_homolidae", "ja": "Moloha", "sci": "Moloha", "rank": "属", "desc": ""}
