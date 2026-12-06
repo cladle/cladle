@@ -2558,13 +2558,13 @@
 {"id": "f_terebellidae", "parent": "o_terebellida", "ja": "Terebellidae", "sci": "Terebellidae", "rank": "科", "desc": "", "main": {"order": 1277}}
 {"id": "g_polycirrus_terebellidae", "parent": "f_terebellidae", "ja": "Polycirrus", "sci": "Polycirrus", "rank": "属", "desc": ""}
 {"id": "t_argonautoidea", "parent": "o_octopoda", "ja": "Argonautoidea", "sci": "Argonautoidea", "rank": "上科", "desc": ""}
-{"id": "f_argonautidae", "parent": "t_argonautoidea", "ja": "カイダコ科", "sci": "Argonautidae", "rank": "科", "desc": "", "main": {"order": 585}}
+{"id": "f_argonautidae", "parent": "t_argonautoidea", "ja": "カイダコ科", "sci": "Argonautidae", "rank": "科", "desc": "アオイガイ・タコブネなど。タコの仲間なのに体の外側に石灰質の殻をもつ。ただしこの殻は貝殻にふつう見られる微細な構造を欠いてもろく、殻をもたない祖先から二次的に得たものと考えられている。遺伝子の解析では Ocythoidae と組になる。", "main": {"order": 585}}
 {"id": "g_argonauta_argonautidae", "parent": "f_argonautidae", "ja": "Argonauta", "sci": "Argonauta", "rank": "属", "desc": ""}
 {"id": "t_euthyneura", "parent": "heterobranchia", "ja": "Euthyneura", "sci": "Euthyneura", "rank": "下綱", "desc": "異鰓類の大部分をまとめた群で、ウミウシ・アメフラシ・カタツムリ・ナメクジなどを含む。先に分かれたクルマガイ科などと違い、内臓をめぐる神経の輪のねじれがほどけている（名前は「まっすぐな神経」の意味）。", "polytomy": "ゲキムズでは、Catalogue of Life・WoRMS から足した群のうち、この下のどの節目に入るかを決めていないものをここに置いています。"}
 {"id": "t_ringipleura", "parent": "t_euthyneura", "ja": "Ringipleura", "sci": "Ringipleura", "rank": "小綱", "desc": "ウミウシ（裸鰓目）・カメノコフシエラガイ類と、殻をもつマメウラシマガイ科をまとめた群。見た目の共通点は乏しく、遺伝子の解析でまとまる。", "polytomy": "ゲキムズでは、Catalogue of Life・WoRMS から足した群のうち、この下のどの節目に入るかを決めていないものをここに置いています。"}
 {"id": "t_doridoidei", "parent": "doridina", "ja": "Doridoidei", "sci": "Doridoidei", "rank": "下目", "desc": "アオウミウシ・イロウミウシ類など、ドーリス類と呼ばれるウミウシの群。近縁のCladobranchiaと違い、背中の後ろで肛門のまわりに花のようなえらを輪の形に並べる。"}
 {"id": "t_chromodoridoidea", "parent": "t_doridoidei", "ja": "Chromodoridoidea", "sci": "Chromodoridoidea", "rank": "上科", "desc": ""}
-{"id": "f_chromodorididae", "parent": "t_chromodoridoidea", "ja": "イロウミウシ科", "sci": "Chromodorididae", "rank": "科", "desc": "", "main": {"order": 586}}
+{"id": "f_chromodorididae", "parent": "t_chromodoridoidea", "ja": "イロウミウシ科", "sci": "Chromodorididae", "rank": "科", "desc": "アオウミウシ・キイロウミウシなど、色の鮮やかなウミウシ。種数の非常に多い科。ほぼ全種が外套膜に球状の構造（外套皮膚形成体）をもち、餌の海綿からとり込んだ化学物質をここにためて身を守る。", "main": {"order": 586}}
 {"id": "g_hypselodoris_chromodorididae", "parent": "f_chromodorididae", "ja": "Hypselodoris", "sci": "Hypselodoris", "rank": "属", "desc": ""}
 {"id": "t_pleocyemata", "parent": "decapoda", "ja": "Pleocyemata", "sci": "Pleocyemata", "rank": "亜目", "desc": "カニ・ヤドカリ・ザリガニ・イセエビ・コエビなどをまとめた十脚目の亜目（抱卵亜目）。近縁のクルマエビ類（根鰓亜目）が卵を水中に産み放すのに対し、雌が卵を腹肢に抱えて守る。", "polytomy": "ゲキムズでは、Catalogue of Life・WoRMS から足した群のうち、この下のどの節目に入るかを決めていないものをここに置いています。"}
 {"id": "t_dromioidea", "parent": "brachyura", "ja": "Dromioidea", "sci": "Dromioidea", "rank": "上科", "desc": ""}
@@ -2573,7 +2573,7 @@
 {"id": "t_aplousobranchia", "parent": "tunicata", "ja": "Aplousobranchia", "sci": "Aplousobranchia", "rank": "目", "desc": "マンジュウボヤ・ウスボヤなどの目（無管鰓目）。多くは小さな個体が集まって群体を作る。近縁のマボヤ類と違い、体が胸部と腹部に分かれ、生殖腺が腸の輪の中にある。", "main": {"order": 356}}
 {"id": "f_didemnidae", "parent": "t_aplousobranchia", "ja": "Didemnidae", "sci": "Didemnidae", "rank": "科", "desc": "", "main": {"order": 1278}}
 {"id": "g_leptoclinides_didemnidae", "parent": "f_didemnidae", "ja": "Leptoclinides", "sci": "Leptoclinides", "rank": "属", "desc": ""}
-{"id": "f_lottiidae", "parent": "t_lottioidea", "ja": "ユキノカサガイ科", "sci": "Lottiidae", "rank": "科", "desc": "", "main": {"order": 587}}
+{"id": "f_lottiidae", "parent": "t_lottioidea", "ja": "ユキノカサガイ科", "sci": "Lottiidae", "rank": "科", "desc": "コウダカアオガイ・ウノアシ・ナスビカサガイなど、笠形の殻をもつカサガイ。カサガイ類の歯舌は歯と歯の間が広いシャベルの列のような形で、岩の表面の硬い海藻を削り取って食べる。", "main": {"order": 587}}
 {"id": "g_nipponacmea_lottiidae", "parent": "f_lottiidae", "ja": "Nipponacmea", "sci": "Nipponacmea", "rank": "属", "desc": ""}
 {"id": "t_portunoidea", "parent": "brachyura", "ja": "Portunoidea", "sci": "Portunoidea", "rank": "上科", "desc": ""}
 {"id": "f_portunidae", "parent": "t_portunoidea", "ja": "ワタリガニ科", "sci": "Portunidae", "rank": "科", "desc": "", "main": {"order": 588}}
@@ -2604,7 +2604,7 @@
 {"id": "t_mopalioidea", "parent": "t_acanthochitonina", "ja": "Mopalioidea", "sci": "Mopalioidea", "rank": "上科", "desc": ""}
 {"id": "f_tonicellidae", "parent": "t_mopalioidea", "ja": "Tonicellidae", "sci": "Tonicellidae", "rank": "科", "desc": ""}
 {"id": "g_tonicella_tonicellidae", "parent": "f_tonicellidae", "ja": "Tonicella", "sci": "Tonicella", "rank": "属", "desc": ""}
-{"id": "f_polyceridae", "parent": "t_doridoidei", "ja": "フジタウミウシ科", "sci": "Polyceridae", "rank": "科", "desc": "", "main": {"order": 592}}
+{"id": "f_polyceridae", "parent": "t_doridoidei", "ja": "フジタウミウシ科", "sci": "Polyceridae", "rank": "科", "desc": "ウデフリツノザヤウミウシ・ヒカリウミウシなど。遺伝子の解析ではイロウミウシ科に近いとされるが、この科自体が一つのまとまり（単系統）にならないという結果もあり、範囲の見直しが続いている。", "main": {"order": 592}}
 {"id": "g_tambja_polyceridae", "parent": "f_polyceridae", "ja": "Tambja", "sci": "Tambja", "rank": "属", "desc": ""}
 {"id": "t_vacatina", "parent": "scleractinia", "ja": "Vacatina", "sci": "Vacatina", "rank": "亜目", "desc": "キクメイシ・ハナヤサイサンゴ・クサビライシなどを含むイシサンゴの亜目（いわゆる「頑丈系」）。遺伝子の解析で見つかった群で、姉妹群のRefertinaに比べ、厚く重い骨格をもつ種が多い。"}
 {"id": "f_caryophylliidae", "parent": "t_vacatina", "ja": "Caryophylliidae", "sci": "Caryophylliidae", "rank": "科", "desc": ""}
@@ -2629,7 +2629,7 @@
 {"id": "f_halichondriidae", "parent": "t_suberitida", "ja": "Halichondriidae", "sci": "Halichondriidae", "rank": "科", "desc": "", "main": {"order": 595}}
 {"id": "g_ciocalypta_halichondriidae", "parent": "f_halichondriidae", "ja": "Ciocalypta", "sci": "Ciocalypta", "rank": "属", "desc": ""}
 {"id": "t_aeolidioidea", "parent": "cladobranchia", "ja": "Aeolidioidea", "sci": "Aeolidioidea", "rank": "上科", "desc": ""}
-{"id": "f_glaucidae", "parent": "t_aeolidioidea", "ja": "アオミノウミウシ科", "sci": "Glaucidae", "rank": "科", "desc": "", "main": {"order": 596}}
+{"id": "f_glaucidae", "parent": "t_aeolidioidea", "ja": "アオミノウミウシ科", "sci": "Glaucidae", "rank": "科", "desc": "アオミノウミウシなど。多くのミノウミウシが背中に突起を並べるのと違い、体の両側に鰭のような突起を数対もつ。体内に空気をためて浮かび、腹を海面に向けて外洋を漂って暮らす。海底で暮らすヨツスジミノウミウシ科に近縁で、体の中のつくりはよく似る。", "main": {"order": 596}}
 {"id": "g_glaucus_glaucidae", "parent": "f_glaucidae", "ja": "Glaucus", "sci": "Glaucus", "rank": "属", "desc": ""}
 {"id": "t_pylopulmonata", "parent": "tectipleura", "ja": "Pylopulmonata", "sci": "Pylopulmonata", "rank": "上目", "desc": "トウガタガイ科などからなる群。トウガタガイ類は小さな巻貝で、ほかの無脊椎動物に針のような口を刺して体液を吸う。近縁の群とは遺伝子の解析で分かれる。"}
 {"id": "t_pyramidelloidea", "parent": "t_pylopulmonata", "ja": "Pyramidelloidea", "sci": "Pyramidelloidea", "rank": "上科", "desc": ""}
@@ -2641,7 +2641,7 @@
 {"id": "g_sepioteuthis_loliginidae", "parent": "loliginidae", "ja": "Sepioteuthis", "sci": "Sepioteuthis", "rank": "属", "desc": ""}
 {"id": "t_oegopsida", "parent": "decapodiformes", "ja": "開眼目", "sci": "Oegopsida", "rank": "目", "desc": "スルメイカ・ホタルイカ・ソデイカなどを含むイカの目。近縁の閉眼目（ヤリイカ科）と違い、目の前に膜（角膜）がなく、眼球が直接海水に触れる。ほとんどが沖合や深海で暮らす。", "main": {"order": 361}}
 {"id": "t_cranchioidea", "parent": "t_oegopsida", "ja": "Cranchioidea", "sci": "Cranchioidea", "rank": "上科", "desc": ""}
-{"id": "f_ommastrephidae", "parent": "t_cranchioidea", "ja": "アカイカ科", "sci": "Ommastrephidae", "rank": "科", "desc": "", "main": {"order": 597}}
+{"id": "f_ommastrephidae", "parent": "t_cranchioidea", "ja": "アカイカ科", "sci": "Ommastrephidae", "rank": "科", "desc": "アカイカ・トビイカ・スルメイカなど。遺伝子の解析では、一部の属を除いておおむね一つのまとまりになる。", "main": {"order": 597}}
 {"id": "g_ommastrephes_ommastrephidae", "parent": "f_ommastrephidae", "ja": "Ommastrephes", "sci": "Ommastrephes", "rank": "属", "desc": ""}
 {"id": "g_charybdis_portunidae", "parent": "f_portunidae", "ja": "Charybdis", "sci": "Charybdis", "rank": "属", "desc": ""}
 {"id": "g_paracanthomysis_mysidae", "parent": "f_mysidae", "ja": "Paracanthomysis", "sci": "Paracanthomysis", "rank": "属", "desc": ""}
@@ -2668,7 +2668,7 @@
 {"id": "g_ophidiaster_ophidiasteridae", "parent": "f_ophidiasteridae", "ja": "Ophidiaster", "sci": "Ophidiaster", "rank": "属", "desc": ""}
 {"id": "f_monocotylidae", "parent": "monopisthocotyla", "ja": "Monocotylidae", "sci": "Monocotylidae", "rank": "科", "desc": ""}
 {"id": "g_heterocotyle_monocotylidae", "parent": "f_monocotylidae", "ja": "Heterocotyle", "sci": "Heterocotyle", "rank": "属", "desc": ""}
-{"id": "f_facelinidae", "parent": "t_aeolidioidea", "ja": "ヨツスジミノウミウシ科", "sci": "Facelinidae", "rank": "科", "desc": "", "main": {"order": 602}}
+{"id": "f_facelinidae", "parent": "t_aeolidioidea", "ja": "ヨツスジミノウミウシ科", "sci": "Facelinidae", "rank": "科", "desc": "アカエラミノウミウシなど、背中に突起（ミノ）を並べるミノウミウシ。遺伝子の解析では、従来この科に入れられてきた属が二つ以上の別々の群に分かれ、科として単系統でないことが分かっている（アオミノウミウシ科などがその間に入る）。", "main": {"order": 602}}
 {"id": "g_sakuraeolis_facelinidae", "parent": "f_facelinidae", "ja": "Sakuraeolis", "sci": "Sakuraeolis", "rank": "属", "desc": ""}
 {"id": "f_ellisellidae", "parent": "t_scleralcyonacea", "ja": "Ellisellidae", "sci": "Ellisellidae", "rank": "科", "desc": ""}
 {"id": "g_verrucella_ellisellidae", "parent": "f_ellisellidae", "ja": "Verrucella", "sci": "Verrucella", "rank": "属", "desc": ""}
@@ -2696,7 +2696,7 @@
 {"id": "t_pteriomorphia", "parent": "t_autobranchia", "ja": "Pteriomorphia", "sci": "Pteriomorphia", "rank": "下綱", "desc": "カキ・ホタテガイ・イガイ・アカガイ・アコヤガイなどをまとめた二枚貝の群。姉妹群のHeteroconchiaと違い、足糸やセメントで岩に付く種が多く、水管をもたない。"}
 {"id": "t_arcida", "parent": "t_pteriomorphia", "ja": "Arcida", "sci": "Arcida", "rank": "目", "desc": "アカガイ・サルボウなどを含む目。ちょうつがいに小さな歯が一列に並ぶ。近縁のカキやホタテガイの仲間と違い、血液にヘモグロビンを含むため身が赤い種が多い。", "main": {"order": 365}}
 {"id": "t_arcoidea", "parent": "t_arcida", "ja": "Arcoidea", "sci": "Arcoidea", "rank": "上科", "desc": ""}
-{"id": "f_arcidae", "parent": "t_arcoidea", "ja": "フネガイ科", "sci": "Arcidae", "rank": "科", "desc": "", "main": {"order": 605}}
+{"id": "f_arcidae", "parent": "t_arcoidea", "ja": "フネガイ科", "sci": "Arcidae", "rank": "科", "desc": "サルボウガイなど。多くの種が、無脊椎動物では珍しいヘモグロビンを含む血球をもち、血が赤い。外套膜のふちに複眼のような小さな眼が並ぶ。", "main": {"order": 605}}
 {"id": "g_anadara_arcidae", "parent": "f_arcidae", "ja": "Anadara", "sci": "Anadara", "rank": "属", "desc": ""}
 {"id": "g_deltaodon_arcidae", "parent": "f_arcidae", "ja": "Deltaodon", "sci": "Deltaodon", "rank": "属", "desc": ""}
 {"id": "t_ophiacanthida", "parent": "t_ophintegrida", "ja": "Ophiacanthida", "sci": "Ophiacanthida", "rank": "目", "desc": "トゲナガクモヒトデ・オハグロクモヒトデなどを含む目。近縁の目とは主に遺伝子の解析で分かれる。", "main": {"order": 366}}
@@ -2728,7 +2728,7 @@
 {"id": "g_acropora_acroporidae", "parent": "f_acroporidae", "ja": "Acropora", "sci": "Acropora", "rank": "属", "desc": ""}
 {"id": "f_onuphidae", "parent": "eunicida", "ja": "ナナテイソメ科", "sci": "Onuphidae", "rank": "科", "desc": "", "main": {"order": 612}}
 {"id": "g_onuphis_onuphidae", "parent": "f_onuphidae", "ja": "Onuphis", "sci": "Onuphis", "rank": "属", "desc": ""}
-{"id": "f_arminidae", "parent": "cladobranchia", "ja": "Arminidae", "sci": "Arminidae", "rank": "科", "desc": "", "main": {"order": 1280}}
+{"id": "f_arminidae", "parent": "cladobranchia", "ja": "Arminidae", "sci": "Arminidae", "rank": "科", "desc": "ニュウトウタテジマウミウシなど。遺伝子の解析でホクヨウウミウシ科（Tritoniidae）と姉妹群になり、どちらもウミトサカなどの八放サンゴ類を食べる。", "main": {"order": 1280}}
 {"id": "g_armina_arminidae", "parent": "f_arminidae", "ja": "Armina", "sci": "Armina", "rank": "属", "desc": ""}
 {"id": "g_desmophyes_prayidae", "parent": "f_prayidae", "ja": "Desmophyes", "sci": "Desmophyes", "rank": "属", "desc": ""}
 {"id": "f_eurhamphaeidae", "parent": "t_lobata", "ja": "Eurhamphaeidae", "sci": "Eurhamphaeidae", "rank": "科", "desc": ""}
@@ -2752,7 +2752,7 @@
 {"id": "g_lophaster_solasteridae", "parent": "f_solasteridae", "ja": "Lophaster", "sci": "Lophaster", "rank": "属", "desc": ""}
 {"id": "g_apostichopus_stichopodidae", "parent": "f_stichopodidae", "ja": "Apostichopus", "sci": "Apostichopus", "rank": "属", "desc": ""}
 {"id": "t_neogastropoda", "parent": "caenogastropoda", "ja": "Neogastropoda", "sci": "Neogastropoda", "rank": "目", "desc": "イモガイ・アッキガイ・バイ・フデガイなどを含む巻貝の目。ほとんどが肉食で、長くのびる吻と、水を取りこむ水管の溝をもつ。新生腹足類のほかの群とは、肉食に向いた消化管のつくりで区別される。", "main": {"order": 368}}
-{"id": "f_muricidae", "parent": "t_neogastropoda", "ja": "アッキガイ科", "sci": "Muricidae", "rank": "科", "desc": "", "main": {"order": 615}}
+{"id": "f_muricidae", "parent": "t_neogastropoda", "ja": "アッキガイ科", "sci": "Muricidae", "rank": "科", "desc": "アカニシ・クリフレイシ・レイシダマシ・イボニシなど、肉食の巻貝。体から出す臭素を含むインドール化合物は、貝紫（ティリアンパープル）と呼ばれる紫の染料のもとになる。獲物を弱らせるのに毒のある分泌物を使うと考えられている。", "main": {"order": 615}}
 {"id": "g_rapana_muricidae", "parent": "f_muricidae", "ja": "Rapana", "sci": "Rapana", "rank": "属", "desc": ""}
 {"id": "g_crossaster_solasteridae", "parent": "f_solasteridae", "ja": "Crossaster", "sci": "Crossaster", "rank": "属", "desc": ""}
 {"id": "t_majoidea", "parent": "brachyura", "ja": "Majoidea", "sci": "Majoidea", "rank": "上科", "desc": ""}
@@ -2800,7 +2800,7 @@
 {"id": "f_pyrostephidae", "parent": "t_physonectae", "ja": "Pyrostephidae", "sci": "Pyrostephidae", "rank": "科", "desc": ""}
 {"id": "g_bargmannia_pyrostephidae", "parent": "f_pyrostephidae", "ja": "Bargmannia", "sci": "Bargmannia", "rank": "属", "desc": ""}
 {"id": "t_trochoidea", "parent": "o_trochida", "ja": "Trochoidea", "sci": "Trochoidea", "rank": "上科", "desc": ""}
-{"id": "f_trochidae", "parent": "t_trochoidea", "ja": "ニシキウズガイ科", "sci": "Trochidae", "rank": "科", "desc": "", "main": {"order": 618}}
+{"id": "f_trochidae", "parent": "t_trochoidea", "ja": "ニシキウズガイ科", "sci": "Trochidae", "rank": "科", "desc": "オキナワイシダタミ・イシダタミなど。", "main": {"order": 618}}
 {"id": "g_ethalia_trochidae", "parent": "f_trochidae", "ja": "Ethalia", "sci": "Ethalia", "rank": "属", "desc": ""}
 {"id": "f_bolinopsidae", "parent": "t_lobata", "ja": "カブトクラゲ科", "sci": "Bolinopsidae", "rank": "科", "desc": "", "main": {"order": 619}}
 {"id": "g_bolinopsis_bolinopsidae", "parent": "f_bolinopsidae", "ja": "Bolinopsis", "sci": "Bolinopsis", "rank": "属", "desc": ""}
@@ -2821,7 +2821,7 @@
 {"id": "t_imparidentia", "parent": "t_euheterodonta", "ja": "Imparidentia", "sci": "Imparidentia", "rank": "上目", "desc": "アサリ・バカガイ・シャコガイ・ツキガイなどをまとめた二枚貝の群。姉妹群のAnomalodesmataとの見た目の共通点は無く、遺伝子の解析でまとまる。"}
 {"id": "t_adapedonta", "parent": "t_imparidentia", "ja": "Adapedonta", "sci": "Adapedonta", "rank": "目", "desc": "マテガイ・キヌマトイガイなどを含む目。マテガイ類は細長い殻で砂に深く縦に潜る。近縁の群とは主に遺伝子の解析で分かれる。", "main": {"order": 370}}
 {"id": "t_solenoidea", "parent": "t_adapedonta", "ja": "Solenoidea", "sci": "Solenoidea", "rank": "上科", "desc": ""}
-{"id": "f_solenidae", "parent": "t_solenoidea", "ja": "マテガイ科", "sci": "Solenidae", "rank": "科", "desc": "", "main": {"order": 620}}
+{"id": "f_solenidae", "parent": "t_solenoidea", "ja": "マテガイ科", "sci": "Solenidae", "rank": "科", "desc": "マテガイなど。", "main": {"order": 620}}
 {"id": "g_solen_solenidae", "parent": "f_solenidae", "ja": "Solen", "sci": "Solen", "rank": "属", "desc": ""}
 {"id": "g_atergatis_xanthidae", "parent": "f_xanthidae", "ja": "Atergatis", "sci": "Atergatis", "rank": "属", "desc": ""}
 {"id": "t_sacoglossa", "parent": "tectipleura", "ja": "Sacoglossa", "sci": "Sacoglossa", "rank": "上目", "desc": "ミドリガイ・ブドウガイの一部などを含む群（嚢舌類）。近縁の群と違い、藻類の細胞に歯舌で穴をあけて中身を吸う。食べた藻類の葉緑体を体内で働かせ続ける種もいる。"}
@@ -2842,7 +2842,7 @@
 {"id": "f_acanthogorgiidae", "parent": "t_malacalcyonacea", "ja": "Acanthogorgiidae", "sci": "Acanthogorgiidae", "rank": "科", "desc": ""}
 {"id": "g_menella_acanthogorgiidae", "parent": "f_acanthogorgiidae", "ja": "Menella", "sci": "Menella", "rank": "属", "desc": ""}
 {"id": "t_chitonoidea", "parent": "t_chitonida", "ja": "Chitonoidea", "sci": "Chitonoidea", "rank": "上科", "desc": ""}
-{"id": "f_ischnochitonidae", "parent": "t_chitonoidea", "ja": "Ischnochitonidae", "sci": "Ischnochitonidae", "rank": "科", "desc": "", "main": {"order": 1281}}
+{"id": "f_ischnochitonidae", "parent": "t_chitonoidea", "ja": "ウスヒザラガイ科", "sci": "Ischnochitonidae", "rank": "科", "desc": "ヤスリヒザラガイなど。ヒザラガイ類の約半分の種を含むウスヒザラガイ亜目に入る。ミトコンドリアゲノムの系統解析では、この科は一つのまとまりにならなかった（支持は低い）。", "main": {"order": 1281}}
 {"id": "g_lepidozona_ischnochitonidae", "parent": "f_ischnochitonidae", "ja": "Lepidozona", "sci": "Lepidozona", "rank": "属", "desc": ""}
 {"id": "t_sphaeromatoidea", "parent": "isopoda", "ja": "Sphaeromatoidea", "sci": "Sphaeromatoidea", "rank": "上科", "desc": ""}
 {"id": "f_sphaeromatidae", "parent": "t_sphaeromatoidea", "ja": "Sphaeromatidae", "sci": "Sphaeromatidae", "rank": "科", "desc": "", "main": {"order": 1282}}
@@ -2858,7 +2858,7 @@
 {"id": "t_haustorioidea", "parent": "t_lysianassida", "ja": "Haustorioidea", "sci": "Haustorioidea", "rank": "上科", "desc": ""}
 {"id": "f_haustoriidae", "parent": "t_haustorioidea", "ja": "Haustoriidae", "sci": "Haustoriidae", "rank": "科", "desc": ""}
 {"id": "g_eohaustorius_haustoriidae", "parent": "f_haustoriidae", "ja": "Eohaustorius", "sci": "Eohaustorius", "rank": "属", "desc": ""}
-{"id": "f_pleurotomariidae", "parent": "o_pleurotomariida", "ja": "Pleurotomariidae", "sci": "Pleurotomariidae", "rank": "科", "desc": "", "main": {"order": 622}}
+{"id": "f_pleurotomariidae", "parent": "o_pleurotomariida", "ja": "オキナエビスガイ科", "sci": "Pleurotomariidae", "rank": "科", "desc": "ベニオキナエビスなど。三畳紀前期に現れた古い科で、白亜紀の終わりまでに同じ上科のほかの科が絶え、この科だけが生き残った。上科全体で約1,500種が化石で記載されているのに対し、現生種は30種ほどしかない。", "main": {"order": 622}}
 {"id": "g_bayerotrochus_pleurotomariidae", "parent": "f_pleurotomariidae", "ja": "Bayerotrochus", "sci": "Bayerotrochus", "rank": "属", "desc": ""}
 {"id": "g_barrimysia_imparidentia", "parent": "f_lasaeidae", "ja": "Barrimysia", "sci": "Barrimysia", "rank": "属", "desc": ""}
 {"id": "t_cardiida", "parent": "t_imparidentia", "ja": "Cardiida", "sci": "Cardiida", "rank": "目", "desc": "ザルガイ科（シャコガイを含む）とニッコウガイ・マスオガイなどの仲間をまとめた目。近縁のマルスダレガイの群（Venerida）とは主に遺伝子の解析で分かれる。", "main": {"order": 373}}
@@ -2893,12 +2893,12 @@
 {"id": "g_janthina_epitoniidae", "parent": "f_epitoniidae", "ja": "Janthina", "sci": "Janthina", "rank": "属", "desc": ""}
 {"id": "f_cancellariidae", "parent": "t_neogastropoda", "ja": "Cancellariidae", "sci": "Cancellariidae", "rank": "科", "desc": ""}
 {"id": "g_nipponaphera_cancellariidae", "parent": "f_cancellariidae", "ja": "Nipponaphera", "sci": "Nipponaphera", "rank": "属", "desc": ""}
-{"id": "f_cardiidae", "parent": "t_cardiida", "ja": "ザルガイ科", "sci": "Cardiidae", "rank": "科", "desc": "", "main": {"order": 624}}
+{"id": "f_cardiidae", "parent": "t_cardiida", "ja": "ザルガイ科", "sci": "Cardiidae", "rank": "科", "desc": "オオシャコガイ・ヒレシャコガイ・トリガイなど。", "main": {"order": 624}}
 {"id": "g_vasticardium_cardiidae", "parent": "f_cardiidae", "ja": "Vasticardium", "sci": "Vasticardium", "rank": "属", "desc": ""}
 {"id": "f_semelidae", "parent": "t_tellinoidea", "ja": "Semelidae", "sci": "Semelidae", "rank": "科", "desc": ""}
 {"id": "g_semele_semelidae", "parent": "f_semelidae", "ja": "Semele", "sci": "Semele", "rank": "属", "desc": ""}
 {"id": "t_lepetellida", "parent": "vetigastropoda", "ja": "Lepetellida", "sci": "Lepetellida", "rank": "目", "desc": "アワビ・スカシガイ・テンガイなどを含む目。近縁のニシキウズ類などと違い、殻に穴や切れこみがあり、そこから水を出す種が多い。", "main": {"order": 374}}
-{"id": "f_fissurellidae", "parent": "t_lepetellida", "ja": "Fissurellidae", "sci": "Fissurellidae", "rank": "科", "desc": "", "main": {"order": 1283}}
+{"id": "f_fissurellidae", "parent": "t_lepetellida", "ja": "スカシガイ科", "sci": "Fissurellidae", "rank": "科", "desc": "スカシガイなど。笠形の殻のてっぺんかふちに穴があり、岩の上だけで暮らす。多くは藻類・海綿・デトリタスを食べる。この科の Megathura の血液の色素（KLH）は医学研究で広く使われる。", "main": {"order": 1283}}
 {"id": "g_diodora_fissurellidae", "parent": "f_fissurellidae", "ja": "Diodora", "sci": "Diodora", "rank": "属", "desc": ""}
 {"id": "f_pocilloporidae", "parent": "t_vacatina", "ja": "Pocilloporidae", "sci": "Pocilloporidae", "rank": "科", "desc": ""}
 {"id": "g_madracis_pocilloporidae", "parent": "f_pocilloporidae", "ja": "Madracis", "sci": "Madracis", "rank": "属", "desc": ""}
@@ -3000,7 +3000,7 @@
 {"id": "t_truncatelloidea", "parent": "o_littorinimorpha", "ja": "Truncatelloidea", "sci": "Truncatelloidea", "rank": "上科", "desc": ""}
 {"id": "f_assimineidae", "parent": "t_truncatelloidea", "ja": "Assimineidae", "sci": "Assimineidae", "rank": "科", "desc": ""}
 {"id": "g_pseudomphala_assimineidae", "parent": "f_assimineidae", "ja": "Pseudomphala", "sci": "Pseudomphala", "rank": "属", "desc": ""}
-{"id": "f_ovulidae", "parent": "t_cypraeoidea", "ja": "ウミウサギガイ科", "sci": "Ovulidae", "rank": "科", "desc": "", "main": {"order": 631}}
+{"id": "f_ovulidae", "parent": "t_cypraeoidea", "ja": "ウミウサギガイ科", "sci": "Ovulidae", "rank": "科", "desc": "ウミウサギガイなど。温帯から熱帯の海に広く分布し、1種を除くすべての種が八放サンゴ類やツノサンゴ類の上で暮らし、その枝を歩き回ってポリプや組織を食べる。", "main": {"order": 631}}
 {"id": "g_dentiovula_ovulidae", "parent": "f_ovulidae", "ja": "Dentiovula", "sci": "Dentiovula", "rank": "属", "desc": ""}
 {"id": "f_colomastigidae", "parent": "amphipoda", "ja": "Colomastigidae", "sci": "Colomastigidae", "rank": "科", "desc": ""}
 {"id": "g_colomastix_colomastigidae", "parent": "f_colomastigidae", "ja": "Colomastix", "sci": "Colomastix", "rank": "属", "desc": ""}
@@ -3011,7 +3011,7 @@
 {"id": "g_symmius_chaetiliidae", "parent": "f_chaetiliidae", "ja": "Symmius", "sci": "Symmius", "rank": "属", "desc": ""}
 {"id": "f_lestrigonidae", "parent": "t_phronimoidea", "ja": "Lestrigonidae", "sci": "Lestrigonidae", "rank": "科", "desc": ""}
 {"id": "g_hyperioides_lestrigonidae", "parent": "f_lestrigonidae", "ja": "Hyperioides", "sci": "Hyperioides", "rank": "属", "desc": ""}
-{"id": "f_naticidae", "parent": "o_littorinimorpha", "ja": "タマガイ科", "sci": "Naticidae", "rank": "科", "desc": "", "main": {"order": 632}}
+{"id": "f_naticidae", "parent": "o_littorinimorpha", "ja": "タマガイ科", "sci": "Naticidae", "rank": "科", "desc": "ゴマフダマ・ツメタガイなど。一部の種からフグ毒（テトロドトキシン）が見つかっている。", "main": {"order": 632}}
 {"id": "g_cryptonatica_naticidae", "parent": "f_naticidae", "ja": "Cryptonatica", "sci": "Cryptonatica", "rank": "属", "desc": ""}
 {"id": "g_pseudocingulina_pyramidellidae", "parent": "f_pyramidellidae", "ja": "Pseudocingulina", "sci": "Pseudocingulina", "rank": "属", "desc": ""}
 {"id": "g_murex_muricidae", "parent": "f_muricidae", "ja": "Murex", "sci": "Murex", "rank": "属", "desc": ""}
@@ -3053,9 +3053,9 @@
 {"id": "t_lucinida", "parent": "t_imparidentia", "ja": "Lucinida", "sci": "Lucinida", "rank": "目", "desc": "ツキガイ・ハナシガイなどを含む目。えらの中に硫黄を利用する細菌を共生させ、その細菌が作る栄養に頼って暮らす。これが近縁の群と大きく違う点。"}
 {"id": "f_lucinidae", "parent": "t_lucinida", "ja": "Lucinidae", "sci": "Lucinidae", "rank": "科", "desc": ""}
 {"id": "g_elliptiolucina_lucinidae", "parent": "f_lucinidae", "ja": "Elliptiolucina", "sci": "Elliptiolucina", "rank": "属", "desc": ""}
-{"id": "f_littorinidae", "parent": "o_littorinimorpha", "ja": "タマキビ科", "sci": "Littorinidae", "rank": "科", "desc": "", "main": {"order": 634}}
+{"id": "f_littorinidae", "parent": "o_littorinimorpha", "ja": "タマキビ科", "sci": "Littorinidae", "rank": "科", "desc": "アラレタマキビ・イボタマキビ・タマキビなど。", "main": {"order": 634}}
 {"id": "g_littorina_littorinidae", "parent": "f_littorinidae", "ja": "Littorina", "sci": "Littorina", "rank": "属", "desc": ""}
-{"id": "f_nassariidae", "parent": "t_buccinoidea", "ja": "Nassariidae", "sci": "Nassariidae", "rank": "科", "desc": "", "main": {"order": 1287}}
+{"id": "f_nassariidae", "parent": "t_buccinoidea", "ja": "オリイレヨフバイ科", "sci": "Nassariidae", "rank": "科", "desc": "アラムシロなど。フグ毒（テトロドトキシン）をもつ種が知られ、中国ではこの科の小さな巻貝を食べた約30人が中毒を起こした例がある。", "main": {"order": 1287}}
 {"id": "g_nassarius_nassariidae", "parent": "f_nassariidae", "ja": "Nassarius", "sci": "Nassarius", "rank": "属", "desc": ""}
 {"id": "f_sabellidae", "parent": "sabellida", "ja": "ケヤリムシ科", "sci": "Sabellidae", "rank": "科", "desc": "", "main": {"order": 635}}
 {"id": "g_parasabella_sabellidae", "parent": "f_sabellidae", "ja": "Parasabella", "sci": "Parasabella", "rank": "属", "desc": ""}
@@ -3075,7 +3075,7 @@
 {"id": "t_aphroditiformia", "parent": "phyllodocida", "ja": "Aphroditiformia", "sci": "Aphroditiformia", "rank": "亜目", "desc": "ウロコムシ類をまとめたサシバゴカイ目の亜目。近縁の亜目と違い、背中に鱗のような板（背鱗）が並ぶ。"}
 {"id": "f_polynoidae", "parent": "t_aphroditiformia", "ja": "ウロコムシ科", "sci": "Polynoidae", "rank": "科", "desc": "", "main": {"order": 636}}
 {"id": "g_hesperonoe_polynoidae", "parent": "f_polynoidae", "ja": "Hesperonoe", "sci": "Hesperonoe", "rank": "属", "desc": ""}
-{"id": "f_octopodidae", "parent": "o_octopoda", "ja": "マダコ科", "sci": "Octopodidae", "rank": "科", "desc": "", "main": {"order": 637}}
+{"id": "f_octopodidae", "parent": "o_octopoda", "ja": "マダコ科", "sci": "Octopodidae", "rank": "科", "desc": "マダコ・イイダコ・ヒョウモンダコ・テナガダコ・マメダコなど、ひれのない海底のタコ。以前の広い意味のマダコ科やマダコ属は遺伝子の解析で一つのまとまりにならなかったが、ミズダコ科などを分けた今の範囲では一つのまとまりになるという結果が出ている。吸盤が2列に並ぶ海底のタコの科は、まとめて一つの群になる。", "main": {"order": 637}}
 {"id": "g_octopus_octopodidae", "parent": "f_octopodidae", "ja": "Octopus", "sci": "Octopus", "rank": "属", "desc": ""}
 {"id": "f_agalmatidae", "parent": "t_physonectae", "ja": "Agalmatidae", "sci": "Agalmatidae", "rank": "科", "desc": ""}
 {"id": "g_frillagalma_agalmatidae", "parent": "f_agalmatidae", "ja": "Frillagalma", "sci": "Frillagalma", "rank": "属", "desc": ""}
@@ -3113,7 +3113,7 @@
 {"id": "f_ulmaridae", "parent": "t_semaeostomeae", "ja": "ミズクラゲ科", "sci": "Ulmaridae", "rank": "科", "desc": "", "main": {"order": 639}}
 {"id": "g_parumbrosa_ulmaridae", "parent": "f_ulmaridae", "ja": "Parumbrosa", "sci": "Parumbrosa", "rank": "属", "desc": ""}
 {"id": "t_aplysiida", "parent": "tectipleura", "ja": "Aplysiida", "sci": "Aplysiida", "rank": "目", "desc": "アメフラシ類の目。殻は薄く体の中に埋もれる。近縁の群と違い、刺激を受けると紫色の汁を出す。海藻を食べる。", "main": {"order": 378}}
-{"id": "f_aplysiidae", "parent": "t_aplysiida", "ja": "アメフラシ科", "sci": "Aplysiidae", "rank": "科", "desc": "", "main": {"order": 640}}
+{"id": "f_aplysiidae", "parent": "t_aplysiida", "ja": "アメフラシ科", "sci": "Aplysiidae", "rank": "科", "desc": "アメフラシ・ジャンボアメフラシ・ウミナメクジなど。紅藻・緑藻・褐藻などの海藻を食べる草食のウミウシで、海藻を分解する酵素を多くもつ。", "main": {"order": 640}}
 {"id": "g_aplysia_aplysiidae", "parent": "f_aplysiidae", "ja": "Aplysia", "sci": "Aplysia", "rank": "属", "desc": ""}
 {"id": "g_gastropteron_gastropteridae", "parent": "f_gastropteridae", "ja": "Gastropteron", "sci": "Gastropteron", "rank": "属", "desc": ""}
 {"id": "g_micromussa_lobophylliidae", "parent": "f_lobophylliidae", "ja": "Micromussa", "sci": "Micromussa", "rank": "属", "desc": ""}
@@ -3231,7 +3231,7 @@
 {"id": "f_mangeliidae", "parent": "t_conoidea", "ja": "Mangeliidae", "sci": "Mangeliidae", "rank": "科", "desc": ""}
 {"id": "g_curtitoma_mangeliidae", "parent": "f_mangeliidae", "ja": "Curtitoma", "sci": "Curtitoma", "rank": "属", "desc": ""}
 {"id": "t_mytiloidea", "parent": "o_mytilida", "ja": "Mytiloidea", "sci": "Mytiloidea", "rank": "上科", "desc": ""}
-{"id": "f_mytilidae", "parent": "t_mytiloidea", "ja": "イガイ科", "sci": "Mytilidae", "rank": "科", "desc": "", "main": {"order": 648}}
+{"id": "f_mytilidae", "parent": "t_mytiloidea", "ja": "イガイ科", "sci": "Mytilidae", "rank": "科", "desc": "ムラサキイガイ・イガイなど。足糸（そくし）という糸の束を出してものにくっつく。泥に潜るもの、岩の表面にむき出しで付くもの、その中間までさまざまで、細菌と共生する小型の種もいる。", "main": {"order": 648}}
 {"id": "g_septifer_mytilidae", "parent": "f_mytilidae", "ja": "Septifer", "sci": "Septifer", "rank": "属", "desc": ""}
 {"id": "g_cardiomya_cuspidariidae", "parent": "f_cuspidariidae", "ja": "Cardiomya", "sci": "Cardiomya", "rank": "属", "desc": ""}
 {"id": "t_enthemonae", "parent": "actiniaria", "ja": "Enthemonae", "sci": "Enthemonae", "rank": "亜目", "desc": "ハタゴイソギンチャク・ウメボシイソギンチャクなど、イソギンチャクの大部分を含む亜目。姉妹群のAnenthemonaeと違い、体の中を仕切る隔膜が典型的な並び方をする。"}
@@ -3246,7 +3246,7 @@
 {"id": "g_geothelphusa_potamidae", "parent": "f_potamidae", "ja": "Geothelphusa", "sci": "Geothelphusa", "rank": "属", "desc": ""}
 {"id": "f_leptastreidae", "parent": "t_vacatina", "ja": "Leptastreidae", "sci": "Leptastreidae", "rank": "科", "desc": ""}
 {"id": "g_leptastrea_leptastreidae", "parent": "f_leptastreidae", "ja": "Leptastrea", "sci": "Leptastrea", "rank": "属", "desc": ""}
-{"id": "f_conidae", "parent": "t_conoidea", "ja": "イモガイ科", "sci": "Conidae", "rank": "科", "desc": "", "main": {"order": 650}}
+{"id": "f_conidae", "parent": "t_conoidea", "ja": "イモガイ科", "sci": "Conidae", "rank": "科", "desc": "アンボイナ・タガヤサンミナシなど、毒で獲物をとる巻貝。毒をもつ軟体動物の多くはこの科を含むイモガイ上科に入る。獲物をとる毒とは別に、身を守るための毒をもち、これが魚を食べる種の毒のもとになったと考えられている。", "main": {"order": 650}}
 {"id": "g_conus_conidae", "parent": "f_conidae", "ja": "Conus", "sci": "Conus", "rank": "属", "desc": ""}
 {"id": "f_hydractiniidae", "parent": "o_anthoathecata", "ja": "Hydractiniidae", "sci": "Hydractiniidae", "rank": "科", "desc": ""}
 {"id": "g_hydractinia_hydractiniidae", "parent": "f_hydractiniidae", "ja": "Hydractinia", "sci": "Hydractinia", "rank": "属", "desc": ""}
@@ -3380,7 +3380,7 @@
 {"id": "t_pteropoda", "parent": "tectipleura", "ja": "Pteropoda", "sci": "Pteropoda", "rank": "目", "desc": "ハダカカメガイ（クリオネ）・ウキヅノガイなどの翼足類。近縁の群と違い、足が翼のように広がり、一生を海中を泳いで暮らす。", "main": {"order": 383}}
 {"id": "t_gymnosomata", "parent": "t_pteropoda", "ja": "Gymnosomata", "sci": "Gymnosomata", "rank": "亜目", "desc": "ハダカカメガイ（クリオネ）など、殻をもたない翼足類の亜目。殻をもつ翼足類（Euthecosomata）を捕まえて食べる肉食。"}
 {"id": "t_clionoidea", "parent": "t_gymnosomata", "ja": "Clionoidea", "sci": "Clionoidea", "rank": "上科", "desc": ""}
-{"id": "f_clionidae", "parent": "t_clionoidea", "ja": "Clionidae", "sci": "Clionidae", "rank": "科", "desc": "", "main": {"order": 657}}
+{"id": "f_clionidae", "parent": "t_clionoidea", "ja": "Clionidae", "sci": "Clionidae", "rank": "科", "desc": "ハダカカメガイ（クリオネ）など、海を漂って暮らす小さな巻貝。成長の途中で殻を失い、体はゼラチン質で透明。遺伝子の解析では、裸殻翼足類の今の科の分け方は支持されていない。", "main": {"order": 657}}
 {"id": "g_paedoclione_clionidae", "parent": "f_clionidae", "ja": "Paedoclione", "sci": "Paedoclione", "rank": "属", "desc": ""}
 {"id": "g_paracaprella_caprellidae", "parent": "f_caprellidae", "ja": "Paracaprella", "sci": "Paracaprella", "rank": "属", "desc": ""}
 {"id": "g_comitas_pseudomelatomidae", "parent": "f_pseudomelatomidae", "ja": "Comitas", "sci": "Comitas", "rank": "属", "desc": ""}
@@ -3390,7 +3390,7 @@
 {"id": "g_homola_homolidae", "parent": "f_homolidae", "ja": "Homola", "sci": "Homola", "rank": "属", "desc": ""}
 {"id": "g_laemodonta_eupulmonata", "parent": "f_ellobiidae", "ja": "Laemodonta", "sci": "Laemodonta", "rank": "属", "desc": ""}
 {"id": "g_brocchinia_cancellariidae", "parent": "f_cancellariidae", "ja": "Brocchinia", "sci": "Brocchinia", "rank": "属", "desc": ""}
-{"id": "f_pectinidae", "parent": "t_pectinoidea", "ja": "イタヤガイ科", "sci": "Pectinidae", "rank": "科", "desc": "", "main": {"order": 658}}
+{"id": "f_pectinidae", "parent": "t_pectinoidea", "ja": "イタヤガイ科", "sci": "Pectinidae", "rank": "科", "desc": "ホタテガイなど。", "main": {"order": 658}}
 {"id": "g_cryptopecten_pectinidae", "parent": "f_pectinidae", "ja": "Cryptopecten", "sci": "Cryptopecten", "rank": "属", "desc": ""}
 {"id": "g_gyrineum_cymatiidae", "parent": "f_cymatiidae", "ja": "Gyrineum", "sci": "Gyrineum", "rank": "属", "desc": ""}
 {"id": "f_kamakidae", "parent": "t_photoidea", "ja": "Kamakidae", "sci": "Kamakidae", "rank": "科", "desc": ""}
@@ -3407,7 +3407,7 @@
 {"id": "f_aglaopheniidae", "parent": "t_plumularioidea", "ja": "Aglaopheniidae", "sci": "Aglaopheniidae", "rank": "科", "desc": "", "main": {"order": 660}}
 {"id": "g_gymnangium_aglaopheniidae", "parent": "f_aglaopheniidae", "ja": "Gymnangium", "sci": "Gymnangium", "rank": "属", "desc": ""}
 {"id": "t_phyllidioidea", "parent": "t_doridoidei", "ja": "Phyllidioidea", "sci": "Phyllidioidea", "rank": "上科", "desc": ""}
-{"id": "f_dendrodorididae", "parent": "t_phyllidioidea", "ja": "クロシタナシウミウシ科", "sci": "Dendrodorididae", "rank": "科", "desc": "", "main": {"order": 661}}
+{"id": "f_dendrodorididae", "parent": "t_phyllidioidea", "ja": "クロシタナシウミウシ科", "sci": "Dendrodorididae", "rank": "科", "desc": "クロシタナシウミウシなど。遺伝子の解析では、科の中の一部の群（Doriopsilla）が イボウミウシ科（Phyllidiidae）のほうに近くなり、科が一つのまとまり（単系統）にならないという結果が出ている。", "main": {"order": 661}}
 {"id": "g_dendrodoris_dendrodorididae", "parent": "f_dendrodorididae", "ja": "Dendrodoris", "sci": "Dendrodoris", "rank": "属", "desc": ""}
 {"id": "g_lobophyllia_lobophylliidae", "parent": "f_lobophylliidae", "ja": "Lobophyllia", "sci": "Lobophyllia", "rank": "属", "desc": ""}
 {"id": "t_talitrida", "parent": "t_senticaudata", "ja": "Talitrida", "sci": "Talitrida", "rank": "下目", "desc": "ハマトビムシ類・モクズヨコエビ類を含むヨコエビの下目。浜辺の打ち上げ海藻の下や陸上の落ち葉の中に進出した種を含む。近縁のCorophiida（管や海藻にとりつく）と違い、跳ねて動き回る種が多い。"}
@@ -3505,7 +3505,7 @@
 {"id": "g_millepora_milleporidae", "parent": "f_milleporidae", "ja": "Millepora", "sci": "Millepora", "rank": "属", "desc": ""}
 {"id": "t_ostreida", "parent": "t_pteriomorphia", "ja": "カキ目", "sci": "Ostreida", "rank": "目", "desc": "カキ・アコヤガイ・ハボウキガイなどを含む目。カキ類は片方の殻を岩に固着させ、殻を閉じる筋肉は1つだけになる。近縁のホタテガイの仲間とは、主に殻のつくりと遺伝子の解析で分かれる。", "main": {"order": 385}}
 {"id": "t_ostreoidea", "parent": "t_ostreida", "ja": "Ostreoidea", "sci": "Ostreoidea", "rank": "上科", "desc": ""}
-{"id": "f_ostreidae", "parent": "t_ostreoidea", "ja": "イタボガキ科", "sci": "Ostreidae", "rank": "科", "desc": "", "main": {"order": 664}}
+{"id": "f_ostreidae", "parent": "t_ostreoidea", "ja": "イタボガキ科", "sci": "Ostreidae", "rank": "科", "desc": "マガキ・イワガキ・ケガキなど。", "main": {"order": 664}}
 {"id": "g_ostrea_ostreidae", "parent": "f_ostreidae", "ja": "Ostrea", "sci": "Ostrea", "rank": "属", "desc": ""}
 {"id": "g_botrylloides_styelidae", "parent": "f_styelidae", "ja": "Botrylloides", "sci": "Botrylloides", "rank": "属", "desc": ""}
 {"id": "g_pecten_pectinidae", "parent": "f_pectinidae", "ja": "Pecten", "sci": "Pecten", "rank": "属", "desc": ""}
@@ -3620,13 +3620,13 @@
 {"id": "f_colobometridae", "parent": "t_himerometroidea", "ja": "Colobometridae", "sci": "Colobometridae", "rank": "科", "desc": ""}
 {"id": "g_colobometra_colobometridae", "parent": "f_colobometridae", "ja": "Colobometra", "sci": "Colobometra", "rank": "属", "desc": ""}
 {"id": "g_sthenelanella_sigalionidae", "parent": "f_sigalionidae", "ja": "Sthenelanella", "sci": "Sthenelanella", "rank": "属", "desc": ""}
-{"id": "f_haliotidae", "parent": "t_lepetellida", "ja": "ミミガイ科", "sci": "Haliotidae", "rank": "科", "desc": "", "main": {"order": 667}}
+{"id": "f_haliotidae", "parent": "t_lepetellida", "ja": "ミミガイ科", "sci": "Haliotidae", "rank": "科", "desc": "クロアワビ・トコブシなど。", "main": {"order": 667}}
 {"id": "g_haliotis_haliotidae", "parent": "f_haliotidae", "ja": "Haliotis", "sci": "Haliotis", "rank": "属", "desc": ""}
 {"id": "g_romaleon_cancridae", "parent": "f_cancridae", "ja": "Romaleon", "sci": "Romaleon", "rank": "属", "desc": ""}
 {"id": "g_solatisonax_architectonicidae", "parent": "f_architectonicidae", "ja": "Solatisonax", "sci": "Solatisonax", "rank": "属", "desc": ""}
 {"id": "f_sarcophytidae", "parent": "t_malacalcyonacea", "ja": "Sarcophytidae", "sci": "Sarcophytidae", "rank": "科", "desc": ""}
 {"id": "g_lobophytum_sarcophytidae", "parent": "f_sarcophytidae", "ja": "Lobophytum", "sci": "Lobophytum", "rank": "属", "desc": ""}
-{"id": "f_batillariidae", "parent": "t_cerithioidea", "ja": "ウミニナ科", "sci": "Batillariidae", "rank": "科", "desc": "", "main": {"order": 668}}
+{"id": "f_batillariidae", "parent": "t_cerithioidea", "ja": "ウミニナ科", "sci": "Batillariidae", "rank": "科", "desc": "ウミニナなど。", "main": {"order": 668}}
 {"id": "g_batillaria_batillariidae", "parent": "f_batillariidae", "ja": "Batillaria", "sci": "Batillaria", "rank": "属", "desc": ""}
 {"id": "t_isocrinida", "parent": "t_articulata", "ja": "Isocrinida", "sci": "Isocrinida", "rank": "目", "desc": "トリノアシ・オオウミユリなどの目。近縁のウミシダ類と違い、成体も長い柄をもち、柄の節から輪状に巻枝が出る。", "main": {"order": 387}}
 {"id": "f_isocrinidae", "parent": "t_isocrinida", "ja": "ゴカクウミユリ科", "sci": "Isocrinidae", "rank": "科", "desc": "", "main": {"order": 669}}
@@ -3648,7 +3648,7 @@
 {"id": "g_plagusia_plagusiidae", "parent": "f_plagusiidae", "ja": "Plagusia", "sci": "Plagusia", "rank": "属", "desc": ""}
 {"id": "g_amphiura_amphiuridae", "parent": "f_amphiuridae", "ja": "Amphiura", "sci": "Amphiura", "rank": "属", "desc": ""}
 {"id": "t_stromboidea", "parent": "o_littorinimorpha", "ja": "Stromboidea", "sci": "Stromboidea", "rank": "上科", "desc": ""}
-{"id": "f_strombidae", "parent": "t_stromboidea", "ja": "Strombidae", "sci": "Strombidae", "rank": "科", "desc": "", "main": {"order": 1292}}
+{"id": "f_strombidae", "parent": "t_stromboidea", "ja": "スイショウガイ科", "sci": "Strombidae", "rank": "科", "desc": "マガキガイなど。化石は約2億年前のジュラ紀の初めから出る。", "main": {"order": 1292}}
 {"id": "g_lentigo_strombidae", "parent": "f_strombidae", "ja": "Lentigo", "sci": "Lentigo", "rank": "属", "desc": ""}
 {"id": "g_nucia_leucosiidae", "parent": "f_leucosiidae", "ja": "Nucia", "sci": "Nucia", "rank": "属", "desc": ""}
 {"id": "g_moloha_homolidae", "parent": "f_homolidae", "ja": "Moloha", "sci": "Moloha", "rank": "属", "desc": ""}
@@ -3683,7 +3683,7 @@
 {"id": "g_acaudina_caudinidae", "parent": "f_caudinidae", "ja": "Acaudina", "sci": "Acaudina", "rank": "属", "desc": ""}
 {"id": "g_pterygia_mitridae", "parent": "f_mitridae", "ja": "Pterygia", "sci": "Pterygia", "rank": "属", "desc": ""}
 {"id": "t_cryptoplacoidea", "parent": "t_acanthochitonina", "ja": "Cryptoplacoidea", "sci": "Cryptoplacoidea", "rank": "上科", "desc": ""}
-{"id": "f_cryptoplacidae", "parent": "t_cryptoplacoidea", "ja": "Cryptoplacidae", "sci": "Cryptoplacidae", "rank": "科", "desc": "", "main": {"order": 670}}
+{"id": "f_cryptoplacidae", "parent": "t_cryptoplacoidea", "ja": "Cryptoplacidae", "sci": "Cryptoplacidae", "rank": "科", "desc": "ケムシヒザラガイなど。ケハダヒザラガイ科などとともに Cryptoplacoidea にまとまる。この上科の祖先で殻板のふちの切れ込みが5本に減り、この科ではそれがすべて失われた。", "main": {"order": 670}}
 {"id": "g_cryptoplax_cryptoplacidae", "parent": "f_cryptoplacidae", "ja": "Cryptoplax", "sci": "Cryptoplax", "rank": "属", "desc": ""}
 {"id": "g_actaea_xanthidae", "parent": "f_xanthidae", "ja": "Actaea", "sci": "Actaea", "rank": "属", "desc": ""}
 {"id": "t_oniscidea", "parent": "isopoda", "ja": "Oniscidea", "sci": "Oniscidea", "rank": "亜目", "desc": "ダンゴムシ・ワラジムシ・フナムシなどの亜目。等脚目のほかの群が水の中で暮らすのに対し、陸上生活に適応しており、腹肢に空気を取りこむ白い器官（偽気管）をもつ種が多い。"}
@@ -3712,7 +3712,7 @@
 {"id": "g_malea_tonnidae", "parent": "f_tonnidae", "ja": "Malea", "sci": "Malea", "rank": "属", "desc": ""}
 {"id": "f_terebridae", "parent": "t_conoidea", "ja": "Terebridae", "sci": "Terebridae", "rank": "科", "desc": ""}
 {"id": "g_duplicaria_terebridae", "parent": "f_terebridae", "ja": "Duplicaria", "sci": "Duplicaria", "rank": "属", "desc": ""}
-{"id": "f_pinnidae", "parent": "t_ostreida", "ja": "ハボウキガイ科", "sci": "Pinnidae", "rank": "科", "desc": "", "main": {"order": 671}}
+{"id": "f_pinnidae", "parent": "t_ostreida", "ja": "ハボウキガイ科", "sci": "Pinnidae", "rank": "科", "desc": "タイラギなど。", "main": {"order": 671}}
 {"id": "g_pinna_pinnidae", "parent": "f_pinnidae", "ja": "Pinna", "sci": "Pinna", "rank": "属", "desc": ""}
 {"id": "g_neocancilla_mitridae", "parent": "f_mitridae", "ja": "Neocancilla", "sci": "Neocancilla", "rank": "属", "desc": ""}
 {"id": "g_pachygrapsus_grapsidae", "parent": "f_grapsidae", "ja": "Pachygrapsus", "sci": "Pachygrapsus", "rank": "属", "desc": ""}
@@ -3743,7 +3743,7 @@
 {"id": "g_cymonomus_cymonomidae", "parent": "f_cymonomidae", "ja": "Cymonomus", "sci": "Cymonomus", "rank": "属", "desc": ""}
 {"id": "g_thalamita_portunidae", "parent": "f_portunidae", "ja": "Thalamita", "sci": "Thalamita", "rank": "属", "desc": ""}
 {"id": "t_enoploteuthoidea", "parent": "t_oegopsida", "ja": "Enoploteuthoidea", "sci": "Enoploteuthoidea", "rank": "上科", "desc": ""}
-{"id": "f_enoploteuthidae", "parent": "t_enoploteuthoidea", "ja": "ホタルイカモドキ科", "sci": "Enoploteuthidae", "rank": "科", "desc": "", "main": {"order": 673}}
+{"id": "f_enoploteuthidae", "parent": "t_enoploteuthoidea", "ja": "ホタルイカモドキ科", "sci": "Enoploteuthidae", "rank": "科", "desc": "ホタルイカなど、外洋のイカ。イルカ類のよい餌になっている。この科が一つのまとまりにならない可能性が指摘されている。", "main": {"order": 673}}
 {"id": "g_abraliopsis_enoploteuthidae", "parent": "f_enoploteuthidae", "ja": "Abraliopsis", "sci": "Abraliopsis", "rank": "属", "desc": ""}
 {"id": "g_bebryce_acanthogorgiidae", "parent": "f_acanthogorgiidae", "ja": "Bebryce", "sci": "Bebryce", "rank": "属", "desc": ""}
 {"id": "g_lamoha_homolidae", "parent": "f_homolidae", "ja": "Lamoha", "sci": "Lamoha", "rank": "属", "desc": ""}
@@ -3790,7 +3790,7 @@
 {"id": "g_subulophora_triphoridae", "parent": "f_triphoridae", "ja": "Subulophora", "sci": "Subulophora", "rank": "属", "desc": ""}
 {"id": "g_euspira_naticidae", "parent": "f_naticidae", "ja": "Euspira", "sci": "Euspira", "rank": "属", "desc": ""}
 {"id": "g_clanculus_trochidae", "parent": "f_trochidae", "ja": "Clanculus", "sci": "Clanculus", "rank": "属", "desc": ""}
-{"id": "f_babyloniidae", "parent": "t_neogastropoda", "ja": "Babyloniidae", "sci": "Babyloniidae", "rank": "科", "desc": "", "main": {"order": 1144}}
+{"id": "f_babyloniidae", "parent": "t_neogastropoda", "ja": "Babyloniidae", "sci": "Babyloniidae", "rank": "科", "desc": "バイなど。新腹足目の中でどの上科にも入れられていない科で、ミトコンドリアゲノムの系統解析でも位置は定まっていない。", "main": {"order": 1144}}
 {"id": "g_babylonia_babyloniidae", "parent": "f_babyloniidae", "ja": "Babylonia", "sci": "Babylonia", "rank": "属", "desc": ""}
 {"id": "g_paludinellassiminea_assimineidae", "parent": "f_assimineidae", "ja": "Paludinellassiminea", "sci": "Paludinellassiminea", "rank": "属", "desc": ""}
 {"id": "g_labarrus_scarabaeidae", "parent": "sf_aphodiinae", "ja": "Labarrus", "sci": "Labarrus", "rank": "属", "desc": ""}
@@ -3832,7 +3832,7 @@
 {"id": "g_exopheticus_goneplacidae", "parent": "f_goneplacidae", "ja": "Exopheticus", "sci": "Exopheticus", "rank": "属", "desc": ""}
 {"id": "g_leptoplax_cryptoconchidae", "parent": "f_acanthochitonidae", "ja": "Leptoplax", "sci": "Leptoplax", "rank": "属", "desc": ""}
 {"id": "g_obesotoma_mangeliidae", "parent": "f_mangeliidae", "ja": "Obesotoma", "sci": "Obesotoma", "rank": "属", "desc": ""}
-{"id": "f_aplustridae", "parent": "t_acteonoidea", "ja": "Aplustridae", "sci": "Aplustridae", "rank": "科", "desc": "", "main": {"order": 1295}}
+{"id": "f_aplustridae", "parent": "t_acteonoidea", "ja": "ミスガイ科", "sci": "Aplustridae", "rank": "科", "desc": "ミスガイなど。現生7種の小さな科で、7種すべての殻に色模様がある。", "main": {"order": 1295}}
 {"id": "g_rictaxiella_aplustridae", "parent": "f_aplustridae", "ja": "Rictaxiella", "sci": "Rictaxiella", "rank": "属", "desc": ""}
 {"id": "t_crassatelloidea", "parent": "t_archiheterodonta", "ja": "Crassatelloidea", "sci": "Crassatelloidea", "rank": "上科", "desc": ""}
 {"id": "f_crassatellidae", "parent": "t_crassatelloidea", "ja": "Crassatellidae", "sci": "Crassatellidae", "rank": "科", "desc": ""}
@@ -3927,7 +3927,7 @@
 {"id": "g_hippomedon_lysianassida", "parent": "f_tryphosidae", "ja": "Hippomedon", "sci": "Hippomedon", "rank": "属", "desc": ""}
 {"id": "f_aristiidae", "parent": "t_aristioidea", "ja": "Aristiidae", "sci": "Aristiidae", "rank": "科", "desc": ""}
 {"id": "g_aristias_aristiidae", "parent": "f_aristiidae", "ja": "Aristias", "sci": "Aristias", "rank": "属", "desc": ""}
-{"id": "f_chitonidae", "parent": "t_chitonoidea", "ja": "クサズリガイ科", "sci": "Chitonidae", "rank": "科", "desc": "", "main": {"order": 679}}
+{"id": "f_chitonidae", "parent": "t_chitonoidea", "ja": "クサズリガイ科", "sci": "Chitonidae", "rank": "科", "desc": "ヒザラガイ・ニシキヒザラガイなど。ミトコンドリアゲノムの系統解析で一つのまとまり（単系統）になることが強く支持されている。", "main": {"order": 679}}
 {"id": "g_acanthopleura_chitonidae", "parent": "f_chitonidae", "ja": "Acanthopleura", "sci": "Acanthopleura", "rank": "属", "desc": ""}
 {"id": "f_spondylidae", "parent": "t_pectinoidea", "ja": "Spondylidae", "sci": "Spondylidae", "rank": "科", "desc": ""}
 {"id": "g_spondylus_spondylidae", "parent": "f_spondylidae", "ja": "Spondylus", "sci": "Spondylus", "rank": "属", "desc": ""}
@@ -3948,7 +3948,7 @@
 {"id": "f_theonellidae", "parent": "t_astrophorina", "ja": "Theonellidae", "sci": "Theonellidae", "rank": "科", "desc": ""}
 {"id": "g_discodermia_theonellidae", "parent": "f_theonellidae", "ja": "Discodermia", "sci": "Discodermia", "rank": "属", "desc": ""}
 {"id": "g_turbinaria_dendrophylliidae", "parent": "f_dendrophylliidae", "ja": "Turbinaria", "sci": "Turbinaria", "rank": "属", "desc": ""}
-{"id": "f_mactridae", "parent": "t_mactroidea", "ja": "バカガイ科", "sci": "Mactridae", "rank": "科", "desc": "", "main": {"order": 680}}
+{"id": "f_mactridae", "parent": "t_mactroidea", "ja": "バカガイ科", "sci": "Mactridae", "rank": "科", "desc": "バカガイなど。", "main": {"order": 680}}
 {"id": "g_spisula_mactridae", "parent": "f_mactridae", "ja": "Spisula", "sci": "Spisula", "rank": "属", "desc": ""}
 {"id": "f_solariellidae", "parent": "t_trochoidea", "ja": "Solariellidae", "sci": "Solariellidae", "rank": "科", "desc": ""}
 {"id": "g_solariella_solariellidae", "parent": "f_solariellidae", "ja": "Solariella", "sci": "Solariella", "rank": "属", "desc": ""}
@@ -4089,7 +4089,7 @@
 {"id": "f_planopilumnidae", "parent": "t_pseudozioidea", "ja": "Planopilumnidae", "sci": "Planopilumnidae", "rank": "科", "desc": ""}
 {"id": "g_haemocinus_planopilumnidae", "parent": "f_planopilumnidae", "ja": "Haemocinus", "sci": "Haemocinus", "rank": "属", "desc": ""}
 {"id": "g_calappa_calappidae", "parent": "calappidae", "ja": "Calappa", "sci": "Calappa", "rank": "属", "desc": ""}
-{"id": "f_turbinidae", "parent": "t_trochoidea", "ja": "サザエ科", "sci": "Turbinidae", "rank": "科", "desc": "", "main": {"order": 688}}
+{"id": "f_turbinidae", "parent": "t_trochoidea", "ja": "サザエ科", "sci": "Turbinidae", "rank": "科", "desc": "サザエ・スガイなど。", "main": {"order": 688}}
 {"id": "g_pomaulax_turbinidae", "parent": "f_turbinidae", "ja": "Pomaulax", "sci": "Pomaulax", "rank": "属", "desc": ""}
 {"id": "g_macroschisma_fissurellidae", "parent": "f_fissurellidae", "ja": "Macroschisma", "sci": "Macroschisma", "rank": "属", "desc": ""}
 {"id": "g_babelomurex_muricidae", "parent": "f_muricidae", "ja": "Babelomurex", "sci": "Babelomurex", "rank": "属", "desc": ""}
@@ -4114,7 +4114,7 @@
 {"id": "g_lovenia_loveniidae", "parent": "f_loveniidae", "ja": "Lovenia", "sci": "Lovenia", "rank": "属", "desc": ""}
 {"id": "t_scaphopoda", "parent": "conchifera", "ja": "Scaphopoda", "sci": "Scaphopoda", "rank": "綱", "desc": "ツノガイ類の綱。ゾウの牙のような、両端が開いた管状の殻をもつ。ほかの貝類と違い、頭の近くから出る細い触手（頭糸）で砂の中の小さな生き物を捕らえる。", "main": {"order": 1349}}
 {"id": "t_dentaliida", "parent": "t_scaphopoda", "ja": "Dentaliida", "sci": "Dentaliida", "rank": "目", "desc": "ヤカドツノガイなどを含むツノガイの目。近縁のクチキレツノガイの仲間（Gadilida）と違い、殻は殻口がいちばん太い、まっすぐに細くなる角の形。", "main": {"order": 391}}
-{"id": "f_dentaliidae", "parent": "t_dentaliida", "ja": "ゾウゲツノガイ科", "sci": "Dentaliidae", "rank": "科", "desc": "", "main": {"order": 689}}
+{"id": "f_dentaliidae", "parent": "t_dentaliida", "ja": "ゾウゲツノガイ科", "sci": "Dentaliidae", "rank": "科", "desc": "ヤカドツノガイなど。殻は大昔から人の装身具に使われ、オーストラリアの約3万年前の遺跡からもこの科の殻のビーズが見つかっている。", "main": {"order": 689}}
 {"id": "g_compressidentalium_dentaliidae", "parent": "f_dentaliidae", "ja": "Compressidentalium", "sci": "Compressidentalium", "rank": "属", "desc": ""}
 {"id": "g_scyra_epialtidae", "parent": "f_epialtidae", "ja": "Scyra", "sci": "Scyra", "rank": "属", "desc": ""}
 {"id": "g_oncinopus_inachidae", "parent": "f_inachidae", "ja": "Oncinopus", "sci": "Oncinopus", "rank": "属", "desc": ""}
@@ -4162,7 +4162,7 @@
 {"id": "f_chtenopterygidae", "parent": "t_bathyteuthoidea", "ja": "Chtenopterygidae", "sci": "Chtenopterygidae", "rank": "科", "desc": ""}
 {"id": "g_chtenopteryx_chtenopterygidae", "parent": "f_chtenopterygidae", "ja": "Chtenopteryx", "sci": "Chtenopteryx", "rank": "属", "desc": ""}
 {"id": "g_tridacna_cardiidae", "parent": "f_cardiidae", "ja": "Tridacna", "sci": "Tridacna", "rank": "属", "desc": ""}
-{"id": "f_pterotracheidae", "parent": "t_pterotracheoidea", "ja": "Pterotracheidae", "sci": "Pterotracheidae", "rank": "科", "desc": "", "main": {"order": 691}}
+{"id": "f_pterotracheidae", "parent": "t_pterotracheoidea", "ja": "Pterotracheidae", "sci": "Pterotracheidae", "rank": "科", "desc": "ハダカゾウクラゲなど、海の中を泳いで暮らす巻貝（異足類）。異足類のうち Atlantidae は殻をもち、Carinariidae は殻が一部だけになるのに対し、この科は殻をもたない。", "main": {"order": 691}}
 {"id": "g_pterotrachea_pterotracheidae", "parent": "f_pterotracheidae", "ja": "Pterotrachea", "sci": "Pterotrachea", "rank": "属", "desc": ""}
 {"id": "g_pterynotus_muricidae", "parent": "f_muricidae", "ja": "Pterynotus", "sci": "Pterynotus", "rank": "属", "desc": ""}
 {"id": "f_candidae", "parent": "t_buguloidea", "ja": "Candidae", "sci": "Candidae", "rank": "科", "desc": ""}
@@ -4465,7 +4465,7 @@
 {"id": "f_xeniidae", "parent": "t_malacalcyonacea", "ja": "Xeniidae", "sci": "Xeniidae", "rank": "科", "desc": ""}
 {"id": "g_xenia_xeniidae", "parent": "f_xeniidae", "ja": "Xenia", "sci": "Xenia", "rank": "属", "desc": ""}
 {"id": "t_sepioloidea", "parent": "o_sepiolida", "ja": "Sepioloidea", "sci": "Sepioloidea", "rank": "上科", "desc": ""}
-{"id": "f_sepiolidae", "parent": "t_sepioloidea", "ja": "ダンゴイカ科", "sci": "Sepiolidae", "rank": "科", "desc": "", "main": {"order": 700}}
+{"id": "f_sepiolidae", "parent": "t_sepioloidea", "ja": "ダンゴイカ科", "sci": "Sepiolidae", "rank": "科", "desc": "ミミイカ・ニヨリミミイカ・ダンゴイカ・ヒメダンゴイカなど。ミミイカ属は発光器に発光細菌を住まわせる。細菌は生まれたばかりのイカの発光器に周りの海水から入り、ほかの細菌を押しのけて定着する。", "main": {"order": 700}}
 {"id": "g_euprymna_sepiolidae", "parent": "f_sepiolidae", "ja": "Euprymna", "sci": "Euprymna", "rank": "属", "desc": ""}
 {"id": "g_gnathia_gnathiidae", "parent": "f_gnathiidae", "ja": "Gnathia", "sci": "Gnathia", "rank": "属", "desc": ""}
 {"id": "f_schizasteridae", "parent": "t_paleopneustina", "ja": "Schizasteridae", "sci": "Schizasteridae", "rank": "科", "desc": "", "main": {"order": 701}}
@@ -4514,7 +4514,7 @@
 {"id": "g_polycitor_polycitoridae", "parent": "f_polycitoridae", "ja": "Polycitor", "sci": "Polycitor", "rank": "属", "desc": ""}
 {"id": "f_gryphaeidae", "parent": "t_ostreoidea", "ja": "Gryphaeidae", "sci": "Gryphaeidae", "rank": "科", "desc": ""}
 {"id": "g_neopycnodonte_gryphaeidae", "parent": "f_gryphaeidae", "ja": "Neopycnodonte", "sci": "Neopycnodonte", "rank": "属", "desc": ""}
-{"id": "f_nacellidae", "parent": "t_nacellida", "ja": "Nacellidae", "sci": "Nacellidae", "rank": "科", "desc": "", "main": {"order": 703}}
+{"id": "f_nacellidae", "parent": "t_nacellida", "ja": "ヨメガカサ科", "sci": "Nacellidae", "rank": "科", "desc": "マツバガイ・ヨメガカサなど、笠形の殻をもつカサガイ。分類ではユキノカサガイ上科に置かれてきたが、遺伝子の解析では Patellidae と姉妹群になり、そちらの上科に移すべきとされた。", "main": {"order": 703}}
 {"id": "g_cellana_nacellidae", "parent": "f_nacellidae", "ja": "Cellana", "sci": "Cellana", "rank": "属", "desc": ""}
 {"id": "g_lottia_lottiidae", "parent": "f_lottiidae", "ja": "Lottia", "sci": "Lottia", "rank": "属", "desc": ""}
 {"id": "g_lamellaria_velutinidae", "parent": "f_velutinidae", "ja": "Lamellaria", "sci": "Lamellaria", "rank": "属", "desc": ""}
@@ -4538,7 +4538,7 @@
 {"id": "g_oceania_oceaniidae", "parent": "f_oceaniidae", "ja": "Oceania", "sci": "Oceania", "rank": "属", "desc": ""}
 {"id": "f_tubiporidae", "parent": "t_malacalcyonacea", "ja": "Tubiporidae", "sci": "Tubiporidae", "rank": "科", "desc": ""}
 {"id": "g_paratelesto_tubiporidae", "parent": "f_tubiporidae", "ja": "Paratelesto", "sci": "Paratelesto", "rank": "属", "desc": ""}
-{"id": "f_margaritidae", "parent": "t_pterioidea", "ja": "Margaritidae", "sci": "Margaritidae", "rank": "科", "desc": "", "main": {"order": 704}}
+{"id": "f_margaritidae", "parent": "t_pterioidea", "ja": "Margaritidae", "sci": "Margaritidae", "rank": "科", "desc": "アコヤガイなど。", "main": {"order": 704}}
 {"id": "g_pinctada_margaritidae", "parent": "f_margaritidae", "ja": "Pinctada", "sci": "Pinctada", "rank": "属", "desc": ""}
 {"id": "g_bullina_aplustridae", "parent": "f_aplustridae", "ja": "Bullina", "sci": "Bullina", "rank": "属", "desc": ""}
 {"id": "t_costellarioidea", "parent": "t_neogastropoda", "ja": "Costellarioidea", "sci": "Costellarioidea", "rank": "上科", "desc": ""}
@@ -4648,7 +4648,7 @@
 {"id": "g_pontocrates_oedicerotidae", "parent": "f_oedicerotidae", "ja": "Pontocrates", "sci": "Pontocrates", "rank": "属", "desc": ""}
 {"id": "g_monachometra_charitometridae", "parent": "f_charitometridae", "ja": "Monachometra", "sci": "Monachometra", "rank": "属", "desc": ""}
 {"id": "g_microjassa_ischyroceridae", "parent": "f_ischyroceridae", "ja": "Microjassa", "sci": "Microjassa", "rank": "属", "desc": ""}
-{"id": "f_mopaliidae", "parent": "t_mopalioidea", "ja": "Mopaliidae", "sci": "Mopaliidae", "rank": "科", "desc": "", "main": {"order": 1297}}
+{"id": "f_mopaliidae", "parent": "t_mopalioidea", "ja": "ヒゲヒザラガイ科", "sci": "Mopaliidae", "rank": "科", "desc": "ババガセなど。殻板のいちばん後ろの板に湾入があることがこの科を見分ける特徴とされてきたが、系統解析ではこの形は何度も別々に進化したらしい。科のまとまり自体はミトコンドリアゲノムの解析で強く支持される。", "main": {"order": 1297}}
 {"id": "g_mopalia_mopaliidae", "parent": "f_mopaliidae", "ja": "Mopalia", "sci": "Mopalia", "rank": "属", "desc": ""}
 {"id": "g_schisturella_lysianassida", "parent": "f_tryphosidae", "ja": "Schisturella", "sci": "Schisturella", "rank": "属", "desc": ""}
 {"id": "g_daphnella_raphitomidae", "parent": "f_raphitomidae", "ja": "Daphnella", "sci": "Daphnella", "rank": "属", "desc": ""}
@@ -4789,7 +4789,7 @@
 {"id": "f_paranthuridae", "parent": "t_anthuroidea", "ja": "Paranthuridae", "sci": "Paranthuridae", "rank": "科", "desc": ""}
 {"id": "g_paranthura_paranthuridae", "parent": "f_paranthuridae", "ja": "Paranthura", "sci": "Paranthura", "rank": "属", "desc": ""}
 {"id": "t_pleurobranchoidea", "parent": "o_pleurobranchida", "ja": "Pleurobranchoidea", "sci": "Pleurobranchoidea", "rank": "上科", "desc": ""}
-{"id": "f_pleurobranchaeidae", "parent": "t_pleurobranchoidea", "ja": "Pleurobranchaeidae", "sci": "Pleurobranchaeidae", "rank": "科", "desc": "", "main": {"order": 709}}
+{"id": "f_pleurobranchaeidae", "parent": "t_pleurobranchoidea", "ja": "Pleurobranchaeidae", "sci": "Pleurobranchaeidae", "rank": "科", "desc": "ウミフクロウなど。", "main": {"order": 709}}
 {"id": "g_euselenops_pleurobranchaeidae", "parent": "f_pleurobranchaeidae", "ja": "Euselenops", "sci": "Euselenops", "rank": "属", "desc": ""}
 {"id": "g_harmothoe_polynoidae", "parent": "f_polynoidae", "ja": "Harmothoe", "sci": "Harmothoe", "rank": "属", "desc": ""}
 {"id": "g_ancistrosyllis_pilargidae", "parent": "f_pilargidae", "ja": "Ancistrosyllis", "sci": "Ancistrosyllis", "rank": "属", "desc": ""}
@@ -4836,10 +4836,10 @@
 {"id": "f_ascidiidae", "parent": "o_phlebobranchia", "ja": "ナツメボヤ科", "sci": "Ascidiidae", "rank": "科", "desc": "", "main": {"order": 711}}
 {"id": "g_ascidia_ascidiidae", "parent": "f_ascidiidae", "ja": "Ascidia", "sci": "Ascidia", "rank": "属", "desc": ""}
 {"id": "g_asterias_asteriidae", "parent": "f_asteriidae", "ja": "Asterias", "sci": "Asterias", "rank": "属", "desc": ""}
-{"id": "f_pteriidae", "parent": "t_pterioidea", "ja": "ウグイスガイ科", "sci": "Pteriidae", "rank": "科", "desc": "", "main": {"order": 1269}}
+{"id": "f_pteriidae", "parent": "t_pterioidea", "ja": "ウグイスガイ科", "sci": "Pteriidae", "rank": "科", "desc": "コウライウグイスなど。", "main": {"order": 1269}}
 {"id": "g_pteria_pteriidae", "parent": "f_pteriidae", "ja": "Pteria", "sci": "Pteria", "rank": "属", "desc": ""}
 {"id": "g_amygdalum_mytilidae", "parent": "f_mytilidae", "ja": "Amygdalum", "sci": "Amygdalum", "rank": "属", "desc": ""}
-{"id": "f_sepiidae", "parent": "o_sepiida", "ja": "コウイカ科", "sci": "Sepiidae", "rank": "科", "desc": "", "main": {"order": 712}}
+{"id": "f_sepiidae", "parent": "o_sepiida", "ja": "コウイカ科", "sci": "Sepiidae", "rank": "科", "desc": "シリヤケイカ・ハリイカ・エゾハリイカ・カミナリイカ・コブシメ・コウイカなど。体の中に石灰質の甲（いわゆるイカの甲）をもつ。", "main": {"order": 712}}
 {"id": "g_sepia_sepiidae", "parent": "f_sepiidae", "ja": "Sepia", "sci": "Sepia", "rank": "属", "desc": ""}
 {"id": "f_ancillariidae", "parent": "t_olivoidea", "ja": "Ancillariidae", "sci": "Ancillariidae", "rank": "科", "desc": ""}
 {"id": "g_amalda_ancillariidae", "parent": "f_ancillariidae", "ja": "Amalda", "sci": "Amalda", "rank": "属", "desc": ""}
@@ -5010,7 +5010,7 @@
 {"id": "g_pseudoceramaster_goniasteridae", "parent": "f_goniasteridae", "ja": "Pseudoceramaster", "sci": "Pseudoceramaster", "rank": "属", "desc": ""}
 {"id": "g_notospermus_lineidae", "parent": "f_lineidae", "ja": "Notospermus", "sci": "Notospermus", "rank": "属", "desc": ""}
 {"id": "g_polyandrocarpa_styelidae", "parent": "f_styelidae", "ja": "Polyandrocarpa", "sci": "Polyandrocarpa", "rank": "属", "desc": ""}
-{"id": "f_juliidae", "parent": "t_oxynooidea", "ja": "ユリヤガイ科", "sci": "Juliidae", "rank": "科", "desc": "", "main": {"order": 715}}
+{"id": "f_juliidae", "parent": "t_oxynooidea", "ja": "ユリヤガイ科", "sci": "Juliidae", "rank": "科", "desc": "タマノミドリガイなど。", "main": {"order": 715}}
 {"id": "g_julia_juliidae", "parent": "f_juliidae", "ja": "Julia", "sci": "Julia", "rank": "属", "desc": ""}
 {"id": "g_pondorbis_skeneidae", "parent": "f_skeneidae", "ja": "Pondorbis", "sci": "Pondorbis", "rank": "属", "desc": ""}
 {"id": "g_parashiela_rissoidae", "parent": "f_rissoidae", "ja": "Parashiela", "sci": "Parashiela", "rank": "属", "desc": ""}
@@ -5023,7 +5023,7 @@
 {"id": "g_takirissoina_zebinidae", "parent": "f_zebinidae", "ja": "Takirissoina", "sci": "Takirissoina", "rank": "属", "desc": ""}
 {"id": "f_orbitestellidae", "parent": "heterobranchia", "ja": "Orbitestellidae", "sci": "Orbitestellidae", "rank": "科", "desc": ""}
 {"id": "g_orbitestella_orbitestellidae", "parent": "f_orbitestellidae", "ja": "Orbitestella", "sci": "Orbitestella", "rank": "属", "desc": ""}
-{"id": "f_vermetidae", "parent": "o_littorinimorpha", "ja": "ムカデガイ科", "sci": "Vermetidae", "rank": "科", "desc": "", "main": {"order": 716}}
+{"id": "f_vermetidae", "parent": "o_littorinimorpha", "ja": "ムカデガイ科", "sci": "Vermetidae", "rank": "科", "desc": "オオヘビガイなど、殻を岩などに固着させて動かずに暮らす巻貝。ミトコンドリアゲノムでは遺伝子の並び替えが多く起きている。", "main": {"order": 716}}
 {"id": "g_dendropoma_vermetidae", "parent": "f_vermetidae", "ja": "Dendropoma", "sci": "Dendropoma", "rank": "属", "desc": ""}
 {"id": "f_omalogyridae", "parent": "heterobranchia", "ja": "Omalogyridae", "sci": "Omalogyridae", "rank": "科", "desc": ""}
 {"id": "g_ammonicera_omalogyridae", "parent": "f_omalogyridae", "ja": "Ammonicera", "sci": "Ammonicera", "rank": "属", "desc": ""}
@@ -5161,7 +5161,7 @@
 {"id": "f_doliolidae", "parent": "o_doliolida", "ja": "Doliolidae", "sci": "Doliolidae", "rank": "科", "desc": ""}
 {"id": "g_doliolina_doliolidae", "parent": "f_doliolidae", "ja": "Doliolina", "sci": "Doliolina", "rank": "属", "desc": ""}
 {"id": "g_volutopsius_buccinidae", "parent": "f_buccinidae", "ja": "Volutopsius", "sci": "Volutopsius", "rank": "属", "desc": ""}
-{"id": "f_phenacolepadidae", "parent": "t_neritoidea", "ja": "ユキスズメガイ科", "sci": "Phenacolepadidae", "rank": "科", "desc": "", "main": {"order": 1265}}
+{"id": "f_phenacolepadidae", "parent": "t_neritoidea", "ja": "ユキスズメガイ科", "sci": "Phenacolepadidae", "rank": "科", "desc": "ミヤコドリなど、笠形の殻をもつアマオブネガイ類。遺伝子の解析で Neritidae と姉妹群になる。深海の熱水噴出域など化学合成の環境だけにすむ種も含む。", "main": {"order": 1265}}
 {"id": "g_shinkailepas_phenacolepadidae", "parent": "f_phenacolepadidae", "ja": "Shinkailepas", "sci": "Shinkailepas", "rank": "属", "desc": ""}
 {"id": "f_histioteuthidae", "parent": "t_oegopsida", "ja": "Histioteuthidae", "sci": "Histioteuthidae", "rank": "科", "desc": ""}
 {"id": "g_histioteuthis_histioteuthidae", "parent": "f_histioteuthidae", "ja": "Histioteuthis", "sci": "Histioteuthis", "rank": "属", "desc": ""}
@@ -5263,7 +5263,7 @@
 {"id": "f_tetrastemmatidae", "parent": "t_amphiporina", "ja": "Tetrastemmatidae", "sci": "Tetrastemmatidae", "rank": "科", "desc": ""}
 {"id": "g_tetrastemma_tetrastemmatidae", "parent": "f_tetrastemmatidae", "ja": "Tetrastemma", "sci": "Tetrastemma", "rank": "属", "desc": ""}
 {"id": "g_peniculus_pennellidae", "parent": "f_pennellidae", "ja": "Peniculus", "sci": "Peniculus", "rank": "属", "desc": ""}
-{"id": "f_tethydidae", "parent": "t_dendronotoidea", "ja": "メリベウミウシ科", "sci": "Tethydidae", "rank": "科", "desc": "", "main": {"order": 723}}
+{"id": "f_tethydidae", "parent": "t_dendronotoidea", "ja": "メリベウミウシ科", "sci": "Tethydidae", "rank": "科", "desc": "ムカデメリベ・ヤマトメリベなど。遺伝子の解析でコチョウウミウシのなかま（Scyllaeidae）と姉妹群になり、その外側に Dendronotidae がつく。", "main": {"order": 723}}
 {"id": "g_melibe_tethydidae", "parent": "f_tethydidae", "ja": "Melibe", "sci": "Melibe", "rank": "属", "desc": ""}
 {"id": "g_mertonia_pilumnidae", "parent": "f_pilumnidae", "ja": "Mertonia", "sci": "Mertonia", "rank": "属", "desc": ""}
 {"id": "g_lineus_lineidae", "parent": "f_lineidae", "ja": "Lineus", "sci": "Lineus", "rank": "属", "desc": ""}
@@ -5605,7 +5605,7 @@
 {"id": "g_pectinodonta_pectinodontidae", "parent": "f_pectinodontidae", "ja": "Pectinodonta", "sci": "Pectinodonta", "rank": "属", "desc": ""}
 {"id": "g_bathyacmaea_pectinodontidae", "parent": "f_pectinodontidae", "ja": "Bathyacmaea", "sci": "Bathyacmaea", "rank": "属", "desc": ""}
 {"id": "g_thracidora_thraciidae", "parent": "f_thraciidae", "ja": "Thracidora", "sci": "Thracidora", "rank": "属", "desc": ""}
-{"id": "f_enteroctopodidae", "parent": "o_octopoda", "ja": "Enteroctopodidae", "sci": "Enteroctopodidae", "rank": "科", "desc": "", "main": {"order": 730}}
+{"id": "f_enteroctopodidae", "parent": "o_octopoda", "ja": "Enteroctopodidae", "sci": "Enteroctopodidae", "rank": "科", "desc": "ミズダコなど。以前はマダコ科に入れられていたタコを分けた科で、遺伝子の解析で一つのまとまりになることが強く支持されている。", "main": {"order": 730}}
 {"id": "g_sasakiopus_enteroctopodidae", "parent": "f_enteroctopodidae", "ja": "Sasakiopus", "sci": "Sasakiopus", "rank": "属", "desc": ""}
 {"id": "g_bathyancistrolepis_buccinidae", "parent": "f_buccinidae", "ja": "Bathyancistrolepis", "sci": "Bathyancistrolepis", "rank": "属", "desc": ""}
 {"id": "g_myrtea_lucinidae", "parent": "f_lucinidae", "ja": "Myrtea", "sci": "Myrtea", "rank": "属", "desc": ""}
@@ -5632,7 +5632,7 @@
 {"id": "g_barnea_pholadidae", "parent": "f_pholadidae", "ja": "Barnea", "sci": "Barnea", "rank": "属", "desc": ""}
 {"id": "g_doliolum_doliolidae", "parent": "f_doliolidae", "ja": "Doliolum", "sci": "Doliolum", "rank": "属", "desc": ""}
 {"id": "g_paradyte_polynoidae", "parent": "f_polynoidae", "ja": "Paradyte", "sci": "Paradyte", "rank": "属", "desc": ""}
-{"id": "f_scyllaeidae", "parent": "t_dendronotoidea", "ja": "Scyllaeidae", "sci": "Scyllaeidae", "rank": "科", "desc": "", "main": {"order": 731}}
+{"id": "f_scyllaeidae", "parent": "t_dendronotoidea", "ja": "Scyllaeidae", "sci": "Scyllaeidae", "rank": "科", "desc": "コチョウウミウシなど。遺伝子の解析でメリベウミウシ科と姉妹群になる。", "main": {"order": 731}}
 {"id": "g_notobryon_scyllaeidae", "parent": "f_scyllaeidae", "ja": "Notobryon", "sci": "Notobryon", "rank": "属", "desc": ""}
 {"id": "g_petalifera_aplysiidae", "parent": "f_aplysiidae", "ja": "Petalifera", "sci": "Petalifera", "rank": "属", "desc": ""}
 {"id": "g_bittium_cerithiidae", "parent": "f_cerithiidae", "ja": "Bittium", "sci": "Bittium", "rank": "属", "desc": ""}
@@ -5745,7 +5745,7 @@
 {"id": "g_anthenea_oreasteridae", "parent": "f_oreasteridae", "ja": "Anthenea", "sci": "Anthenea", "rank": "属", "desc": ""}
 {"id": "g_conchocele_thyasiridae", "parent": "f_thyasiridae", "ja": "Conchocele", "sci": "Conchocele", "rank": "属", "desc": ""}
 {"id": "g_thyasiridicola_chrysopetalidae", "parent": "f_chrysopetalidae", "ja": "Thyasiridicola", "sci": "Thyasiridicola", "rank": "属", "desc": ""}
-{"id": "f_nautilidae", "parent": "o_nautilida", "ja": "オウムガイ科", "sci": "Nautilidae", "rank": "科", "desc": "", "main": {"order": 733}}
+{"id": "f_nautilidae", "parent": "o_nautilida", "ja": "オウムガイ科", "sci": "Nautilidae", "rank": "科", "desc": "オウムガイ。今の頭足類でただ一つ、石灰質の外殻をもつなかま。", "main": {"order": 733}}
 {"id": "g_nautilus_nautilidae", "parent": "f_nautilidae", "ja": "Nautilus", "sci": "Nautilus", "rank": "属", "desc": ""}
 {"id": "g_synapta_synaptidae", "parent": "f_synaptidae", "ja": "Synapta", "sci": "Synapta", "rank": "属", "desc": ""}
 {"id": "g_clinocardium_cardiidae", "parent": "f_cardiidae", "ja": "Clinocardium", "sci": "Clinocardium", "rank": "属", "desc": ""}
@@ -6070,7 +6070,7 @@
 {"id": "g_latitriphora_triphoridae", "parent": "f_triphoridae", "ja": "Latitriphora", "sci": "Latitriphora", "rank": "属", "desc": ""}
 {"id": "g_phalium_cassidae", "parent": "f_cassidae", "ja": "Phalium", "sci": "Phalium", "rank": "属", "desc": ""}
 {"id": "c_solenogastres", "parent": "aculifera", "ja": "溝腹綱", "sci": "Solenogastres", "rank": "綱", "desc": "", "main": {"order": 1317}}
-{"id": "f_epimeniidae", "parent": "c_solenogastres", "ja": "Epimeniidae", "sci": "Epimeniidae", "rank": "科", "desc": "", "main": {"order": 745}}
+{"id": "f_epimeniidae", "parent": "c_solenogastres", "ja": "Epimeniidae", "sci": "Epimeniidae", "rank": "科", "desc": "カセミミズなど。系統解析では、この科が Proneomeniidae の中に入り込むという結果が出ている。", "main": {"order": 745}}
 {"id": "g_epimenia_epimeniidae", "parent": "f_epimeniidae", "ja": "Epimenia", "sci": "Epimenia", "rank": "属", "desc": ""}
 {"id": "g_euphysa_corymorphidae", "parent": "f_corymorphidae", "ja": "Euphysa", "sci": "Euphysa", "rank": "属", "desc": ""}
 {"id": "g_lysilla_terebellidae", "parent": "f_terebellidae", "ja": "Lysilla", "sci": "Lysilla", "rank": "属", "desc": ""}
@@ -6307,7 +6307,7 @@
 {"id": "g_porpita_porpitidae", "parent": "f_porpitidae", "ja": "Porpita", "sci": "Porpita", "rank": "属", "desc": ""}
 {"id": "f_euciroidae", "parent": "t_verticordioidea", "ja": "Euciroidae", "sci": "Euciroidae", "rank": "科", "desc": ""}
 {"id": "g_euciroa_euciroidae", "parent": "f_euciroidae", "ja": "Euciroa", "sci": "Euciroa", "rank": "属", "desc": ""}
-{"id": "f_tegulidae", "parent": "t_trochoidea", "ja": "Tegulidae", "sci": "Tegulidae", "rank": "科", "desc": "", "main": {"order": 750}}
+{"id": "f_tegulidae", "parent": "t_trochoidea", "ja": "クボガイ科", "sci": "Tegulidae", "rank": "科", "desc": "コシダカガンガラなど、海藻を食べる巻貝。この科のサラサバテイは、シガテラ毒を体にためて食中毒の原因になった例がある。", "main": {"order": 750}}
 {"id": "g_tectus_tegulidae", "parent": "f_tegulidae", "ja": "Tectus", "sci": "Tectus", "rank": "属", "desc": ""}
 {"id": "f_dimyidae", "parent": "t_pectinida", "ja": "Dimyidae", "sci": "Dimyidae", "rank": "科", "desc": ""}
 {"id": "g_dimya_dimyidae", "parent": "f_dimyidae", "ja": "Dimya", "sci": "Dimya", "rank": "属", "desc": ""}
@@ -6452,7 +6452,7 @@
 {"id": "g_melphidippa_melphidippidae", "parent": "f_melphidippidae", "ja": "Melphidippa", "sci": "Melphidippa", "rank": "属", "desc": ""}
 {"id": "g_pareurystheus_corophiidae", "parent": "f_corophiidae", "ja": "Pareurystheus", "sci": "Pareurystheus", "rank": "属", "desc": ""}
 {"id": "g_cerithidium_cerithiidae", "parent": "f_cerithiidae", "ja": "Cerithidium", "sci": "Cerithidium", "rank": "属", "desc": ""}
-{"id": "f_acanthochitonidae", "parent": "t_cryptoplacoidea", "ja": "Acanthochitonidae", "sci": "Acanthochitonidae", "rank": "科", "desc": "", "main": {"order": 1300}}
+{"id": "f_acanthochitonidae", "parent": "t_cryptoplacoidea", "ja": "ケハダヒザラガイ科", "sci": "Acanthochitonidae", "rank": "科", "desc": "ケハダヒザラガイ・ヒメケハダヒザラガイなど。従来の広い意味のこの科は側系統群であることが遺伝子の解析で示され、ケハダヒザラガイ属（Acanthochitona）などに絞る案が出されている。", "main": {"order": 1300}}
 {"id": "g_acanthochitona_acanthochitonidae", "parent": "f_acanthochitonidae", "ja": "Acanthochitona", "sci": "Acanthochitona", "rank": "属", "desc": ""}
 {"id": "g_hinea_planaxidae", "parent": "f_planaxidae", "ja": "Hinea", "sci": "Hinea", "rank": "属", "desc": ""}
 {"id": "g_entricoplax_goneplacidae", "parent": "f_goneplacidae", "ja": "Entricoplax", "sci": "Entricoplax", "rank": "属", "desc": ""}
@@ -6494,7 +6494,7 @@
 {"id": "g_grypachaeus_oregoniidae", "parent": "f_oregoniidae", "ja": "Grypachaeus", "sci": "Grypachaeus", "rank": "属", "desc": ""}
 {"id": "g_sthenolepis_sigalionidae", "parent": "f_sigalionidae", "ja": "Sthenolepis", "sci": "Sthenolepis", "rank": "属", "desc": ""}
 {"id": "g_rhinoclama_cuspidariidae", "parent": "f_cuspidariidae", "ja": "Rhinoclama", "sci": "Rhinoclama", "rank": "属", "desc": ""}
-{"id": "f_vampyroteuthidae", "parent": "o_vampyromorpha", "ja": "コウモリダコ科", "sci": "Vampyroteuthidae", "rank": "科", "desc": "", "main": {"order": 753}}
+{"id": "f_vampyroteuthidae", "parent": "o_vampyromorpha", "ja": "コウモリダコ科", "sci": "Vampyroteuthidae", "rank": "科", "desc": "コウモリダコ1種だけを含む科。外洋で暮らし、目に角膜がない。", "main": {"order": 753}}
 {"id": "g_vampyroteuthis_vampyroteuthidae", "parent": "f_vampyroteuthidae", "ja": "Vampyroteuthis", "sci": "Vampyroteuthis", "rank": "属", "desc": ""}
 {"id": "g_xenostrobus_modiolidae", "parent": "f_modiolidae", "ja": "Xenostrobus", "sci": "Xenostrobus", "rank": "属", "desc": ""}
 {"id": "f_protiaridae", "parent": "o_anthoathecata", "ja": "Protiaridae", "sci": "Protiaridae", "rank": "科", "desc": ""}
@@ -6878,7 +6878,7 @@
 {"id": "g_himerometra_himerometridae", "parent": "f_himerometridae", "ja": "Himerometra", "sci": "Himerometra", "rank": "属", "desc": ""}
 {"id": "t_cirrata", "parent": "o_octopoda", "ja": "Cirrata", "sci": "Cirrata", "rank": "亜目", "desc": "メンダコ・ジュウモンジダコなどを含む深海のタコの亜目（有触毛亜目）。近縁の普通のタコの仲間と違い、胴にひれをもち、腕の吸盤のわきに細い毛（触毛）が並ぶ。墨袋をもたない。"}
 {"id": "t_opisthoteuthoidea", "parent": "t_cirrata", "ja": "Opisthoteuthoidea", "sci": "Opisthoteuthoidea", "rank": "上科", "desc": ""}
-{"id": "f_grimpoteuthidae", "parent": "t_opisthoteuthoidea", "ja": "Grimpoteuthidae", "sci": "Grimpoteuthidae", "rank": "科", "desc": "", "main": {"order": 757}}
+{"id": "f_grimpoteuthidae", "parent": "t_opisthoteuthoidea", "ja": "Grimpoteuthidae", "sci": "Grimpoteuthidae", "rank": "科", "desc": "ジュウモンジダコなど、ひれをもつ有触毛類のタコ。英語ではダンボオクトパスと呼ばれ、ふつう水深2,000〜5,000 mの深海にすむ。", "main": {"order": 757}}
 {"id": "g_grimpoteuthis_grimpoteuthidae", "parent": "f_grimpoteuthidae", "ja": "Grimpoteuthis", "sci": "Grimpoteuthis", "rank": "属", "desc": ""}
 {"id": "g_stauridiosarsia_corynidae", "parent": "f_corynidae", "ja": "Stauridiosarsia", "sci": "Stauridiosarsia", "rank": "属", "desc": ""}
 {"id": "g_syllides_syllidae", "parent": "f_syllidae", "ja": "Syllides", "sci": "Syllides", "rank": "属", "desc": ""}
@@ -7007,7 +7007,7 @@
 {"id": "f_ptychogastriidae", "parent": "t_trachylinae", "ja": "Ptychogastriidae", "sci": "Ptychogastriidae", "rank": "科", "desc": ""}
 {"id": "g_ptychogastria_ptychogastriidae", "parent": "f_ptychogastriidae", "ja": "Ptychogastria", "sci": "Ptychogastria", "rank": "属", "desc": ""}
 {"id": "g_heterocaprella_caprellidae", "parent": "f_caprellidae", "ja": "Heterocaprella", "sci": "Heterocaprella", "rank": "属", "desc": ""}
-{"id": "f_thysanoteuthidae", "parent": "t_cranchioidea", "ja": "ソデイカ科", "sci": "Thysanoteuthidae", "rank": "科", "desc": "", "main": {"order": 758}}
+{"id": "f_thysanoteuthidae", "parent": "t_cranchioidea", "ja": "ソデイカ科", "sci": "Thysanoteuthidae", "rank": "科", "desc": "ソデイカ。頭足類の中で、親の大きさに比べてふ化したときの子がいちばん小さい種の一つ。", "main": {"order": 758}}
 {"id": "g_thysanoteuthis_thysanoteuthidae", "parent": "f_thysanoteuthidae", "ja": "Thysanoteuthis", "sci": "Thysanoteuthis", "rank": "属", "desc": ""}
 {"id": "g_paracyclois_calappidae", "parent": "calappidae", "ja": "Paracyclois", "sci": "Paracyclois", "rank": "属", "desc": ""}
 {"id": "g_trigonoplax_hymenosomatidae", "parent": "f_hymenosomatidae", "ja": "Trigonoplax", "sci": "Trigonoplax", "rank": "属", "desc": ""}
@@ -7691,7 +7691,7 @@
 {"id": "g_amphiophiura_ophiopyrgidae", "parent": "f_ophiopyrgidae", "ja": "Amphiophiura", "sci": "Amphiophiura", "rank": "属", "desc": ""}
 {"id": "g_microclymene_maldanidae", "parent": "f_maldanidae", "ja": "Microclymene", "sci": "Microclymene", "rank": "属", "desc": ""}
 {"id": "g_minnivola_pectinidae", "parent": "f_pectinidae", "ja": "Minnivola", "sci": "Minnivola", "rank": "属", "desc": ""}
-{"id": "f_achatinidae", "parent": "stylommatophora", "ja": "Achatinidae", "sci": "Achatinidae", "rank": "科", "desc": "", "main": {"order": 765}}
+{"id": "f_achatinidae", "parent": "stylommatophora", "ja": "Achatinidae", "sci": "Achatinidae", "rank": "科", "desc": "アフリカマイマイなど。", "main": {"order": 765}}
 {"id": "g_pseudarinia_achatinidae", "parent": "f_achatinidae", "ja": "Pseudarinia", "sci": "Pseudarinia", "rank": "属", "desc": ""}
 {"id": "g_microphthalmus_microphthalmidae", "parent": "f_microphthalmidae", "ja": "Microphthalmus", "sci": "Microphthalmus", "rank": "属", "desc": ""}
 {"id": "g_evalea_pyramidellidae", "parent": "f_pyramidellidae", "ja": "Evalea", "sci": "Evalea", "rank": "属", "desc": ""}
@@ -7716,7 +7716,7 @@
 {"id": "g_stomatella_trochidae", "parent": "f_trochidae", "ja": "Stomatella", "sci": "Stomatella", "rank": "属", "desc": ""}
 {"id": "g_onchidella_onchidiidae", "parent": "onchidiidae", "ja": "Onchidella", "sci": "Onchidella", "rank": "属", "desc": ""}
 {"id": "g_copula_tripedaliidae", "parent": "f_tripedaliidae", "ja": "Copula", "sci": "Copula", "rank": "属", "desc": ""}
-{"id": "f_idiosepiidae", "parent": "o_idiosepida", "ja": "Idiosepiidae", "sci": "Idiosepiidae", "rank": "科", "desc": "", "main": {"order": 766}}
+{"id": "f_idiosepiidae", "parent": "o_idiosepida", "ja": "ヒメイカ科", "sci": "Idiosepiidae", "rank": "科", "desc": "ヒメイカなど。胴にある付着腺で海草などにくっついて休む。", "main": {"order": 766}}
 {"id": "g_idiosepius_idiosepiidae", "parent": "f_idiosepiidae", "ja": "Idiosepius", "sci": "Idiosepius", "rank": "属", "desc": ""}
 {"id": "f_pseudoziidae", "parent": "t_pseudozioidea", "ja": "Pseudoziidae", "sci": "Pseudoziidae", "rank": "科", "desc": ""}
 {"id": "g_pseudozius_pseudoziidae", "parent": "f_pseudoziidae", "ja": "Pseudozius", "sci": "Pseudozius", "rank": "属", "desc": ""}
@@ -8169,7 +8169,7 @@
 {"id": "g_polycheles_polychelidae", "parent": "f_polychelidae", "ja": "Polycheles", "sci": "Polycheles", "rank": "属", "desc": ""}
 {"id": "f_hydrozoanthidae", "parent": "t_macrocnemina", "ja": "Hydrozoanthidae", "sci": "Hydrozoanthidae", "rank": "科", "desc": ""}
 {"id": "g_hydrozoanthus_hydrozoanthidae", "parent": "f_hydrozoanthidae", "ja": "Hydrozoanthus", "sci": "Hydrozoanthus", "rank": "属", "desc": ""}
-{"id": "f_opisthoteuthidae", "parent": "t_opisthoteuthoidea", "ja": "メンダコ科", "sci": "Opisthoteuthidae", "rank": "科", "desc": "", "main": {"order": 788}}
+{"id": "f_opisthoteuthidae", "parent": "t_opisthoteuthoidea", "ja": "メンダコ科", "sci": "Opisthoteuthidae", "rank": "科", "desc": "メンダコなど、ひれをもつ有触毛類のタコ。", "main": {"order": 788}}
 {"id": "g_exsuperoteuthis_opisthoteuthidae", "parent": "f_opisthoteuthidae", "ja": "Exsuperoteuthis", "sci": "Exsuperoteuthis", "rank": "属", "desc": ""}
 {"id": "f_pleurobranchidae", "parent": "t_pleurobranchoidea", "ja": "Pleurobranchidae", "sci": "Pleurobranchidae", "rank": "科", "desc": ""}
 {"id": "g_pleurobranchus_pleurobranchidae", "parent": "f_pleurobranchidae", "ja": "Pleurobranchus", "sci": "Pleurobranchus", "rank": "属", "desc": ""}
@@ -9265,12 +9265,12 @@
 {"id": "f_rathouisiidae", "parent": "systellommatophora", "ja": "Rathouisiidae", "sci": "Rathouisiidae", "rank": "科", "desc": ""}
 {"id": "g_granulilimax_rathouisiidae", "parent": "f_rathouisiidae", "ja": "Granulilimax", "sci": "Granulilimax", "rank": "属", "desc": ""}
 {"id": "t_arionoidea", "parent": "stylommatophora", "ja": "Arionoidea", "sci": "Arionoidea", "rank": "上科", "desc": ""}
-{"id": "f_philomycidae", "parent": "t_arionoidea", "ja": "Philomycidae", "sci": "Philomycidae", "rank": "科", "desc": "", "main": {"order": 800}}
+{"id": "f_philomycidae", "parent": "t_arionoidea", "ja": "ナメクジ科", "sci": "Philomycidae", "rank": "科", "desc": "ナメクジ・ヤマナメクジなど。ミトコンドリアゲノムの解析で Arionidae と組になり、Arionoidea 上科にまとまる。", "main": {"order": 800}}
 {"id": "g_meghimatium_philomycidae", "parent": "f_philomycidae", "ja": "Meghimatium", "sci": "Meghimatium", "rank": "属", "desc": ""}
 {"id": "t_limacoidea", "parent": "t_limacoidei", "ja": "Limacoidea", "sci": "Limacoidea", "rank": "上科", "desc": ""}
 {"id": "f_agriolimacidae", "parent": "t_limacoidea", "ja": "Agriolimacidae", "sci": "Agriolimacidae", "rank": "科", "desc": ""}
 {"id": "g_deroceras_agriolimacidae", "parent": "f_agriolimacidae", "ja": "Deroceras", "sci": "Deroceras", "rank": "属", "desc": ""}
-{"id": "f_limacidae", "parent": "t_limacoidea", "ja": "Limacidae", "sci": "Limacidae", "rank": "科", "desc": "", "main": {"order": 1303}}
+{"id": "f_limacidae", "parent": "t_limacoidea", "ja": "コウラナメクジ科", "sci": "Limacidae", "rank": "科", "desc": "チャコウラナメクジなど。Agriolimacidae・Boettgerillidae・Vitrinidae とともにコウラナメクジ上科にまとまる。", "main": {"order": 1303}}
 {"id": "g_limacus_limacidae", "parent": "f_limacidae", "ja": "Limacus", "sci": "Limacus", "rank": "属", "desc": ""}
 {"id": "f_milacidae", "parent": "t_limacoidei", "ja": "Milacidae", "sci": "Milacidae", "rank": "科", "desc": ""}
 {"id": "g_milax_milacidae", "parent": "f_milacidae", "ja": "Milax", "sci": "Milax", "rank": "属", "desc": ""}
@@ -12059,15 +12059,15 @@
 {"id": "f_thamnocephalidae", "parent": "o_anostraca", "ja": "Thamnocephalidae", "sci": "Thamnocephalidae", "rank": "科", "desc": "", "main": {"order": 1014}}
 {"id": "f_triopsidae", "parent": "o_notostraca", "ja": "Triopsidae", "sci": "Triopsidae", "rank": "科", "desc": "", "main": {"order": 1015}}
 {"id": "f_pectinatellidae", "parent": "o_plumatellida", "ja": "Pectinatellidae", "sci": "Pectinatellidae", "rank": "科", "desc": "", "main": {"order": 1016}}
-{"id": "f_viviparidae", "parent": "o_architaenioglossa", "ja": "Viviparidae", "sci": "Viviparidae", "rank": "科", "desc": "", "main": {"order": 1017}}
-{"id": "f_ampullariidae", "parent": "o_architaenioglossa", "ja": "Ampullariidae", "sci": "Ampullariidae", "rank": "科", "desc": "", "main": {"order": 1018}}
+{"id": "f_viviparidae", "parent": "o_architaenioglossa", "ja": "タニシ科", "sci": "Viviparidae", "rank": "科", "desc": "オオタニシなど、淡水の巻貝。中国では食用に養殖されている。", "main": {"order": 1017}}
+{"id": "f_ampullariidae", "parent": "o_architaenioglossa", "ja": "Ampullariidae", "sci": "Ampullariidae", "rank": "科", "desc": "スクミリンゴガイなど、淡水の巻貝。スクミリンゴガイは世界に広く分布を広げ、中国では珠江から長江の流域まで入りこんでいる。広東住血線虫の中間宿主にもなる。", "main": {"order": 1018}}
 {"id": "f_diphyllobothriidae", "parent": "o_diphyllobothriidea", "ja": "Diphyllobothriidae", "sci": "Diphyllobothriidae", "rank": "科", "desc": "", "main": {"order": 1019}}
 {"id": "f_taeniidae", "parent": "o_cyclophyllidea", "ja": "Taeniidae", "sci": "Taeniidae", "rank": "科", "desc": "", "main": {"order": 1020}}
 {"id": "f_scolopendridae", "parent": "o_scolopendromorpha", "ja": "Scolopendridae", "sci": "Scolopendridae", "rank": "科", "desc": "", "main": {"order": 1021}}
 {"id": "f_scutigeridae", "parent": "o_scutigeromorpha", "ja": "Scutigeridae", "sci": "Scutigeridae", "rank": "科", "desc": "", "main": {"order": 1022}}
 {"id": "f_lumbricidae", "parent": "o_crassiclitellata", "ja": "Lumbricidae", "sci": "Lumbricidae", "rank": "科", "desc": "", "main": {"order": 1023}}
 {"id": "f_symbiidae", "parent": "o_symbiida", "ja": "Symbiidae", "sci": "Symbiidae", "rank": "科", "desc": "", "main": {"order": 1024}}
-{"id": "f_cyrenidae", "parent": "t_cyrenoidea", "ja": "シジミ科", "sci": "Cyrenidae", "rank": "科", "desc": "", "main": {"order": 1025}}
+{"id": "f_cyrenidae", "parent": "t_cyrenoidea", "ja": "シジミ科", "sci": "Cyrenidae", "rank": "科", "desc": "ヤマトシジミなど。ヤマトシジミは汽水に、セタシジミなどは淡水にすむ。", "main": {"order": 1025}}
 {"id": "c_rhombozoa", "parent": "dicyemida", "ja": "Rhombozoa", "sci": "Rhombozoa", "rank": "綱", "desc": "", "main": {"order": 1338}}
 {"id": "f_dicyemidae", "parent": "c_rhombozoa", "ja": "Dicyemidae", "sci": "Dicyemidae", "rank": "科", "desc": "", "main": {"order": 1026}}
 {"id": "f_paradoxosomatidae", "parent": "o_polydesmida", "ja": "Paradoxosomatidae", "sci": "Paradoxosomatidae", "rank": "科", "desc": "", "main": {"order": 1027}}
@@ -12095,7 +12095,7 @@
 {"id": "f_kudoidae", "parent": "o_multivalvulida", "ja": "Kudoidae", "sci": "Kudoidae", "rank": "科", "desc": "", "main": {"order": 1047}}
 {"id": "f_trichinellidae", "parent": "o_trichinellida", "ja": "Trichinellidae", "sci": "Trichinellidae", "rank": "科", "desc": "", "main": {"order": 1048}}
 {"id": "f_gordiidae", "parent": "o_gordioidea", "ja": "Gordiidae", "sci": "Gordiidae", "rank": "科", "desc": "", "main": {"order": 1049}}
-{"id": "f_architeuthidae", "parent": "t_oegopsida", "ja": "ダイオウイカ科", "sci": "Architeuthidae", "rank": "科", "desc": "", "main": {"order": 1050}}
+{"id": "f_architeuthidae", "parent": "t_oegopsida", "ja": "ダイオウイカ科", "sci": "Architeuthidae", "rank": "科", "desc": "ダイオウイカ。記録の95%は体重250 kg未満で、900 kgを超えるとされた古い記録は極端な外れ値とみられている。", "main": {"order": 1050}}
 {"id": "f_porcellionidae", "parent": "t_oniscidea", "ja": "ワラジムシ科", "sci": "Porcellionidae", "rank": "科", "desc": "", "main": {"order": 1051}}
 {"id": "f_armadillidiidae", "parent": "t_oniscidea", "ja": "オカダンゴムシ科", "sci": "Armadillidiidae", "rank": "科", "desc": "", "main": {"order": 1052}}
 {"id": "f_peripatidae", "parent": "onychophora", "ja": "Peripatidae", "sci": "Peripatidae", "rank": "科", "desc": "", "main": {"order": 1053}}
@@ -12115,7 +12115,7 @@
 {"id": "f_anisakidae", "parent": "spirurina", "ja": "Anisakidae", "sci": "Anisakidae", "rank": "科", "desc": "", "main": {"order": 1066}}
 {"id": "f_oxyuridae", "parent": "spirurina", "ja": "Oxyuridae", "sci": "Oxyuridae", "rank": "科", "desc": "", "main": {"order": 1067}}
 {"id": "f_onchocercidae", "parent": "spirurina", "ja": "Onchocercidae", "sci": "Onchocercidae", "rank": "科", "desc": "", "main": {"order": 1068}}
-{"id": "f_veronicellidae", "parent": "systellommatophora", "ja": "Veronicellidae", "sci": "Veronicellidae", "rank": "科", "desc": "", "main": {"order": 1069}}
+{"id": "f_veronicellidae", "parent": "systellommatophora", "ja": "アシヒダナメクジ科", "sci": "Veronicellidae", "rank": "科", "desc": "アシヒダナメクジなど。広東住血線虫の中間宿主になる種がいて、1匹から数百万の幼虫が見つかった例もある。", "main": {"order": 1069}}
 {"id": "f_ramazzottiidae", "parent": "o_parachela", "ja": "Ramazzottiidae", "sci": "Ramazzottiidae", "rank": "科", "desc": "", "main": {"order": 1070}}
 {"id": "f_milnesiidae", "parent": "o_apochela", "ja": "Milnesiidae", "sci": "Milnesiidae", "rank": "科", "desc": "", "main": {"order": 1071}}
 {"id": "f_chelydridae", "parent": "testudines", "ja": "Chelydridae", "sci": "Chelydridae", "rank": "科", "desc": "", "main": {"order": 1072}}
@@ -12139,7 +12139,7 @@
 {"id": "f_aphelenchoididae", "parent": "tylenchina", "ja": "Aphelenchoididae", "sci": "Aphelenchoididae", "rank": "科", "desc": "", "main": {"order": 1080}}
 {"id": "f_meloidogynidae", "parent": "tylenchina", "ja": "Meloidogynidae", "sci": "Meloidogynidae", "rank": "科", "desc": "", "main": {"order": 1081}}
 {"id": "f_convolutidae", "parent": "o_acoela", "ja": "コンボルータ科", "sci": "Convolutidae", "rank": "科", "desc": "", "main": {"order": 1082}}
-{"id": "f_camaenidae", "parent": "t_helicoidei", "ja": "Camaenidae", "sci": "Camaenidae", "rank": "科", "desc": "", "main": {"order": 1083}}
+{"id": "f_camaenidae", "parent": "t_helicoidei", "ja": "ナンバンマイマイ科", "sci": "Camaenidae", "rank": "科", "desc": "ミスジマイマイなど。", "main": {"order": 1083}}
 {"id": "g_ambigolimax_limacidae", "parent": "f_limacidae", "ja": "Ambigolimax", "sci": "Ambigolimax", "rank": "属", "desc": ""}
 {"id": "o_esociformes", "parent": "euteleostei", "ja": "カワカマス目", "sci": "Esociformes", "rank": "目", "desc": "北半球の寒い地域の淡水にすむ。背びれとしりびれが体の後ろの方にあり、水草の間などで待ち伏せして獲物を襲う。カワカマス科とウンブラ科を含む。サケ目に近いとされるが、サケ目と違って脂びれをもたない。", "main": {"order": 1125}}
 {"id": "f_esocidae", "parent": "o_esociformes", "ja": "カワカマス科", "sci": "Esocidae", "rank": "科", "desc": "", "main": {"order": 1126}}
