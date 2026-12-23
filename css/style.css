@@ -59,7 +59,8 @@ button { font: inherit; color: inherit }
 header { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); padding-block: 14px 8px }
 .brand { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap }
 h1 { font-family: var(--f-display); font-weight: 800; font-size: 1.5rem; letter-spacing: .04em; margin: 0; line-height: 1.2 }
-h1 .yomi { font-family: var(--f-body); font-size: .7rem; letter-spacing: .08em; color: var(--muted); margin-left: 8px; vertical-align: middle }
+h1 .yomi { font-family: var(--f-display); font-weight: 800; font-size: 1rem; letter-spacing: .04em; color: var(--ink); margin-left: 8px; vertical-align: middle; white-space: nowrap }  /* 読みはタイトルと同じ明朝で、大きく濃く（細く薄い明朝は読みにくいため） */
+@media (max-width: 340px) { h1 .yomi { font-size: .85rem; margin-left: 4px } }  /* 320px幅のスマホでも見出しを1段に収める */
 .ico { align-self: center; flex: none; width: 32px; height: 32px; padding: 0; border: 1px solid var(--line); background: transparent; border-radius: 50%; font-size: .9rem; font-weight: 700; line-height: 1; cursor: pointer }  /* 遊び方・データはタイトルの右の記号にして、タブは遊ぶ画面だけにする */
 .ico + .ico { margin-left: -4px }
 @media (max-width: 420px) { .brand { gap: 8px } .level .shisaku { display: none } }
@@ -349,9 +350,9 @@ h1 a { color: inherit; text-decoration: none }
 .btn.next-q:not([hidden]) { display: block; width: 100%; min-height: 52px; font-size: 1.05rem; background: var(--accent); color: var(--surface) }
 
 /* 図鑑・遊び方・データ・番外編：ゲームの上に下から出る板。上の帯に画面の名前と「閉じる」 */
-.panel-scrim { z-index: 14; top: calc(env(safe-area-inset-top, 0px) + var(--hdr, 56px)) }
-.panel { position: fixed; left: 0; right: 0; bottom: 0; top: calc(env(safe-area-inset-top, 0px) + var(--hdr, 56px)); z-index: 15; background: var(--bg); border-top: 1px solid var(--ink);
-  overflow-y: auto; overscroll-behavior: contain; padding: 0 max(16px, env(safe-area-inset-right, 0px)) calc(24px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)) }
+.panel-scrim { z-index: 14; top: var(--hdr, 56px) }
+.panel { position: fixed; left: 0; right: 0; bottom: 0; top: var(--hdr, 56px); z-index: 15; background: var(--bg);
+  overflow-y: auto; overscroll-behavior: contain; padding: 0 calc(8px + max(16px, env(safe-area-inset-right, 0px))) calc(24px + env(safe-area-inset-bottom, 0px)) calc(8px + max(16px, env(safe-area-inset-left, 0px))) }  /* 横の余白は本体（body の余白8px＋16px）とそろえ、見出しの線と板の線の幅を合わせる */
 .panel > * { max-width: 560px; margin-inline: auto }
 .panel-bar { position: sticky; top: 0; z-index: 5; height: 52px; display: flex; align-items: center; justify-content: space-between; background: var(--bg); border-bottom: 1px solid var(--line) }
 .panel-bar b { font-family: var(--f-sub); font-size: 1.05rem }

@@ -4,12 +4,13 @@
 let view = "daily", backTo = "daily", navReady = false;
 const VIEW_NAME = { zukan: "図鑑", howto: "遊び方", about: "データ", extra: "番外編" };
 // 画面を切り替えるたびにブラウザの履歴に1つ積む（図鑑の階層の移動は積まない）。スマホの戻る操作で直前の画面へ戻れる
+function setHdr() { document.documentElement.style.setProperty("--hdr", Math.round($("header").getBoundingClientRect().bottom) + "px"); }
 function setView(v, fromPop) {
   if (v !== view) backTo = view;  // ×や、？・！をもう一度押したときに戻る先
   if (navReady && !fromPop && v !== view) try { history.pushState({ v, d: (history.state?.d || 0) + 1 }, ""); } catch (e) {}
   view = v;
   const over = !!VIEW_NAME[v];  // 板で開く画面か
-  $("#panel").hidden = $("#panelScrim").hidden = !over; $("#viewName").textContent = VIEW_NAME[v] || ""; document.body.classList.toggle("panel-open", over);
+  $("#panel").hidden = $("#panelScrim").hidden = !over; $("#viewName").textContent = VIEW_NAME[v] || ""; document.body.classList.toggle("panel-open", over); if (over) setHdr();
   document.querySelectorAll("nav button[data-v]").forEach(b => b.setAttribute("aria-selected", b.dataset.v === v));
   document.querySelectorAll(".ico").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === v));
   $("#game").hidden = false; $("#zukan").hidden = v !== "zukan"; $("#about").hidden = v !== "about"; $("#howto").hidden = v !== "howto"; $("#extra").hidden = v !== "extra";  // 板を開いている間も、下にゲームを残す
@@ -70,8 +71,8 @@ function wire() {
   let zkT; $("#zkq").addEventListener("input", e => { clearTimeout(zkT); zkT = setTimeout(() => { ZKQ = e.target.value.trim(); renderZukan(); if (ZKQ && !zkSearched) { zkSearched = true; track("zukan-search"); } }, 200); });
   // 残り回数の行が上のタブの裏に隠れたら、固定した入力欄の右端に残り回数を出す
   new IntersectionObserver(([e]) => $(".inputbox").classList.toggle("hidleft", !e.isIntersecting && e.boundingClientRect.top < innerHeight / 2), { rootMargin: `-${$("header").offsetHeight}px 0px 0px 0px` }).observe($(".status"));
-  const setHdr = () => document.documentElement.style.setProperty("--hdr", $("header").offsetHeight + "px");
-  setHdr(); addEventListener("resize", setHdr);
+  // 板は見出しの下端から出す。見出しの高さは字体の読み込みで変わり、位置はスクロールで変わるので、実際の下端を測る
+  setHdr(); addEventListener("resize", setHdr); new ResizeObserver(setHdr).observe($("header"));
 }
 // ×・戻る：履歴に積んだ画面があればブラウザの戻ると同じ動き、無ければ直前の画面へ
 function goBack() { if (history.state?.d > 0) history.back(); else setView(backTo === view ? "daily" : backTo); }
