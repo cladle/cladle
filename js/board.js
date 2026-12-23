@@ -120,7 +120,7 @@ function treeHTML(target, guesses, done, fresh, width, opt = {}) {
   const maxLabel = W * 0.42;
   const fit = id => { let t = id === Q ? "？" : N[id].ja; while (t.length > 2 && ctx.measureText((num[id] ? num[id] + " " : "") + t).width > maxLabel) t = t.slice(0, -1); return t === N[id]?.ja || id === Q ? t : t.slice(0, -1) + "…"; };
   const labelW = Math.min(maxLabel, Math.max(...leaves.map(n => ctx.measureText(tipText(n.id)).width), 20)) + 12;
-  const left = 6, tipX = W - labelW, dx = Math.max(14, (tipX - left - 6) / Math.max(maxD + 1, 1));
+  const left = 12, tipX = W - labelW, dx = Math.max(14, (tipX - left - 6) / Math.max(maxD + 1, 1));  // left：根の〇（半径6＋光る輪が最大5）が左端で切れないだけ空ける
   const ROW = 34, top = 18;
   // 葉は上から順に並べ、節目は子の真ん中に置く（根は左の中央に来る）
   let row = 0;
